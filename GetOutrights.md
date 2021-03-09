@@ -1,0 +1,77 @@
+﻿此API用于获取优胜冠军赛事信息。
+
+## Request
+```http request
+GET  /Sports/{version}/GetOutrights?language=cs
+Accept: application/json
+Authorization: Bearer {JWT token}
+```
+
+| Parameter | Description |
+| ------ | ------ |
+| query | 使用Odata指定特定格式的查询 |
+| from | 指定赛事开始日期，可以单独输入 |
+| until | 指定赛事结束日期，可以单独输入 |
+| language | 指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+
+## Response
+```
+{    
+    "outrights": Outright[]   
+} 
+```
+| Name| Format | Description |
+| ------ | ------ | ------ |
+| outrights | array| 优胜冠军信息列表|
+
+### **Outright**
+```
+{
+	"sportType": int,
+	"sportName": string,
+	"leagueId": int,
+	"leagueName": string,
+	"eventCode": string,
+	"lDisplayMode": int,
+	"eventDate": DateTime,
+	"eventStatus": string,
+	"isTest": bool,
+	"leagueGroup": string,
+	"teams": Team[]
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|sportType|int|体育项目ID|Yes|$filter=sporttype eq 1|
+|sportName|string|体育项目名称|Yes|$filter=sportname eq 'soccer'|
+|leagueId|int|联赛ID|Yes|$filter=leagueid eq 93816|
+|leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA EURO 2020 - WINNER'  or $filter=contains(leaguename,'UEFA')|
+|eventCode|string|赛事标识符|No|—|
+|lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All; 1：Olympic; 2：World Cup; 3：Euro </p><p>4：Winter Olympic; 5：COPA America</p>|No|—|
+|eventDate|DateTime|赛事日期|No|—|
+|eventStatus|string|优胜冠军状态<br>running/closed|No|—|
+|isTest|bool|是否为测试赛事|No|—|
+|leagueGroup|string|优胜冠军联赛群组(EN)|No|—|
+|teams|Teams|队伍相关信息No|—|
+
+#### **Teams**
+```
+{
+	"orid": int,
+	"teamId": int,
+	"teamName": string,
+	"price": decimal,
+	"maxBet": int,
+	"oddsStatus": string,
+	"isUpdate": bool
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|orid|int|优胜冠军赔率ID|No|—|
+|teamId|int|队伍ID|No|—|
+|teamName|string|队伍名称|No|—|
+|price|decimal|赔率 (DEC)|No|—|
+|maxBet|int|最大投注额.|No|—|
+|oddsStatus|string|盘口状态<br>running/closed|No|—|
+|isUpdate|bool|赔率使否异动|No|—|

@@ -1,0 +1,197 @@
+﻿此API用于获取赛事相关信息包含部分盘口信息
+
+## Request
+```http request
+GET  /Sports/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
+Accept: application/json
+Authorization: Bearer {JWT token}
+```
+
+| Parameter | Description |
+| ------ | ------ |
+| query | 使用Odata指定特定格式的查询 |
+| from | 指定赛事开始日期，可以单独输入 |
+| until | 指定赛事结束日期，可以单独输入 |
+| language | 指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+| includeMarkets | 此参数仅在**/GetEvents** 中使用，指定是否有必要回传market讯息。**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;**仅筛选指定条件Market信息。<br /> **includeMarkets = none;**将不回传Market信息。|
+
+## Response
+```
+{    
+    "events": Event[],
+    "markets": Market[] | null 
+} 
+```
+| Name| Format | Description |
+| ------ | ------ | ------ |
+| events | Event array | 赛事信息列表|
+| markets | Market array | 盘口信息列表|
+
+### **Event**
+```
+{
+	"sportType": int,
+	"sportName": string,
+	"leagueId": int,
+	"leagueName": string,
+	"eventId": int,
+	"eventCode": string,
+	"eventStatus": string,
+	"isMainMarket": bool,
+	"globalShowTime": DateTime,
+	"countryCode": string,
+	"gameSession": int,
+	"parentId": int,
+	"isTest": int,
+	"isParlay": bool,
+	"isVirtualEvent": bool,
+	"hasLiveMarket": bool,
+	"teamInfo": TeamInfo,//Described in a separate table blow.
+	"gameInfo": GameInfo,//Described in a separate table blow.
+	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
+	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
+	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
+	"virtualGameInfo": VirtualGameInfo | null//Described in a separate table blow.
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|sportType|int|体育项目ID|Yes|$filter=sporttype eq 1|
+|sportName|string|体育项目名称|Yes|$filter=sportname eq 'soccer'|
+|leagueId|int|联赛ID|Yes|$filter=leagueid eq 56038|
+|leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
+|eventId|int|赛事ID|Yes|$filter=eventid eq 38255274|
+|eventCode|string|赛事代码|No|—|
+|eventStatus|string|赛事状态<br>running/closed/postponed/ deleted|No|—|
+|isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
+|globalShowTime|DateTime|开赛时间 (time zone **GMT+0**)|No|—|
+|countryCode|string|联赛国别代码|No|—|
+|gameSession|int|赛事比赛有多少节|No|—|
+|parentId|int|该赛事的母赛事ID|No|—|
+|isTest|bool|是否为测试赛事|No|—|
+|isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
+|isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
+|hasLiveMarket|bool|是否有滚球盘口|No|—|
+|teamInfo|TeamInfo|团队相关信息|No|—|
+|gameInfo|GameInfo|球赛相关信息|No|—|
+|soccerInfo|SoccerInfo|足球相关信息|No|—|
+|tennisInfo|TennisInfo|网球相关信息|No|—|
+|eSportInfo|ESportInfo|电子竞技相关信息|No|—|
+|virtualGameInfo|VirtualGameInfo|虚拟赛事相关信息|No|—|
+
+#### **TeamInfo**
+```
+{
+	"homeId": int,
+	"homeName": string,
+	"awayId": int,
+	"awayName": string
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeId|int|主队ID|Yes|$filter=homeId eq 17892|
+|homeName|string|主队名称|Yes|$filter=contains(homename,'Field')|
+|awayId|int|客队ID|Yes|$filter=awayid eq 714227|
+|awayName|string|客队名称 |Yes|$filter=contains(awayname,'Lakers')|
+
+#### **GameInfo**
+```
+{
+	"livePeriod": byte,
+	"isNeutral": bool,
+	"isHt": bool,
+	"isBreak": bool,
+	"isClosed": bool,
+	"inJuryTime": int,
+	"delayLive": bool,
+	"gameStatus" byte,
+	"inPlayTime": string,
+	"liveHomeScore": int,
+	"liveAwayScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|livePeriod|byte|目前进行到第几节|No|—|
+|isNeutral|bool|是否为中立场|No|—|
+|isHt|bool|是否为中场休息|No|—|
+|isBreak|bool|赛事是否中断(休息时间)|No|—|
+|isClosed|bool|赛事是否关闭|No|—|
+|inJuryTime|byte|伤停时间|No|—|
+|delayLive|bool|赛事是否延迟|No|—|
+|gameStatus|byte|球赛状态<br>1=PRC; 2=PPen; 3=VAR; 4=Injury; <br>5=Sudden Death |No|—|
+|inPlayTime|string|目前赛事时间|No|—|
+|liveHomeScore|int|主场滚球分数|No|—|
+|liveAwayScore|int|客场滚球分数 |No|—|
+
+#### **SoccerInfo**
+```
+{
+	"homeRedCard":byte,
+	"awayRedCard":byte,
+	"homeYellowCard":byte,
+	"awayYellowCard":byte
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeRedCard|byte|主场红牌数|No|—|
+|awayRedCard|byte|客场红牌数|No|—|
+|homeYellowCard|byte|主场黄牌数|No|—|
+|awayYellowCard|byte|客场黄牌数|No|—|
+
+#### **TennisInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homePointScore": string,
+	"awayPointScore": string,
+	"currentSet": int,
+	"currentServe": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homePointScore|string|主队目前局数比分|No|—|
+|awayPointScore|string|客队目前局数比分|No|—|
+|currentSet|int|目前盘数|No|—|
+|currentServe|int|目前发球方|No|—|
+
+#### **ESportInfo**
+```
+{
+	"bestOfMap": int,
+	"isStartingSoon": bool,
+	"moveBO3Down": bool,
+	"overTimeSession": int,
+	"leagueGroup": string,
+	"leagueGroupId": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|bestOfMap|int|Best Of Map标识会打几个地图|No|—|
+|isStartingSoon|bool|S是否即将开赛|No|—|
+|moveBO3Down|bool|控制是否显示网页的旗帜 |No|—|
+|overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No|—|
+|leagueGroup|string|电子竞技联赛名称|No|—|
+|leagueGroupId|int|电子竞技联赛ID|No|—|
+
+#### **VirtualGameInfo**
+```
+{
+	"streamingOption ": int,
+	"channelCode ": string,
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|streamingOption|int|视频ID |No|—|
+|channelCode|string|视频代码|No|—|
+
+### **Market**
+盘口相关信息请参阅[GetMarkets]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/GetMarkets)
