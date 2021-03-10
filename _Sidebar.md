@@ -28,7 +28,8 @@ Statement
 - [GetBetDetails](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetBetDetail)
 
 Reference 
-- [Sport Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Sport-Table)
-- [Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table)
-- [Currency Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table)
-- [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)
+- [Sport Table (体育项目对照表)](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Sport-Table)
+- [Language Table (语系对照表)](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table)
+- [Currency Table (币别对照表)](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table)
+- [Parlay Combo Enumeration (串关组合列表)](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)
+- [E-Sports Group Enumeration (电子竞技群组列表)](/nextfortune-evo/SportsbookClientAPI_CN/wiki/E-Sports-Group-Enumeration)

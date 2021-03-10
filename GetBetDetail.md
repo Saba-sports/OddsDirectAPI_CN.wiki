@@ -1,0 +1,178 @@
+﻿用于获取注单详细信息。
+
+## **Request**
+```http request
+GET
+URI: /Betting/{version}/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
+
+| Parameter | Format | Mandatory | Description |
+| ------ | ------ | ------ | ------ |
+|Start|Datetime|Yes|指定开始的日期 |
+|End|Datetime|Yes|指定结束的日期|
+|IsSettled|bool|Yes|票券是否已结算|
+|Language|string|Yes|指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+
+## **Response**
+```
+[
+    {
+        "transId": long,
+        "memberId": string,
+        "operatorId": string,
+        "leagueId": int?,
+        "leagueName": string,
+        "eventId": int,
+        "homeTeamId": int,
+        "homeTeamName": string,
+        "awayTeamId": int,
+        "awayTeamName": string,
+        "kickOffTime": DateTime,
+        "sportType": int,
+        "sportName": string,
+        "betType": int,
+        "betTypeName": string,
+        "parlayTicketNo": long,
+        "price": decimal,
+        "stake": decimal,
+        "transTime": DateTime,
+        "status": string,
+        "settlementPrice": decimal,
+        "currency": int,
+        "oddsType": int,
+        "oddsTypeName": string,
+        "oddsInfo": string,
+        "key": string,
+        "keyName": string,
+        "excluding": string,
+        "isLucky": bool,
+        "parlayType": string,
+        "comboType": string,
+        "homePoint": decimal,
+        "awayPoint": decimal,
+        "point": decimal?,
+        "eSportGameId": int,
+        "homeScore": int?,
+        "awayScore": int?,
+        "parlayData": ParlayDataInfo[],
+        "resettles": ResettlesInfo[]
+    }
+]
+
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|transId|long|注单号码|
+|memberId|string|厂商会员标识符|
+|operatorId|string|厂商账号|
+|leagueId|int?|联赛ID|
+|leagueName|string|联赛名称|
+|eventId|int|赛事ID |
+|homeTeamId|int|主队ID|
+|homeTeamName|string|主队名称|
+|awayTeamId|int|客队ID|
+|awayTeamName|string|客队名称|
+|kickOffTime|datetime|赛事开赛时间|
+|sportType|int?|体育项目ID|
+|sportName|string|体育项目名称|
+|betType|int|投注类型|
+|betTypeName|投注类型名称|
+|parlayTicketNo|long|串关票券编号|
+|price|decimal|赔率|
+|stake|decimal|下注金额|
+|transTime|datetime|交易时间 |
+|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|settlementPrice|decimal|Specifies win or loss amount of settlement.|
+|currency|int|币别ID，请参阅[Currency Table]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table) |
+|oddsType|int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
+|oddsTypeName|string|盘口赔率类型名称|
+|oddsInfo|string|特殊投注类型时才显示信息<br>当**betType = 468 或 469**|
+|key|string|投注类型选项|
+|keyName|string|投注类型选项名称|
+|excluding|string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
+|isLucky|bool|是否为Lucky串关|
+|parlayType|string|串关类别|
+|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|homePoint|decimal|主队让球|
+|awayPoint|decimal|客对让球|
+|point|decmial?|球头|
+|eSportGameId|int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/E-Sports-Group-Table)|
+|homeScore|int?|下注时主队得分|
+|awayScore|int?|下注时客队得分|
+|parlayData|ParlayDataInfo|串关信息列表|
+|resettles|ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
+
+#### **ParlayDataInfo**
+```
+[
+	{
+		"parlayId": long,
+		"leagueId": int,
+		"leagueName": string,
+		"eventId": int,
+		"homeTeamId": int,
+		"homeTeamName": string,
+		"awayTeamId": int,
+		"awayTeamName": string,
+		"kickOffTime": DateTime,
+		"price": decimal,
+		"betType": int,
+		"betTypeName": string,
+		"key": string,
+		"keyName": string,
+		"sportType": int,
+		"sportName": string,
+		"homePoint": decimal,
+		"awayPoint": decimal,
+		"point": decimal?,
+		"status": string,
+		"homeScore": int?,
+		"awayScore": int?
+	}
+]
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|parlayId|long|Specifies the transaction number of Parlay.|
+|leagueId|int|联赛ID |
+|leagueName|string|联赛名称|
+|eventId|int|赛事ID |
+|homeTeamId|int|主队ID |
+|homeTeamName|string|主队名称|
+|awayTeamId|int|客队ID |
+|awayTeamName|string|客队名称|
+|kickOffTime|datetime|赛事开赛时间|
+|price|decimal|赔率|
+|betType|int|投注类型|
+|betTypeName|string|投注类型名称|
+|key|string|投注类型选项|
+|keyName|string|投注类型选项名称|
+|sportType|int|体育项目ID|
+|sportName|string|体育项目名称
+|homePoint|decimal|主队让球|
+|awayPoint|decimal|客队让球|
+|point|decimal?|球头|
+|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|homeScore|int?|下注时主队得分|
+|awayScore|int?|下注时客队得分|
+
+
+#### **ResettlesInfo**
+```
+[
+	{
+		"resettleDate": DateTime,
+		"balanceChange": bool,
+		"status": string,
+		"reSettlePrice": decimal
+	}
+]
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|resettleDate|datetime|重新结算时间|
+|balanceChange|bool|余额是否更动 |
+|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|reSettlePrice|decimal|前次结算输或赢的金额|
