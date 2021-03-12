@@ -88,7 +88,7 @@ Authorization: Bearer {JWT token}
 |totalStake|int|总下注额|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额|
-|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckBetDetail]( /nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)再次确认状况)|
+|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckPlaceBet]( /nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)再次确认状况)|
 |parlayBetAcceptSec|int|串关下注等待秒数|
 |parlayTicketStatus|string|串关下注状态<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|[**Lucky Parlay专用**] 单注注单信息列表|

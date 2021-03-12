@@ -1,9 +1,9 @@
 ﻿### API端点
 - **API Request**  
-  http://{domain name}/{category}/{version}/{method}.
+  https://{domain name}/{category}/{version}/{method}.
 - **URL Description**  
   - Domain Name：
-    - **staging**：api.staging.oneops.net
+    - **staging**：staging.oneops.net
     - **production**：-- 
   - version：
     API版本号，例如beta或V1或更新的版本
