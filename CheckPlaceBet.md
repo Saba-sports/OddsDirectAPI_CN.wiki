@@ -2,7 +2,7 @@
 
 ## **Request**
 ```http request
-GET /Betting/{version}/CheckPlaceBet?VendorTransId=123456
+GET /betting/{version}/CheckPlaceBet?VendorTransId=123456
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

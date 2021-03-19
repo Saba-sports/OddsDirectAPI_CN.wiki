@@ -2,7 +2,7 @@
 
 ## **Request**
 ```http request
-GET /Betting/{version}/GetSingleTicket?SportType=1&MarketId=314297898&key=h
+GET /betting/{version}/GetSingleTicket?SportType=1&MarketId=314297898&key=h
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

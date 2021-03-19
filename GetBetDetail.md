@@ -3,7 +3,7 @@
 ## **Request**
 ```http request
 GET
-URI: /Betting/{version}/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en
+URI: /betting/{version}/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /Sports/{version}/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
+GET  /sports/{version}/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
