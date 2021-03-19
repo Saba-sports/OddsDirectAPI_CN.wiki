@@ -78,12 +78,12 @@ Authorization: Bearer {JWT token}
 |sportType|int?|体育项目ID|
 |sportName|string|体育项目名称|
 |betType|int|投注类型|
-|betTypeName|投注类型名称|
+|betTypeName|string|投注类型名称|
 |parlayTicketNo|long|串关票券编号|
 |price|decimal|赔率|
 |stake|decimal|下注金额|
 |transTime|datetime|交易时间 |
-|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |settlementPrice|decimal|Specifies win or loss amount of settlement.|
 |currency|int|币别ID，请参阅[Currency Table]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table) |
 |oddsType|int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |

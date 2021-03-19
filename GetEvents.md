@@ -64,7 +64,7 @@ Authorization: Bearer {JWT token}
 |eventCode|string|赛事代码|No|—|
 |eventStatus|string|赛事状态<br>running/closed/postponed/ deleted|No|—|
 |isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
-|globalShowTime|DateTime|开赛时间 (time zone **GMT+0**)|No|—|
+|globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
 |countryCode|string|联赛国别代码|No|—|
 |gameSession|int|赛事比赛有多少节|No|—|
 |parentId|int|该赛事的母赛事ID|No|—|

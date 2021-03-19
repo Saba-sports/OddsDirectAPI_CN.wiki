@@ -114,7 +114,7 @@ Authorization: Bearer {JWT token}
 |sportType|int|体育项目ID|
 |point|double|球头|
 |betType|int|投注类型|
-|oddsType|int|盘口赔率类型<br>>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
-|status|string|盘口状态<br>>running / suspend / closePrice / closed |
+|oddsType|int|盘口赔率类型<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+|status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客对得分|
