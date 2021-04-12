@@ -18,7 +18,8 @@ SportsBook Client API可以提供我们的客户很好的使用者体验。该AP
 * [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetSingleTicket)   
 * [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetParlayTickets) 
 * [PlaceBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceBet)                 
-* [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceParlayBet)     
+* [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceParlayBet)
+* [PlaceOutrightBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceOutrightBet)
 * [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/CheckPlaceBet)       
 * [GetBetDetails](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetBetDetail)        
 

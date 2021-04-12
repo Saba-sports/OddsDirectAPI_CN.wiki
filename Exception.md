@@ -19,10 +19,12 @@
 ### 错误代码说明
 | Error Code| 显示讯息 | 说明描述 | 
 | ------ | ------ | ------ |
-| A001 | Unauthorized/Member not found | login 或 refreshToken失败 |
+| A001 | Unauthorized | login 或 refreshToken验证失败 |
+| A002 | Member not found | 系统验证找不到客户信息 |
 | E001 | Internal Server Error | 服务器发生非预期错误 |
 | E002 | Invalid parameter input | 参数输入无效或不支援 |
-| E003 | Invalid OData query attributes | Odata查询属性无效或不支援。 |
+| E003 | Invalid OData query attributes | Odata查询属性无效或不支援|
+| B001 | Failed Execution | 系统执行失败|
 | B002 | Customer Not Found | 系统找不到客户信息 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |
 | B004 | Invalidate Vendor Id | 无效的厂商编号 |

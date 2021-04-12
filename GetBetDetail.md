@@ -84,7 +84,7 @@ Authorization: Bearer {JWT token}
 |stake|decimal|下注金额|
 |transTime|datetime|交易时间 |
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|settlementPrice|decimal|Specifies win or loss amount of settlement.|
+|settlementPrice|decimal|结算的赢利或亏损金额|
 |currency|int|币别ID，请参阅[Currency Table]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table) |
 |oddsType|int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
 |oddsTypeName|string|盘口赔率类型名称|
@@ -154,7 +154,7 @@ Authorization: Bearer {JWT token}
 |homePoint|decimal|主队让球|
 |awayPoint|decimal|客队让球|
 |point|decimal?|球头|
-|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?|下注时主队得分|
 |awayScore|int?|下注时客队得分|
 
@@ -174,5 +174,5 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |resettleDate|datetime|重新结算时间|
 |balanceChange|bool|余额是否更动 |
-|status|string|注单状态<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |reSettlePrice|decimal|前次结算输或赢的金额|

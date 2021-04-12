@@ -13,7 +13,7 @@ Authorization: Bearer {JWT token}
 | from | 指定赛事开始日期，可以单独输入 |
 | until | 指定赛事结束日期，可以单独输入 |
 | language | 指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
-| includeMarkets | 此参数仅在**/GetEvents** 中使用，指定是否有必要回传market讯息。**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;**仅筛选指定条件Market信息。<br /> **includeMarkets = none;**将不回传Market信息。|
+| includeMarkets | 此参数仅在 **/GetEvents** 中使用，指定是否有必要回传market讯息。<br>**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;** 仅筛选指定条件Market信息。<br> **includeMarkets = none;** 将不回传Market信息。|
 
 ## Response
 ```
@@ -42,7 +42,8 @@ Authorization: Bearer {JWT token}
 	"countryCode": string,
 	"gameSession": int,
 	"parentId": int,
-	"isTest": int,
+	"isTest": bool,
+	"isLive": bool,
 	"isParlay": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
@@ -63,12 +64,13 @@ Authorization: Bearer {JWT token}
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274|
 |eventCode|string|赛事代码|No|—|
 |eventStatus|string|赛事状态<br>running/closed/postponed/ deleted|No|—|
-|isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
+|isMainMarket|bool|是否为主要盘口|Yes|$filter=ismainmarket eq true |
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
 |countryCode|string|联赛国别代码|No|—|
 |gameSession|int|赛事比赛有多少节|No|—|
 |parentId|int|该赛事的母赛事ID|No|—|
 |isTest|bool|是否为测试赛事|No|—|
+|isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|

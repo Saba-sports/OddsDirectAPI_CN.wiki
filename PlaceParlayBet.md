@@ -6,7 +6,7 @@ POST  /betting/{version}/PlaceParlayBet
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
-#### **使用form body方式将参数带入请求** 
+#### **使用 json body方式将参数带入请求** 
 ```
 {
     "betInfo": 

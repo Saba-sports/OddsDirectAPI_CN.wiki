@@ -8,3 +8,10 @@
 
 ## 版本信息
 SportsBook Client API 当前为**beta**版本。**Server-Side Event**将在未来释出
+
+### 版本 beta.1 
+* 添加 `isLive`查询选项在`/GetEvents`中。
+* 添加 `placeOutrightBet`API来下注优胜冠军。
+* 添加 `/GetMarkets`参数`category`的说明信息。
+* 修改 `/GetMarket`中OddsPriceInfo class 参数修改为decimal格式。
+

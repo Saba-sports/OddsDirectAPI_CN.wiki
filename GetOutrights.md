@@ -47,12 +47,12 @@ Authorization: Bearer {JWT token}
 |leagueId|int|联赛ID|Yes|$filter=leagueid eq 93816|
 |leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA EURO 2020 - WINNER'  or $filter=contains(leaguename,'UEFA')|
 |eventCode|string|赛事标识符|No|—|
-|lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All; 1：Olympic; 2：World Cup; 3：Euro </p><p>4：Winter Olympic; 5：COPA America</p>|No|—|
+|lDisplayMode|int|指定联赛的显示模式。<br>0：All; 1：Olympic; 2：World Cup; 3：Euro; 4：Winter Olympic; 5：COPA America|No|—|
 |eventDate|DateTime|赛事日期|No|—|
 |eventStatus|string|优胜冠军状态<br>running/closed|No|—|
 |isTest|bool|是否为测试赛事|No|—|
 |leagueGroup|string|优胜冠军联赛群组(EN)|No|—|
-|teams|Teams|队伍相关信息No|—|
+|teams|Teams|队伍相关信息|No|—|
 
 #### **Teams**
 ```
