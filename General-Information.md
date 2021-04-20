@@ -1,14 +1,14 @@
-﻿SportsBook Client API提供以下协议：
+﻿Odds Direct API提供以下协议：
 * HTTP（用于拉取及查询数据）
 * SSE（目前尚无支持）。
 
 
-SportsBook Client API提供了：
+Odds Direct API提供了：
 * 最新的Live和Non-Live赛事，以及与体育赛事有关的赛事信息。
 * 每条投注线的最新更新和正确赔率统计。
-* 此API使用的时间全部为GMT + 0的ISO-8601格式。
+* 此API使用的时间全部为 **GMT+0** 的 ISO-8601格式。
 
-SportsBook Client API可以提供我们的客户很好的使用者体验。该API提供以下端点：
+Odds Direct API可以提供我们的客户很好的使用者体验。该API提供以下端点：
 
 * [GetSports](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetSports)               
 * [GetLeagues](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetLeagues)            

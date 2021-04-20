@@ -1,6 +1,6 @@
 ﻿Query是用于请求特定数据URL的一部份，如下所述，我们使用Odata Query格式，可以更弹性及便利的查询。通常您会使用：**$filter**, **$orderby**, **$top**, **$skip**。
 
-#### **SportsBook 支持 Odata Query的项目**
+#### **Odds Direct API 支持 Odata Query的项目**
 | 参数 | 说明描述 | 例子 |
 | ------ | ------ | ------ |
 |$filter | 透过URL筛选数据 | $filter=sporttype eq 1|

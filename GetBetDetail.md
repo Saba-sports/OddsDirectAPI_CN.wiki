@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|parlayId|long|Specifies the transaction number of Parlay.|
+|parlayId|long|Parlay注单号码|
 |leagueId|int|联赛ID |
 |leagueName|string|联赛名称|
 |eventId|int|赛事ID |

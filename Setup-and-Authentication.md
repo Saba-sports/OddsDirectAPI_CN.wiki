@@ -1,4 +1,4 @@
-﻿为了使用SportsBook Client API，您需要取得授权方法。
+﻿为了使用Odds Direct API，您需要取得授权方法。
 
 首先，您需要透过 **/login API** 获得JWT token，然后每次客户端发送请求时，都需要在请求中携带该token。
 如果token已过期，则可以透过 **/refreshToken** 以获取新的JWT token。需要通过您的后端服务进行询问/login和/refreshToken，不能直接从终端用户直接访问。。

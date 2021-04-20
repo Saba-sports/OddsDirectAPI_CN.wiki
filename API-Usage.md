@@ -17,7 +17,7 @@
 
 ---
 ### Http Pull
-SportsBook Client API可以拉取及更新数据。
+Odds Direct API可以拉取及更新数据。
 以下以/GetEvents示范操作
 
 ```http request
