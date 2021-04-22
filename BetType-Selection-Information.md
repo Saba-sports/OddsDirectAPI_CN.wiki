@@ -22,16 +22,65 @@
 | 26 | Both/One/Neither team to score 双方/一方/两者皆不得分| o : for one (一方得分) <br> n : for no goal (都没得分) <br>b : for both (双方都得分)|
 | 27 | To win to nil 零失球的胜方 |h : for home team (主队) <br> a: for away team (客队)|
 | 28 | 3-way handicap  三项让分投注| 1 : for Home (主队) <br> x : for Draw (和局) <br> 2 : for Away (客队)|
+| 121 | Home No Bet 主队不获胜 |a : 客队<br>x : 和局|
+| 122 | Away No Bet 客队不获胜 |h : 主队<br>x : 和局|
+| 123 | Draw/No Draw 和局/不是和局|h : 和局<br>a: 不是和局|
+| 124 | FT.1X2 HDP 全场 1X2 亚洲盘|1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
+| 125 | 1H 1X2 HDP 上半场 1X2 亚洲盘|	1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
 | 126 | 1H Total Goal  上半场总进球| 0-1: for 0-1 (0-1 球) <br> 2-3 : for 2-3 (2-3 球) <br> 4-over : for 4&over (4 球以上)|
 | 127 | 1H First Goal/Last Goal 上半场最先进球/最后进球| 1:1 – for home first goal (主队最先进球) <br>1:2 – for home last goal (主队最后进球) <br>2:1 – for away first goal (客队最先进球) <br>2:2 – for away last goal (客队最后进球) <br>0:0 – for no goals (没有任何进球)|
 | 128 | HT/FT Odd/Even 半场/全场 单/双| oo : half time odd, full time odd (半场单, 全场单) <br>oe : half time odd, full time even (半场单, 全场双) <br>eo : half time even, full time odd (半场双, 全场单) <br>ee : half time even, full time even (半场双, 全场双)|
 | 135 | Penalty Shootout  点球决胜| y : for yes (是) <br>n : for no (否)|
 | 143 | 1H Result/Total Goals 上 半场赛果/总进球数| ho : 主队 - 大<br>hu : 主队 - 小<br>do : 和局 - 大<br>du : 和局 - 小<br>ao : 客队 - 大 <br>au : 客队 - 小|
 | 144 | Result/Total Goals 赛果 / 总进球大小| hu : home/under (主队 / 小) <br>ho : home/over (主队 / 大) <br>du : draw/under (和局 / 小) <br>do : draw/over (和局 / 大) <br>au: away/under (客队 / 小) <br>ao: away/over (客队 / 大)|
+| 145 | Both Teams To Score 两队都进球| y : 是<br>n : 否|
 | 153 | Game Handicap  局数获胜者| h : for home team (主队) <br>a : for away team (客队)|
 | 154 | Set x Winner  第 x 盘获胜者| h : for home team win (主队) <br>a : for away team win (客队)|
 | 155 |	Set x Game Handicap |	h : for home team (主队) 第 x 盘局数获胜者	<br>a : for away team (客队)|
 | 156 | Set x Total Game O/U  第 x 盘局数大小盘| o : bet over (大) u : bet under (小)|
+| 160 |Next Goal 下一个进球|1 : 主队<br>x : 无<br>2 : 客队|
+| 163 | Result/Total Goals 赛果 / 总进球大小| hu : home/under (主队 / 小) <br>ho : home/over (主队 / 大) <br>du : draw/under (和局 / 小) <br>do : draw/over (和局 / 大) <br>au: away/under (客队 / 小) <br>ao: away/over (客队 / 大)|
+| 164 | Extra Time Next Goal加时赛下一个进球|1: 主队<br>x: 无<br>2: 客队|
+| 165 | Extra Time 1H Correct Score 加时赛上半场波胆|0:0 – 0 比 0<br>1:0 – 1 比 0<br>2:0 – 2 比 0<br>0:1 – 0 比 1<br>1:1 – 1 比 1<br>0:2 – 0 比 2|
+| 166 | Extra Time Correct Score 加时赛波胆|0:0 – 0 比 0<br>1:0 – 1 比 0<br>2:0 – 2 比 0<br>3:0 – 3 比 0<br>0:1 – 0 比 1<br>1:1 – 1 比 1<br>2:1 – 2 比 1<br>0:2 – 0 比 2<br>1:2 – 1 比 2<br>0:3 – 0 比 3|
+| 167 | Extra Time 1H 1X2 加时赛上半场独赢盘|1 : 主队<br>x : 和局<br>2 : 客队|
+| 168 | Who Advances To Next Round 哪一队可晋级|h : 主队<br>a : 客队|
+| 169 | Next Goal Time 下一个进球时间|1-15 : 1 – 15 分钟<br>16-30 : 16 – 30 分钟<br>31-45 : 31 – 45 分钟<br>46-60 : 46 – 60 分钟<br>61-75 : 61 – 75 分钟<br>76-90 : 76 – 90 分钟<br>none: 无进球|
+| 170 | Teams To Score 哪队进球|h : 主队<br>a : 客队<br>b: 都有<br>n : 都无|
+| 173 | Extra Time Yes/No 加时赛 – 是/否|y : 是<br>n : 否|
+| 174 | Extra Time And Goal 加时赛/进球|y : 是 <br>n : 否|
+| 175 | Match Decided Method 获胜的方式|hr : 主队 / 正规赛<br>he: 主队 / 加时赛hp: 主队 / 点球决胜ar: 客队 / 正规赛ae: 客队 / 加时赛ap: 客队 / 点球决胜|
+| 176 | First Ten Minutes 1X2 前 10 分钟独赢盘|1 : 主队<br>X : 和<br>2 : 客队|
+| 178 | 2H Over/Under 下半场大小盘|o : 大<br>u : 小|
+| 179 | Exact 1H Goals 准确的上半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球<br>g3 : 3 球<br>g4 : 4 球和以上|
+| 180 | 1H Next Goal 上半场下一个进球|1 : 主队<br>x : 无<br>2 : 客队|
+| 181 | 1H Exact Home Team Goals<br>上半场准确的主队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
+| 182 | 1H Exact Away Team Goals<br>上半场准确的客队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
+| 187 | Exact 2H Goals 准确的下半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球和以上|
+| 192 | First Goal Specific Time (10 min) 特定时间的第一个进球 (10 分钟)|1-10 : 1-10 分钟<br>11-20 : 11-20 分钟<br>21-30 : 21-30 分钟<br>31-40 : 31-40 分钟<br>41-50 : 41-50 分钟<br>51-60 : 51-60 分钟<br>61-70 : 61-70 分钟<br>71-80 : 71-80 分钟<br>81-90 : 81-90 分钟<br>none : 无|
+| 193 | First Goal Specific Time (15 min) 特定时间的第一个进球 (15 分钟)|1-15 : 1-15 分钟<br>16-30 : 16-30 分钟<br>31-45 : 31-45 分钟<br>46-60 : 46-60 分钟<br>61-75 : 61-75 分钟<br>76-90 : 76-90 分钟<br>none : 无|
+| 194 | Corners Odd/Even 角球单双盘|o : 单<br>e : 双|
+| 195 | Home Team Exact Corners 主队准确的角球|0-2 : 0 – 2 角球<br>3-4 : 3 – 4 角球<br>5-6 : 5 – 6 角球<br>7-over : 7 球和以上|
+| 196 | Away Team Exact Corners客队准确的角球|0-2 : 0 – 2 角球<br>3-4 : 3 – 4 角球<br>5-6 : 5 – 6 角球<br>7-over: 7 球和以上|
+| 197 | Home Team Total Corners Over/Under 主队角球数大小盘|o: 大<br>u: 小|
+| 198 | Away Team Total Corners Over/Under 客队角球数大小盘|o: 大<br>u: 小|
+| 199 | Total Corners 角球总数|0-8 : 0–8 角球<br>9-11 : 9–11角球<br>12-over : 12角球和以上|
+| 200 | 1H Home Team Exact Corners<br>上半场主队准确的角球数|0:1 : 0–1角球<br> 2 : 2角球<br> 3 : 3角球<br>4-over : 4 角球和以上|
+| 201 | 1H Away Team Exact Corners 上半场客队准确的角球数|0:1 : 0–1角球<br> 2 : 2角球<br> 3 : 3角球<br>4-over : 4 角球和以上|
+| 202 | 1H Total Corners<br>上半场总角球数|0-4 : 0-4 角球<br>5-6 : 5-6 角球<br>7-over : 7 角球和以上|
+| 203 | 1H Corners Odd/Even<br>上半场角球单双盘|o : 单<br>e : 双|
+| 204 | 1H Home Corner Over/Under<br>上半场主队角球数大小盘|o : 大<br>u : 小|
+| 205 | 1H Away Corner Over/Under<br>上半场客队角球数大小盘|o : 大<br>u : 小|
+| 206 | First Corner 第一个角球|h : 主队<br>a : 客队<br>n : 无|
+| 207 | 1H First Corner 上半场第一个角球|h : 主队<br>a : 客队<br>n : 无|
+| 208 | Last Corner 最后一个角球|h : 主队<br>a : 客队<br>n : 无|
+| 209 | 1H Last Corner 上半场最后一个角球|h : 主队<br>a : 客队<br>n : 无|
+| 210 | Player Sent Off 球员驱逐离场|y : 是<br>n : 否|
+| 211 | 1H Player Sent off 上半场球员驱逐离场|y : 是<br>n : 否|
+| 212 | Home Team Player Sent Off 主队球员驱逐离场|y : 是<br>n : 否|
+| 213 | 1H Home Team Player Sent Off 上半场主队球员驱逐离场|y : 是<br>n : 否|
+| 214 | Away Team Player Sent Off 客队球员驱逐离场|y : 是<br>n : 否|
+| 215 | 1H Away Team Player Sent Off 上半场客队球员驱逐离场|y : 是<br>n : 否|
 | 221 |	Next 1 minute 下一分钟| 2 : goal yes (进球-是) <br> -2 : goal no (进球-否) <br>4 : corner yes (角球-是) <br>-4 corner no (角球-否) <br>8 : free-kick yes (任意球-是) <br>-8 : free-kick no (任意球-否) <br>16 : goal-kick yes (龙门球-是) <br>-16 : goal-kick no (龙门球-否) <br>32 : throw-in yes (界外球-是) <br>-32 : throw-in no (界外球-否)|
 | 222 | Next 5 minute 下五分钟| 2 : goal yes (进球-是) <br>-2 : goal no (进球-否) <br>4 : corner yes (角球-是) <br>-4 corner no (角球-否) <br>8 : free-kick yes (任意球-是) <br>-8 : free-kick no (任意球-否) <br>16 : goal-kick yes (龙门球-是) <br>-16 : goal-kick no (龙门球-否) <br>32 : throw-in yes (界外球-是) <br>-32 : throw-in no (界外球-否) <br>128 : penalty-yes (点球-是)|
 | 223 |	What will happen first in next 1 minute 下一分钟首先会发生什么|1 : none (无) <br>2 : goal yes (进球) <br>5: corner yes (角球) <br>8 : free-kick (任意球) <br>16 : goal-kick (龙门球)<br>32 : throw-in (界外球)|
@@ -213,6 +262,18 @@
 | 712 | Game X Race to Y Points 第 X 局 首先获得 Y 分|h : Home Team (主队) <br>a : Away Team (客队)|
 | 713 | Game X Point Y Winner 第 X 局  第 Y 分获胜者|h : Home Team (主队) <br>a : Away Team (客队)|
 | 714 | Game X Extra Points 第 X 局附加分| y : Yes (是) <br>n : No (否)|
+| 1301 | Match Winner 独赢 & 获胜者|h : for home team (主队)<br>a : for away team (客队)|
+| 1302 | Match Correct Score 盘数波胆|三盘制<br>20 : 主队 2-0 赢<br>21 : 主队 2-1 赢<br>02 : 客队 0-2 赢<br>12 : 客队 1-2 赢<br><br>五盘制<br>30 : 主队 3-0 赢<br>31 : 主队 3-1 赢<br>32 : 主队 3-2 赢<br>03 : 客队 0-3 赢<br>13 : 客队 1-3 赢<br>23 : 客队 2-3 赢|
+| 1303 | Set Handicap 盘数获胜者|h : for home team (主队)<br>a : for away team (客队)|
+| 1305 | Match Total Games Odd/Even 局数单双盘|h : for home team (单)<br>a : for away team (双)|
+| 1306 | Match Total Games Over/under 局数大小盘|o : bet over (大)<br>u : bet under (小)|
+| 1308 | Match Games Handicap 局数获胜者|h : for home team (主队)<br>a : for away team (客队)|
+| 1311 | Set x Winner 第 x 盘获胜者|h : for home team (主队)<br>a : for away team (客队)|
+| 1312 | Set x Total Games 第 x 盘大小盘|o : bet over (大)<br>u : bet under (小)|
+| 1316 | Set x Game Handicap 第 x 盘局数获胜者|h : for home team (主队)<br>a : for away team (客队)|
+| 1317 | Set x Correct Score 第 x 盘波胆|60: 主队 6-0 客队<br>61 : 主队 6-1 客队<br>62 : 主队 6-2 客队<br>63 : 主队 6-3 客队<br>64 : 主队 6-4 客队<br>75 : 主队 7-5 客队<br>76 : 主队 7-6 客队<br>06 : 主队 0-6 客队<br>16 : 主队 1-6 客队<br>26 : 主队 2-6 客队<br>36 : 主队 3-6 客队<br>46 : 主队 4-6 客队<br>57 : 主队 5-7 客队<br>67 : 主队 6-7 客队|
+| 1318 | Set x Total Game Odd/Even 第 x 盘局数单双盘|o : 单<br>e : 双|
+| 1324 | Set x Game y Winner 第 x 盘 – 第 y 局获胜者|h : for home team (主队)<br>a : for away team (客队)|
 | 9001 | Map X Moneyline 地图 X 胜负盘| h : home (主队) <br>a : away (客队)|
 | 9002 | Map X Total Kills Handicap 地图 X 击杀总数  – 让分盘|h : home (主队) <br>a : away (客队)|
 | 9003 | Map X Total Kills Over/Under 地图 X 击杀总数 – 大小 盘|o: over ( 大 ) <br>u: under (小)|
