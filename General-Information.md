@@ -10,17 +10,17 @@ Odds Direct API提供了：
 
 Odds Direct API可以提供我们的客户很好的使用者体验。该API提供以下端点：
 
-* [GetSports](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetSports)               
-* [GetLeagues](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetLeagues)            
-* [GetEvents](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetEvents)               
-* [GetMarkets](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetMarkets)             
-* [GetOutrights](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetOutrights)         
-* [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetSingleTicket)   
-* [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetParlayTickets) 
-* [PlaceBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceBet)                 
-* [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceParlayBet)
-* [PlaceOutrightBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/PlaceOutrightBet)
-* [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI_CN/wiki/CheckPlaceBet)       
-* [GetBetDetails](/nextfortune-evo/SportsbookClientAPI_CN/wiki/GetBetDetail)        
+* [GetSports](/Saba-sports/OddsDirectAPI_CN/wiki/GetSports)               
+* [GetLeagues](/Saba-sports/OddsDirectAPI_CN/wiki/GetLeagues)            
+* [GetEvents](/Saba-sports/OddsDirectAPI_CN/wiki/GetEvents)               
+* [GetMarkets](/Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)             
+* [GetOutrights](/Saba-sports/OddsDirectAPI_CN/wiki/GetOutrights)         
+* [GetSingleTicket](/Saba-sports/OddsDirectAPI_CN/wiki/GetSingleTicket)   
+* [GetParlayTickets](/Saba-sports/OddsDirectAPI_CN/wiki/GetParlayTickets) 
+* [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet)                 
+* [PlaceParlayBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet)
+* [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
+* [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)       
+* [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetail)        
 
 项目拥有详细且完整的参数与属性描述。基于以上功能，您可以轻松构建各种前端页面与体验。

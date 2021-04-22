@@ -10,7 +10,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Description |
 | ------ | ------ |
 | query | 使用Odata指定特定格式的查询|
-| language | 指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+| language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 ## Response
 ```
 {    

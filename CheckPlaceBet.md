@@ -27,5 +27,5 @@ Authorization: Bearer {JWT token}
 |transId|long|沙巴注单编号|
 |currentPrice|decimal|当下赔率|
 |stake|decimal|下注额度|
-|betStatus|short|注單狀態<br>0 ：下注成功 ；1 ：下注失敗 ；2 ：未知狀態(如果遇到此情況請呼叫[/CheckBetDetail]( /nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)再次確認狀況)|
+|betStatus|short|注單狀態<br>0 ：下注成功 ；1 ：下注失敗 ；2 ：未知狀態(如果遇到此情況請呼叫[/CheckBetDetail]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次確認狀況)|
 |ticketStatus|string|注单状态<br>won/lose/void/running/draw/reject/refund/waiting|

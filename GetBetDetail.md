@@ -13,7 +13,7 @@ Authorization: Bearer {JWT token}
 |Start|Datetime|Yes|指定开始的日期 |
 |End|Datetime|Yes|指定结束的日期|
 |IsSettled|bool|Yes|票券是否已结算|
-|Language|string|Yes|指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+|Language|string|Yes|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## **Response**
 ```
@@ -85,7 +85,7 @@ Authorization: Bearer {JWT token}
 |transTime|datetime|交易时间 |
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |settlementPrice|decimal|结算的赢利或亏损金额|
-|currency|int|币别ID，请参阅[Currency Table]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/Currency-Table) |
+|currency|int|币别ID，请参阅[Currency Table]( /Saba-sports/OddsDirectAPI_CN/wiki/Currency-Table) |
 |oddsType|int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
 |oddsTypeName|string|盘口赔率类型名称|
 |oddsInfo|string|特殊投注类型时才显示信息<br>当**betType = 468 或 469**|
@@ -94,11 +94,11 @@ Authorization: Bearer {JWT token}
 |excluding|string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
 |isLucky|bool|是否为Lucky串关|
 |parlayType|string|串关类别|
-|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
 |homePoint|decimal|主队让球|
 |awayPoint|decimal|客对让球|
 |point|decmial?|球头|
-|eSportGameId|int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/E-Sports-Group-Table)|
+|eSportGameId|int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
 |homeScore|int?|下注时主队得分|
 |awayScore|int?|下注时客队得分|
 |parlayData|ParlayDataInfo|串关信息列表|

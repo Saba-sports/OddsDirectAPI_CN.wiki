@@ -97,7 +97,7 @@ Authorization: Bearer {JWT token}
 #### **ComboInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
 |price|double|赔率|
 |betCount|int|注单数|
 |maxBet|decimal|最大下注限额|

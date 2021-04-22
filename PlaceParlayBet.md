@@ -60,7 +60,7 @@ Authorization: Bearer {JWT token}
 ##### **Combos**
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|ComboType|string|Yes|串关组合，请参考[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|ComboType|string|Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
 |Stake|int|Yes|下注金额|
 
 ## **Response**
@@ -88,7 +88,7 @@ Authorization: Bearer {JWT token}
 |totalStake|int|总下注额|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额|
-|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckPlaceBet]( /nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)再次确认状况)|
+|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckPlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次确认状况)|
 |parlayBetAcceptSec|int|串关下注等待秒数|
 |parlayTicketStatus|string|串关下注状态<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|[**Lucky Parlay专用**] 单注注单信息列表|
@@ -132,7 +132,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |comboPrice|double|此串关组合之赔率|
-|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
 |stake|int|此串关组合之投注金额|
 |betCount|int|此串关组合总注单数|
 |maxBet|decimal|最大投注限额|

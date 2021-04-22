@@ -10,4 +10,4 @@ JWT token 必须包含在对API的每个请求的HTTP header中：
 Authorization: Bearer JWT_Token
 ```
 
-（将 "JWT_Token" 替换为您从[Login API](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Login-API)或 [RefreshToken API](/nextfortune-evo/SportsbookClientAPI_CN/wiki/RefreshToken-API)收到的token。）
+（将 "JWT_Token" 替换为您从[Login API](/Saba-sports/OddsDirectAPI_CN/wiki/Login-API)或 [RefreshToken API](/Saba-sports/OddsDirectAPI_CN/wiki/RefreshToken-API)收到的token。）

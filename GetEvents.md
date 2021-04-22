@@ -12,7 +12,7 @@ Authorization: Bearer {JWT token}
 | query | 使用Odata指定特定格式的查询 |
 | from | 指定赛事开始日期，可以单独输入 |
 | until | 指定赛事结束日期，可以单独输入 |
-| language | 指定欲回应的数据语系，请参阅[Language Table](/nextfortune-evo/SportsbookClientAPI_CN/wiki/Language-Table) |
+| language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 | includeMarkets | 此参数仅在 **/GetEvents** 中使用，指定是否有必要回传market讯息。<br>**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;** 仅筛选指定条件Market信息。<br> **includeMarkets = none;** 将不回传Market信息。|
 
 ## Response
@@ -196,4 +196,4 @@ Authorization: Bearer {JWT token}
 |channelCode|string|视频代码|No|—|
 
 ### **Market**
-盘口相关信息请参阅[GetMarkets]( /nextfortune-evo/SportsbookClientAPI_CN/wiki/GetMarkets)
+盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
