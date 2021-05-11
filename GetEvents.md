@@ -38,6 +38,7 @@ Authorization: Bearer {JWT token}
 	"eventCode": string,
 	"eventStatus": string,
 	"isMainMarket": bool,
+	"kickOffTime": DateTime,
 	"globalShowTime": DateTime,
 	"countryCode": string,
 	"gameSession": int,
@@ -65,6 +66,7 @@ Authorization: Bearer {JWT token}
 |eventCode|string|赛事代码|No|—|
 |eventStatus|string|赛事状态<br>running/closed/postponed/ deleted|No|—|
 |isMainMarket|bool|是否为主要盘口|Yes|$filter=ismainmarket eq true |
+|kickOffTime|DateTime|系统开赛时间 (时区**GMT+0**)|No|—|
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
 |countryCode|string|联赛国别代码|No|—|
 |gameSession|int|赛事比赛有多少节|No|—|
@@ -86,16 +88,20 @@ Authorization: Bearer {JWT token}
 {
 	"homeId": int,
 	"homeName": string,
+	"homeIconUrl": string
 	"awayId": int,
-	"awayName": string
+	"awayName": string,
+	"awayIconUrl": string
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |homeId|int|主队ID|Yes|$filter=homeId eq 17892|
 |homeName|string|主队名称|Yes|$filter=contains(homename,'Field')|
+|homeIconUrl|string|主队队徽URL|No|-|
 |awayId|int|客队ID|Yes|$filter=awayid eq 714227|
 |awayName|string|客队名称 |Yes|$filter=contains(awayname,'Lakers')|
+|awayIconUrl|string|客队队徽URL|No|-|
 
 #### **GameInfo**
 ```
@@ -124,8 +130,8 @@ Authorization: Bearer {JWT token}
 |delayLive|bool|赛事是否延迟|No|—|
 |gameStatus|byte|球赛状态<br>1=PRC; 2=PPen; 3=VAR; 4=Injury; <br>5=Sudden Death |No|—|
 |inPlayTime|string|目前赛事时间|No|—|
-|liveHomeScore|int|主场滚球分数|No|—|
-|liveAwayScore|int|客场滚球分数 |No|—|
+|liveHomeScore|int|主队滚球分数|No|—|
+|liveAwayScore|int|客队滚球分数 |No|—|
 
 #### **SoccerInfo**
 ```

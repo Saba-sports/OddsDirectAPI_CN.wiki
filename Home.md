@@ -9,6 +9,11 @@
 ## 版本信息
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
+### 版本 beta.2
+* 添加 新的staging 环境`apistaging.wx7777.com`，旧的环境将在不久后失效。 
+* 添加 `kickOffTime` & `homeIconUrl` & `awayIconUrl`在`/GetEvents`中。
+* 添加 `GetPromotions`API来获取热门推荐赛事相关信息包含部分盘口信息
+
 ### 版本 beta.1 
 * 添加 `isLive`查询选项在`/GetEvents`中。
 * 添加 `placeOutrightBet`API来下注优胜冠军。

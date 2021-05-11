@@ -18,6 +18,7 @@ SportsBook
 - [GetEvents](/Saba-sports/OddsDirectAPI_CN/wiki/GetEvents)
 - [GetMarkets](/Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
 - [GetOutrights](/Saba-sports/OddsDirectAPI_CN/wiki/GetOutrights)
+- [GetPromotions](/Saba-sports/OddsDirectAPI_CN/wiki/GetPromotions)
 
 Betting
 - [GetSingleTicket](/Saba-sports/OddsDirectAPI_CN/wiki/GetSingleTicket)

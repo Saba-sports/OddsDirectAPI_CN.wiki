@@ -3,7 +3,7 @@
   https://{domain name}/{category}/{version}/{method}.
 - **URL Description**  
   - Domain Name：
-    - **staging**：staging.oneops.net
+    - **staging**：apistaging.wx7777.com
     - **production**：-- 
   - version：
     API版本号，例如beta或V1或更新的版本
