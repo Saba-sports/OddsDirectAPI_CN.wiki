@@ -38,3 +38,4 @@ Reference
 - [Parlay Combo Enumeration (串关组合列表)](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)
 - [BetType Selection Information (投注类型与选项)](/Saba-sports/OddsDirectAPI_CN/wiki/BetType-Selection-Information)
 - [E-Sports Group Enumeration (电子竞技群组列表)](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)
+- [Event Time Parameter Enumeration (赛事时间参数对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Event-Time-Parameter-Enumeration)

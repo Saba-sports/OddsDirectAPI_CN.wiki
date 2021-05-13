@@ -25,7 +25,7 @@
 | E002 | Invalid parameter input | 参数输入无效或不支援 |
 | E003 | Invalid OData query attributes | Odata查询属性无效或不支援|
 | B001 | Failed Execution | 系统执行失败|
-| B002 | Customer Not Found | 系统找不到客户信息 |
+| B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |
 | B004 | Invalidate Vendor Id | 无效的厂商编号 |
 | B005 | Event closed or Invalid market ID | 赛事已关闭或无效的market ID |
