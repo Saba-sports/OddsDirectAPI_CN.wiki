@@ -24,6 +24,7 @@ Authorization: Bearer {JWT token}
 ### **Market**
 ```
 {
+    "sportType": int,
 	"eventId": int,
 	"betType": int,
 	"betTypeName": string,
@@ -65,7 +66,7 @@ Authorization: Bearer {JWT token}
 	{
 	    "key": string,
 	    "keyName": string,
-	    "point": decimal,
+	    "point": decimal?,
 	    "point2": decimal?,
 	    "oddsPrice": OddsPriceInfo
 	}
@@ -75,7 +76,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |key|string|投注类型选项|No|—|
 |keyName|string|投注类型选项名称|No|—|
-|point|decimal|球头|No|—|
+|point|decimal?|球头|No|—|
 |point2|decimal?|球头2 <br>Only for bet type=646;<br> point=HDP, point2=OU|No|—|
 |oddsPrice|OddsPriceInfo|赔率相关信息|No|—|
 

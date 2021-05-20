@@ -40,6 +40,6 @@ Authorization: Bearer {JWT token}
 | leagueId | int | 联赛ID | Yes | $filter=leagueid eq 56038|
 | leagueName | string | 联赛名称 | Yes | $filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 | sportType | int | 体育项目ID | Yes | $filter=sporttype eq 1|
-| sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'basketball'|
+| sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'Basketball'|
 | gameCount | int | 该联赛的赛事数量 | No | —|
 | isParlay | bool | 是否为串关赛事 | Yes | $filter=isparlay eq true|

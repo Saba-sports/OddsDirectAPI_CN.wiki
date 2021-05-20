@@ -43,7 +43,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|体育项目ID|Yes|$filter=sporttype eq 1|
-|sportName|string|体育项目名称|Yes|$filter=sportname eq 'soccer'|
+|sportName|string|体育项目名称|Yes|$filter=sportname eq 'Soccer'|
 |leagueId|int|联赛ID|Yes|$filter=leagueid eq 93816|
 |leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA EURO 2020 - WINNER'  or $filter=contains(leaguename,'UEFA')|
 |eventCode|string|赛事标识符|No|—|

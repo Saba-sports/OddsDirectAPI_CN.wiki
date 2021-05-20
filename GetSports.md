@@ -36,6 +36,6 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 | sportType | int | 体育项目ID | Yes | $filter=sporttype eq 1 |
-| sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'soccer' |
+| sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'Soccer' |
 | gameCount | int | 该体育项目的赛事数量 | No | — |
 | parlayGame | int | 该体育项目的串关赛事数量 | No | — |
