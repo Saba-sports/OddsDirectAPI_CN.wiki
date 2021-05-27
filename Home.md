@@ -9,6 +9,11 @@
 ## 版本信息
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
+### 版本 beta.4
+* 添加 `marketCount`和`marketCategories`参数在`/GetEvents`API中了。
+* 修改 队伍名称的空格字符。
+* 修改 GetEvents API的回應，默认情况下仅返回主要盘口信息。
+
 ### 版本 beta.3
 * 添加 `liveGameCount`参数在`/GetSports`和`/GetLeagues`API中，以获取所有的滚球赛事数量。
 * 修改`/GetMarkets`API，将无意义的球头返回为空（参数`point`格式修改为decimal?)。
@@ -22,5 +27,5 @@ Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释�
 ### 版本 beta.1 
 * 添加 `isLive`查询选项在`/GetEvents`中。
 * 添加 `placeOutrightBet`API来下注优胜冠军。
-* 修改 `/GetMarket`中OddsPriceInfo class 参数修改为decimal格式。
+* 修改 `/GetMarkets`中OddsPriceInfo class 参数修改为decimal格式。
 

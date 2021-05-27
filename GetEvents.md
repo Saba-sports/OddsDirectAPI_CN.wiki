@@ -48,6 +48,8 @@ Authorization: Bearer {JWT token}
 	"isParlay": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
+	"marketCount": int,
+	"marketCategories": int[],
 	"teamInfo": TeamInfo,//Described in a separate table blow.
 	"gameInfo": GameInfo,//Described in a separate table blow.
 	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
@@ -76,6 +78,8 @@ Authorization: Bearer {JWT token}
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
+|marketCount|int|该赛事的所有盘口数量|No|—|
+|marketCategories|int[]|该赛事的所有盘口投注类型|No|—|
 |teamInfo|TeamInfo|团队相关信息|No|—|
 |gameInfo|GameInfo|球赛相关信息|No|—|
 |soccerInfo|SoccerInfo|足球相关信息|No|—|
