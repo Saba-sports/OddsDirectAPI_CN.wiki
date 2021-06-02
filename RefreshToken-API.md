@@ -7,14 +7,14 @@ POST /refreshToken
 
 ```json
 {
-    "VendorID":"XXXXX",
-    "MemberID":"XXXXX"
+    "vendor_id":"XXXXX",
+    "vendor_member_id":"XXXXX"
 }
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| VendorID | string | 厂商编号 |
-| MemberID | string | 会员编号 |
+| vendor_id | string | 厂商编号 |
+| vendor_member_id | string | 会员编号 |
 
 ### Response
 ```json

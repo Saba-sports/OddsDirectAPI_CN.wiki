@@ -9,6 +9,9 @@
 ## 版本信息
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
+### 版本 beta.5
+* 修改 `/login`和`/refreshToken`输入参数。
+
 ### 版本 beta.4
 * 添加 `marketCount`和`marketCategories`参数在`/GetEvents`API中了。
 * 修改 队伍名称的空格字符。

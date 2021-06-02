@@ -132,7 +132,7 @@ Authorization: Bearer {JWT token}
 |isClosed|bool|赛事是否关闭|No|—|
 |inJuryTime|byte|伤停时间|No|—|
 |delayLive|bool|赛事是否延迟|No|—|
-|gameStatus|byte|球赛状态<br>1=PRC; 2=PPen; 3=VAR; 4=Injury; <br>5=Sudden Death |No|—|
+|gameStatus|byte|球赛状态<br>1=PRC(有可能被判红牌); <br>2=PPen(有可能被判点球); <br>3=VAR(视频助理裁判); <br>4=Penalty(点球); <br>5=Injury(球员受伤); <br>6=Sudden Death(骤死赛) |No|—|
 |inPlayTime|string|目前赛事时间|No|—|
 |liveHomeScore|int|主队滚球分数|No|—|
 |liveAwayScore|int|客队滚球分数 |No|—|
