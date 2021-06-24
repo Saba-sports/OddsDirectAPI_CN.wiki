@@ -6,7 +6,7 @@ GET /betting/{version}/GetParlayTickets
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
-#### **使用 json body方式将参数带入请求**
+#### **使用json方式将参数带入请求**
 ```
 {
   "parlayTickets": [

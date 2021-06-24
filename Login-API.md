@@ -2,8 +2,9 @@
 ### Request
 ```http request
 POST /login
+Content-Type: application/json
 ```
-#### **使用form body方式将参数带入请求**
+#### **使用json方式将参数带入请求**
 
 ```json
 {
