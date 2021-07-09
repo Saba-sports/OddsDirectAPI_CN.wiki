@@ -29,7 +29,7 @@ Betting
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
 
 Statement
-- [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetail)
+- [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
 
 Reference 
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
