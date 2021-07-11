@@ -27,11 +27,12 @@ Authorization: Bearer {JWT token}
 ### **Sport**
 ```
 {  
-    "sportType": int  
+    "sportType": int,  
     "sportName": string,  
     "liveGameCount": int,
     "gameCount": int,
-    "parlayGame": int  
+    "parlayGame": int,
+    "outrightGame": int
 } 
 ```
 | Name| Format | Description | Queryable | Query Example |
