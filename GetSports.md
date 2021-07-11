@@ -38,6 +38,8 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 | sportType | int | 体育项目ID | Yes | $filter=sporttype eq 1 |
 | sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'Soccer' |
-| liveGameCount|int|该体育项目的滚球赛事数量|No|-|
+| liveGameCount|int|该体育项目的滚球赛事数量|Yes|$filter=liveGameCount gt 0|
 | gameCount | int | 该体育项目的赛事数量 | No | — |
 | parlayGame | int | 该体育项目的串关赛事数量 | No | — |
+| outrightGame  | int | 该体育项目的优胜冠军赛事数量 | No | — |
+
