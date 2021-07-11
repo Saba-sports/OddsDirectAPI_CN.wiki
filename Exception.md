@@ -46,4 +46,9 @@
 | B020 | SportType is Invalid | 无效的运动类型 |
 | B021 | Under Parlay Count | 低于最低串关赛事数量 |
 | B022 | Lucky Parlay Error | 串关错误 |
+| B023 | Cashout Price Not Found | 未找到实时兑现的价格 |
+| B024 | Event Closed | 赛事已关闭 |
+| B025 | Cannot Cashout | 票不能进行实时兑现 |
+| B026 | Selling Ticket Not Found | 未找到实时兑现的票 |
+| B027 | Cashout Account Not Found | 客户不能进行实时兑现 |
 | UM99 | System is under maintenance | 系统正在维护中 |
