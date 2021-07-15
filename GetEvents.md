@@ -76,6 +76,7 @@ Authorization: Bearer {JWT token}
 |isTest|bool|是否为测试赛事|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
+|isCashout|bool|赛事是否支持实时兑现|Yes|$filter=iscashout eq true|
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|

@@ -2,8 +2,9 @@
 ### Request
 ```http request
 POST /refreshToken
+Content-Type: application/json
 ```
-#### **使用form body方式将参数带入请求**
+#### **使用json方式将参数带入请求**
 
 ```json
 {

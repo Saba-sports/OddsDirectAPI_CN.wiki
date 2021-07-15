@@ -31,7 +31,7 @@
     <tr align="center">
         <td>0</td>
         <td>false</td>
-        <td>false</td>
+        <td>true</td>
         <td align="left">中场休息 H. Time</td>
     </tr>
     <tr align="center">

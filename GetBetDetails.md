@@ -56,6 +56,8 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
+        "cashoutEnable": bool,
+        "cashouts": CashoutDataInfo[],
         "parlayData": ParlayDataInfo[],
         "resettles": ResettlesInfo[]
     }
@@ -101,8 +103,32 @@ Authorization: Bearer {JWT token}
 |eSportGameId|int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
 |homeScore|int?|下注时主队得分|
 |awayScore|int?|下注时客队得分|
+|cashoutEnable|bool|是否可以实时兑现|
+|cashouts|CashoutDataInfo|实时兑现票的信息列表|
 |parlayData|ParlayDataInfo|串关信息列表|
 |resettles|ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
+
+#### **CashoutDataInfo**
+```
+[
+    {
+        "cashoutId": long,
+        "cashoutTime": DateTime,
+        "cashoutStake":decimal
+        "cashoutAmount":decimal
+        "cashoutStatus":string
+        "cashoutSettlementPrice":decimal
+    }
+]
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|cashoutId|long|实时兑现票的ID|
+|cashoutTime|DateTime|实时兑现的交易时间|
+|cashoutStake|decimal|实时兑现的投注额|
+|cashoutAmount|decimal|实时兑现的金额|
+|cashoutStatus|string|实时兑现的注单状态|
+|cashoutSettlementPrice|decimal|实时兑现结算的赢利或亏损金额|
 
 #### **ParlayDataInfo**
 ```
