@@ -5,7 +5,7 @@
 | ------ | ------ | ------ |
 |$filter | 透过URL筛选数据 | $filter=sporttype eq 1|
 |$orderby| 将数据排序<br>- ASC： 从小到大 <br>- DESC： 从大到小 | $orderby=sporttype desc|
-|$top | 指定仅回传前几笔信息 | $top=100|
+|$top | 指定仅回传前几笔信息 | $top=50<br>**$top 最多支援50笔**|
 |$skip | 指定略过前几笔信息| $Skip=50|
 |& | 允许组合使用多个Odata Query项目 | $filter=sporttype eq 1&$top=50|
 

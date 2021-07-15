@@ -9,11 +9,19 @@
 ## 版本信息
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
+### Version beta.6
+* 添加 `isCashout`参数在`/GetEvents`API中。
+* 添加 `outrightGame`参数在`/GetSports`API中。 
+* 添加 `/GetStraming`API来获取体育视频连结。
+* 添加 3个用于Cashout的API`/GetCashoutInfo`,`/SellBack`,`/CheckSellingStatus`。
+* 添加 `cashoutEnabled`&`cashouts` 参数在`/GetEvents`API中。
+* 添加 `streamingOption` & `channelCode`参数在`/GetEvents`API中,並刪除了`virtualgameinfo`參數。
+
 ### 版本 beta.5
 * 修改 `/login`和`/refreshToken`输入参数。
 
 ### 版本 beta.4
-* 添加 `marketCount`和`marketCategories`参数在`/GetEvents`API中了。
+* 添加 `marketCount`和`marketCategories`参数在`/GetEvents`API中。
 * 修改 队伍名称的空格字符。
 * 修改 GetEvents API的回應，默认情况下仅返回主要盘口信息。
 
