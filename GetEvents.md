@@ -50,12 +50,13 @@ Authorization: Bearer {JWT token}
 	"hasLiveMarket": bool,
 	"marketCount": int,
 	"marketCategories": int[],
+	"streamingOption ": int,
+	"channelCode ": string,
 	"teamInfo": TeamInfo,//Described in a separate table blow.
 	"gameInfo": GameInfo,//Described in a separate table blow.
 	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
 	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
 	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
-	"virtualGameInfo": VirtualGameInfo | null//Described in a separate table blow.
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -81,12 +82,13 @@ Authorization: Bearer {JWT token}
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|
 |marketCategories|int[]|该赛事的所有盘口投注类型|No|—|
+|streamingOption|int|视频ID |No|—|
+|channelCode|string|视频代码|No|—|
 |teamInfo|TeamInfo|团队相关信息|No|—|
 |gameInfo|GameInfo|球赛相关信息|No|—|
 |soccerInfo|SoccerInfo|足球相关信息|No|—|
 |tennisInfo|TennisInfo|网球相关信息|No|—|
 |eSportInfo|ESportInfo|电子竞技相关信息|No|—|
-|virtualGameInfo|VirtualGameInfo|虚拟赛事相关信息|No|—|
 
 #### **TeamInfo**
 ```
@@ -193,18 +195,6 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No|—|
 |leagueGroup|string|电子竞技联赛名称|No|—|
 |leagueGroupId|int|电子竞技联赛ID|No|—|
-
-#### **VirtualGameInfo**
-```
-{
-	"streamingOption ": int,
-	"channelCode ": string,
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|streamingOption|int|视频ID |No|—|
-|channelCode|string|视频代码|No|—|
 
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
