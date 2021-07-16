@@ -22,14 +22,16 @@ Authorization: Bearer {JWT token}
 
 ### **PriceInfo**
 ```
-{
-    "key": string,
-    "transId": long,
-    "cashoutEnabled": bool,
-    "minStake": int,
-    "maxStake": int,
-    "cashoutRate": decimal
-}
+[
+    {
+        "key": string,
+        "transId": long,
+        "cashoutEnabled": bool,
+        "minStake": int,
+        "maxStake": int,
+        "cashoutRate": decimal
+    }
+]
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
