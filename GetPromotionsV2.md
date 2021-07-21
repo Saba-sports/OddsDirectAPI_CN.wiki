@@ -16,13 +16,13 @@ Authorization: Bearer {JWT token}
 ```
 {    
     "events": Event[],
-    "markets": Market[]  
+    "markets": Market[] | null 
 } 
 ```
-| Parameter | Format | Description |
+| Name| Format | Description |
 | ------ | ------ | ------ |
-|events|Event array|赛事信息列表|
-|markets|Market array|盘口信息列表|
+| events | Event array | 赛事信息列表|
+| markets | Market array | 盘口信息列表|
 
 ### **Event**
 ```
@@ -47,12 +47,13 @@ Authorization: Bearer {JWT token}
 	"hasLiveMarket": bool,
 	"marketCount": int,
 	"marketCategories": int[],
+	"streamingOption ": int,
+	"channelCode ": string,
 	"teamInfo": TeamInfo,//Described in a separate table blow.
 	"gameInfo": GameInfo,//Described in a separate table blow.
 	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
 	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
 	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
-	"virtualGameInfo": VirtualGameInfo | null//Described in a separate table blow.
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -73,16 +74,18 @@ Authorization: Bearer {JWT token}
 |isTest|bool|是否为测试赛事|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
+|isCashout|bool|赛事是否支持实时兑现|Yes|$filter=iscashout eq true|
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|
 |marketCategories|int[]|该赛事的所有盘口投注类型|No|—|
+|streamingOption|int|视频ID |No|—|
+|channelCode|string|视频代码|No|—|
 |teamInfo|TeamInfo|团队相关信息|No|—|
 |gameInfo|GameInfo|球赛相关信息|No|—|
 |soccerInfo|SoccerInfo|足球相关信息|No|—|
 |tennisInfo|TennisInfo|网球相关信息|No|—|
 |eSportInfo|ESportInfo|电子竞技相关信息|No|—|
-|virtualGameInfo|VirtualGameInfo|虚拟赛事相关信息|No|—|
 
 #### **TeamInfo**
 ```
@@ -189,18 +192,6 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No|—|
 |leagueGroup|string|电子竞技联赛名称|No|—|
 |leagueGroupId|int|电子竞技联赛ID|No|—|
-
-#### **VirtualGameInfo**
-```
-{
-	"streamingOption ": int,
-	"channelCode ": string,
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|streamingOption|int|视频ID |No|—|
-|channelCode|string|视频代码|No|—|
 
 ### **Market**
 ```
