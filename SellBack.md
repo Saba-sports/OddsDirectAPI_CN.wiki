@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /cashout/{version}/SellBack?transId=123456&sellStake=10&cashoutRate=0.7&key=xxxxx
+POST  /cashout/{version}/SellBack?transId=123456&sellStake=10&cashoutRate=0.7&key=xxxxx
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
