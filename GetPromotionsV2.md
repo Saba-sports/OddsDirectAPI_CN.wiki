@@ -2,15 +2,15 @@
 
 ## Request
 ```http request
-GET  /sports/{version}/GetPromotions?OddsType=1&Language=cs
+GET  /sports/{version}/GetPromotionsV2
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
-
 | Parameter | Description |
 | ------ | ------ |
-| OddsType | 盘口赔率类型<br> 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
-| Language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| query | 使用Odata指定特定格式的查询 |
+| language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| includeMarkets | 此参数仅在 **/GetEvents** 中使用，指定是否有必要回传market讯息。<br>**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;** 仅筛选指定条件Market信息。<br> **includeMarkets = none;** 将不回传Market信息。|
 
 ## **Response**
 ```
