@@ -16,12 +16,17 @@ Odds Direct API可以提供我们的客户很好的使用者体验。该API提�
 * [GetMarkets](/Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)             
 * [GetOutrights](/Saba-sports/OddsDirectAPI_CN/wiki/GetOutrights)
 * [GetPromotions](/Saba-sports/OddsDirectAPI_CN/wiki/GetPromotions)
+* [GetStreaming](/Saba-sports/OddsDirectAPI_CN/wiki/GetStreaming)
 * [GetSingleTicket](/Saba-sports/OddsDirectAPI_CN/wiki/GetSingleTicket)   
 * [GetParlayTickets](/Saba-sports/OddsDirectAPI_CN/wiki/GetParlayTickets) 
 * [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet)                 
 * [PlaceParlayBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet)
 * [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 * [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)       
-* [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetail)        
+* [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetail) 
+* [GetCashoutInfo](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfo)
+* [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfoByCustomer)
+* [SellBack](/Saba-sports/OddsDirectAPI_CN/wiki/SellBack)
+* [CheckSellingStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckSellingStatus)
 
 项目拥有详细且完整的参数与属性描述。基于以上功能，您可以轻松构建各种前端页面与体验。
