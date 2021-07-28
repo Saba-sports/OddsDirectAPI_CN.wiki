@@ -24,6 +24,7 @@
 | E001 | Internal Server Error | 服务器发生非预期错误 |
 | E002 | Invalid parameter input | 参数输入无效或不支援 |
 | E003 | Invalid OData query attributes | Odata查询属性无效或不支援|
+| E005 | Invalid Accept-Encoding| 无效的編碼压缩格式 |
 | B001 | Failed Execution | 系统执行失败|
 | B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |

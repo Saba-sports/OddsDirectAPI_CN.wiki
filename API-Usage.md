@@ -23,6 +23,7 @@ Odds Direct API可以拉取及更新数据。
 ```http request
 GET /Sports/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
+Accept-Encoding: br, gzip, deflate
 Authorization: Bearer {JWT token}
 ```
 该结果会以以下方式回应

@@ -4,6 +4,7 @@
 ```http request
 GET  /sports/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
+Accept-Encoding: br, gzip, deflate
 Authorization: Bearer {JWT token}
 ```
 

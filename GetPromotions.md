@@ -4,6 +4,7 @@
 ```http request
 GET  /sports/{version}/GetPromotions
 Accept: application/json
+Accept-Encoding: br, gzip, deflate
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Description |
