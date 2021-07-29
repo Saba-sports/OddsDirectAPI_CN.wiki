@@ -55,7 +55,7 @@
 | 161 |	Exact Home Team Goals  <br>准确的主队总进球 | g0 : 0 goals (0 球)<br> g1 : 1 goal (1 球)<br> g2 : 2 goals (2 球)<br> g3 : 3&over (3 球和以上)|
 | 162 |	Exact Away Team Goals  <br>准确的客队总进球|g0 : 0 goals (0 球)<br> g1 : 1 goal (1 球) <br>g2 : 2 goals (2 球)<br> g3 : 3&over (3 球和以上)|
 | 163 | Result/Total Goals  <br>赛果 / 总进球大小| hu : home/under (主队 / 小) <br>ho : home/over (主队 / 大) <br>du : draw/under (和局 / 小) <br>do : draw/over (和局 / 大) <br>au: away/under (客队 / 小) <br>ao: away/over (客队 / 大)|
-| 164 | Extra Time Next Goal <br>加时赛下一个进球|1: 主队<br>x: 无<br>2: 客队|
+| 164 | Extra Time Next Goal <br>加时赛下一个进球|1 : 主队<br>x : 无<br>2 : 客队|
 | 165 | Extra Time 1H Correct Score  <br>加时赛上半场波胆|0:0 – 0 比 0<br>1:0 – 1 比 0<br>2:0 – 2 比 0<br>0:1 – 0 比 1<br>1:1 – 1 比 1<br>0:2 – 0 比 2|
 | 166 | Extra Time Correct Score  <br>加时赛波胆|0:0 – 0 比 0<br>1:0 – 1 比 0<br>2:0 – 2 比 0<br>3:0 – 3 比 0<br>0:1 – 0 比 1<br>1:1 – 1 比 1<br>2:1 – 2 比 1<br>0:2 – 0 比 2<br>1:2 – 1 比 2<br>0:3 – 0 比 3|
 | 167 | Extra Time 1H 1X2  <br>加时赛上半场独赢盘|1 : 主队<br>x : 和局<br>2 : 客队|
@@ -66,7 +66,7 @@
 | 172 | Result And First Team To Score <br>赛果 /最先进球的球队| hh : for home/home (主队 / 主队)<br> ha : for home/away (主队 / 客队)<br> dh : for draw/home (和局 / 主队)<br> ah : for away/home (客队 / 主队)<br> aa : for away/away (客队 / 客队)<br> da : for draw/away (和局 /  客队)<br>no : for none (无进球)|
 | 173 | Extra Time Yes/No <br>加时赛 – 是/否|y : 是<br>n : 否|
 | 174 | Extra Time And Goal <br>加时赛/进球|y : 是 <br>n : 否|
-| 175 | Match Decided Method <br>获胜的方式|hr : 主队 / 正规赛<br>he: 主队 / 加时赛hp: 主队 / 点球决胜ar: 客队 / 正规赛ae: 客队 / 加时赛ap: 客队 / 点球决胜|
+| 175 | Match Decided Method <br>获胜的方式|hr : 主队 / 正规赛<br>he : 主队 / 加时赛<br>hp : 主队 / 点球决胜<br>ar : 客队 / 正规赛<br>ae : 客队 / 加时赛<br>ap : 客队 / 点球决胜|
 | 176 | First Ten Minutes 1X2 <br>前 10 分钟独赢盘|1 : 主队<br>X : 和<br>2 : 客队|
 | 177 | 2H 1X2 <br>下半场独赢盘| 1 : for 2H.1 (主队) <br>X : for 2H.X (和局)<br> 2 : for 2H.2 (客队)|
 | 178 | 2H Over/Under <br>下半场大小盘|o : 大<br>u : 小|
@@ -159,10 +159,10 @@
 | 423 | First Team 3 Goals <br>最先进三个球的球队| h : home (主队)<br> a : away (客队)<br> n : neither (没有)|
 | 424 | First Goal Method <br>第一个进球方式| s : shot (射门)<br> h : header (头射)<br> p : penalty (罚球)<br> fk : free kick (任意球)<br> og : own goal (乌龙球)<br> ng : no goal (没进球)|
 | 425 | To Win From Behind <br>落后反超获胜的球队| h : Home (主队)<br> a : Away (客队)|
-| 426 | 1h Winning Margin <br>上半场净胜球数| h1 : home to win by 1 goal (主队净胜 1 球)<br> h2+ : home to win by 2up goals (主队净胜 2 球以上)<br> d : score draw (和局)<br> a1 : away to win by 1 goal (客队净胜 1 球)<br> a2+ : away to win by 2up goals (客队净胜 2 球以上) ng : no goal (没进球)|
+| 426 | 1h Winning Margin <br>上半场净胜球数| h1 : home to win by 1 goal (主队净胜 1 球)<br> h2+ : home to win by 2up goals (主队净胜 2 球以上)<br> d : score draw (和局)<br> a1 : away to win by 1 goal (客队净胜 1 球)<br> a2+ : away to win by 2up goals (客队净胜 2 球以上) <br>ng : no goal (没进球)|
 | 427 | 1H Both Teams To Score <br>上半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
 | 428 | 2H Odd/Even <br>下半场单双盘| O : bet Odd (单)<br> E : bet Even (双)|
-| 429 | Exact 2nd Half Goals <br>准确的下半场总进球|0 : No Goal (没进球)<br>1 : 1 Goal (进 1 球)<br>2 : 2 Goals (进 2 球)<br>3-Over : 3-Over (进3球以上)|
+| 429 | Exact 2nd Half Goals <br>准确的下半场总进球|0 : No Goal (没进球)<br>1 : 1 Goal (进 1 球)<br>2 : 2 Goals (进 2 球)<br>3-over : 3-Over (进3球以上)|
 | 430 | 2H 1X2 <br>下半场独赢盘| 1 : for 2H.1 (主队) <br>X : for 2H.X (和局)<br> 2 : for 2H.2 (客队)|
 | 431 | 2H Double Chance <br>下半场双重机会| HD : for Home/Draw (主队 /  和局)<br> HA : for Home/Away (主队 / 客队)<br> DA : for Draw/Away (和局 / 客队)|
 | 432 | 2H Draw No Bet <br>下半场获胜球队| h:  主队 <br>a:  客队|
