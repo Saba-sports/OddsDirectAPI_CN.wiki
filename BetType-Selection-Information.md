@@ -75,7 +75,7 @@
 | 181 | 1H Exact Home Team Goals<br>上半场准确的主队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
 | 182 | 1H Exact Away Team Goals<br>上半场准确的客队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
 | 184 | 2H Odd/Even <br>下半场单双盘| O : bet Odd (单)<br> E : bet Even (双)|
-| 185 | 2H Draw No Bet <br>下半场获胜球队| h:  主队 <br>a:  客队|
+| 185 | 2H Draw No Bet <br>下半场获胜球队| h : 主队 <br>a : 客队|
 | 186 | 2H Double Chance <br>下半场双重机会| HD : for Home/Draw (主队 /  和局)<br> HA : for Home/Away (主队 / 客队)<br> DA : for Draw/Away (和局 / 客队)|
 | 187 | Exact 2H Goals <br>准确的下半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球和以上|
 | 188 | 1H Both Teams To Score <br>上半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
@@ -272,7 +272,7 @@
 | 642 | Double Quarter Winner  <br>双节皆胜者| h12 :  第 1 节和第 2 节由主队获胜<br> h13 :  第 1 节和第 3 节由主队获胜<br>h14 :  第 1 节和第 4 节由主队获胜 <br>h23 : 第 2 节和第 3 节由主队获胜<br>h24 : 第 2 节和第 4 节由主队获胜<br>h34 : 第 3 节和第 4 节由主队获胜<br>a12 : 第 1 节和第 2 节由客队获胜<br>a13 : 第 1 节和第 3 节由客队获胜<br>a14 : 第 1 节和第 4 节由客队获胜<br>a23 : 第 2 节和第 3 节由客队获胜<br>a24 : 第 2 节和第 4 节由客队获胜<br>a34 :  第 3 节和第 4 节由客队获胜 <br>aos12 : 第 1 节和第 2 节出現和局或二队各赢一节<br>aos13 : 第 1 节和第 3 节出現和局或二队各赢一节<br>aos14 : 第 1 节和第 4 节出現和局或二队各赢一节<br>aos23 : 第 2 节和第 3 节出現和局或二队各赢一节<br>aos24 :  第 2 节和第 4 节出現和局或二队各赢一节 <br>aos34 :  第 3 节和第 4 节出現和局或二队各赢一节|
 | 643 | Highest Scoring Quarter  <br>得分最多的赛节| 1q : Quarter 1 (第 1 赛节) <br>2q : Quarter 2 (第 2 赛节) <br>3q : Quarter 3 (第 3 赛节) <br>4q : Quarter 4 (第 4 赛节) <br>tie : Tie (一样多)|
 | 644 | Quarter Correct Score <br>赛节正确比分|2:1 : 2-1<br>3:0 : 3-0<br>3:1 : 3-1<br>4:0 : 4-0<br>2:2 : 2-2 <br>1:2 : 1-2<br>0:3 : 0-3<br>1:3 : 1-3<br>0:4 : 0-4<br>aos : AOS (其他比分)|
-| 645 | 1st Half/2nd Half Result <br>上/下半场结果| hh : Home/Home (主队/主队)<br>hd : Home/Draw (主队/和局)<br>ha : Home/Away (主队/客队)<br>dh : Draw/Home (和局/主队) <br>dd : Draw/Draw (和局/和局)<br>da : Draw/Away (和局/客队)<br>ah : Away/Home (客队/主队)<br>ad : Away/Draw (客队/和局) <br>aa : Away/Away (客队/客队)|
+| 645 | 1st Half/2nd Half Result <br>上/下半场结果| hh : Home/Home (主队/主队)<br>hd : Home/Draw (主队/和局)<br>ha : Home/Away (主队/客队)<br>dh : Draw/Home (和局/主队) <br>da : Draw/Away (和局/客队)<br>ah : Away/Home (客队/主队)<br>ad : Away/Draw (客队/和局) <br>aa : Away/Away (客队/客队)|
 | 646 | Match Handicap & Total <br>比赛让分和总分| ho : Home team handicap & Over (主队/大) <br>hu : Home team handicap & under (主队/小) <br>ao : Away team handicap & Over (客队/大) <br>au : Away team handicap & Under (客队/小)|
 | 701 | Match Handicap<br> 比赛让局|h : Home Team (主队) <br>a : Away Team (客队)|
 | 702 | Match Number of Games <br>比赛局数盘|o : Over ( 大 ) <br>u: Under (小)|
