@@ -25,6 +25,7 @@
 | E002 | Invalid parameter input | 参数输入无效或不支援 |
 | E003 | Invalid OData query attributes | Odata查询属性无效或不支援|
 | E004 | ClientIP Is Invalid | 客户ip无效或不支援 |
+| E005 | Invalid Accept-Encoding| 无效的編碼压缩格式 |
 | B001 | Failed Execution | 系统执行失败|
 | B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |

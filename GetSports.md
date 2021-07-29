@@ -4,6 +4,7 @@
 ```http request
 GET  /sports/{version}/GetSports?until=2021-02-28&language=cs
 Accept: application/json
+Accept-Encoding: br, gzip, deflate
 Authorization: Bearer {JWT token}
 ```
 
