@@ -43,6 +43,7 @@
 | 42 |Wrestling | 角力 |
 | 43 |E Sports | 电子竞技 |
 | 44 |Muay Thai | 泰拳 |
+| 45 |BeachVolleyball | 沙滩排球 |
 | 50 |Cricket | 板球 |
 | 55 |Finance | 金融 |
 | 99 |Other Sports | 其他 |

@@ -53,11 +53,12 @@ Authorization: Bearer {JWT token}
 	"marketCategories": int[],
 	"streamingOption ": int,
 	"channelCode ": string,
-	"teamInfo": TeamInfo,//Described in a separate table blow.
-	"gameInfo": GameInfo,//Described in a separate table blow.
-	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
-	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
-	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
+	"teamInfo": TeamInfo,
+	"gameInfo": GameInfo,
+	"soccerInfo": SoccerInfo | null,
+	"tennisInfo": TennisInfo | null,
+	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
+	"eSportInfo": ESportInfo | null,
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -89,6 +90,7 @@ Authorization: Bearer {JWT token}
 |gameInfo|GameInfo|球赛相关信息|No|—|
 |soccerInfo|SoccerInfo|足球相关信息|No|—|
 |tennisInfo|TennisInfo|网球相关信息|No|—|
+|beachVolleyBallInfo|BeachVolleyBallInfo|沙滩排球相关信息|No|—|
 |eSportInfo|ESportInfo|电子竞技相关信息|No|—|
 
 #### **TeamInfo**
@@ -176,6 +178,26 @@ Authorization: Bearer {JWT token}
 |awayPointScore|string|客队目前局数比分|No|—|
 |currentSet|int|目前盘数|No|—|
 |currentServe|int|目前发球方|No|—|
+
+#### **BeachVolleyBallInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"currentSet": int,
+	"currentServe": int,
+	"playerInjury": int,
+	"isRain" bool`
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|currentSet|int|目前盘数|No|—|
+|currentServe|int|目前发球方|No|—|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
+|isRain|bool|是否为雨天|No|—|
 
 #### **ESportInfo**
 ```
