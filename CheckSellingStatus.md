@@ -26,3 +26,9 @@ Authorization: Bearer {JWT token}
 | soldStake | decimal | 兑现的注额 |
 | paid | decimal | 兑现的金额 |
 
+## ErrorCode Enumeration
+| Error Code| 显示讯息 | 说明描述 | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | 服务器发生非预期错误 |
+| E002 | Invalid parameter input | 参数输入无效或不支援 |
+| B026 | Selling Ticket Not Found | 未找到实时兑现的票 |

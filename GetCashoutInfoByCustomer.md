@@ -39,3 +39,7 @@ Authorization: Bearer {JWT token}
 | maxStake | int | 最高实时兑现注額|
 | cashoutRate| decimal | 实时兑现率|
 
+## ErrorCode Enumeration
+| Error Code| 显示讯息 | 说明描述 | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | 服务器发生非预期错误 |
