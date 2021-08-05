@@ -9,6 +9,9 @@
 ## 版本信息
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
+### Version beta.7
+* 添加 `clockDirection`&`seconds`参数在`/GetEvents`API中。
+
 ### Version beta.6
 * 添加 `isCashout`参数在`/GetEvents`API中。
 * 添加 `outrightGame`参数在`/GetSports`API中。 
