@@ -8,7 +8,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-| transId | long | Yes |沙巴注单号码|
+| transId | string | Yes |沙巴注单号码<br>使用 "*,*" 区隔注单号码|
 
 ## Response
 ```
@@ -42,3 +42,10 @@ Authorization: Bearer {JWT token}
 | maxStake | int | 最高实时兑现注額|
 | cashoutRate| decimal | 实时兑现率|
 
+## ErrorCode Enumeration
+| Error Code| 显示讯息 | 说明描述 | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | 服务器发生非预期错误 |
+| E002 | Invalid parameter input | 参数输入无效或不支援 |
+| B019 | Transaction Id Not Found<br>Transaction Id Not Found; TransId:xxx | 找不到对应注单编号<br>多票请求时会响应哪个事务id有问题。 |
+| B023 | Cashout Price Not Found<br>Cashout Price Not Found; TransId:xxx | 未找到实时兑现的价格<br>多票请求时会响应哪个事务id有问题。 |

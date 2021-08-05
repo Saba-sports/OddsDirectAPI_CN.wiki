@@ -50,3 +50,12 @@ Authorization: Bearer {JWT token}
 | minStake | int | 最低实时兑现注額|
 | maxStake | int | 最高实时兑现注額|
 | cashoutRate| decimal | 实时兑现率|
+
+## ErrorCode Enumeration
+| Error Code| 显示讯息 | 说明描述 | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | 服务器发生非预期错误 |
+| E002 | Invalid parameter input | 参数输入无效或不支援 |
+| B019 | Transaction Id Not Found | 找不到对应注单编号 |
+| B025 | Cannot Cashout | 票不能进行实时兑现 |
+| B027 | Cashout Account Not Found | 客户不能进行实时兑现 |
