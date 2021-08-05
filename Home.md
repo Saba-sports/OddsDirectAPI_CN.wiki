@@ -10,7 +10,10 @@
 Odds Direct API 当前为**beta**版本。**Server-Side Event**将在未来释出
 
 ### Version beta.7
-* 添加 `clockDirection`&`seconds`参数在`/GetEvents`API中。
+* 添加 `clockDirection`&`seconds`参数在`/GetEvents`API中, 以支援更详细的赛事时间细节。
+* 添加 `beachVolleyBallInfo`参数在`/GetEvents`API中, 以支援沙滩排球的赛事相关信息。
+* 添加 API所需的壓縮協議(Accept-Encoding)。
+* 修改 GetCashoutInfo API, 以支援多筆票券查詢实时兑现相关信息。
 
 ### Version beta.6
 * 添加 `isCashout`参数在`/GetEvents`API中。

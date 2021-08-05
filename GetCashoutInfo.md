@@ -1,4 +1,4 @@
-﻿此API用于获取实时兑现相关信息
+此API用于获取实时兑现相关信息
 
 ## Request
 ```http request
@@ -8,7 +8,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-| transId | string | Yes |沙巴注单号码<br>使用 "*,*" 区隔注单号码|
+| transIds | string | Yes |沙巴注单号码<br>使用 "*,*" 区隔注单号码|
 
 ## Response
 ```
