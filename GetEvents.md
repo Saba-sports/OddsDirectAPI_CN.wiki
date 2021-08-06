@@ -134,7 +134,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |livePeriod|byte|目前进行到第几节|No|—|
-|clockDirection|string|赛事时间计算方式<br>ins：从0开始计数到赛事结束<br> dec：从特定值开始计数到0|No|—|
+|clockDirection|string|赛事时间计算方式<br>inc：从0开始计数到赛事结束<br> dec：从特定值开始计数到0|No|—|
 |seconds|int|当前赛事时间以秒为单位|No|—|
 |isNeutral|bool|是否为中立场|No|—|
 |isHt|bool|是否为中场休息|No|—|
