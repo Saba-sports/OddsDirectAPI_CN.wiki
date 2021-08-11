@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /sports/{version}/GetStreaming
+GET  /sports/{version}/GetStreaming?sportType=xx&streamingOption=xx&channelCode=xx
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
 Authorization: Bearer {JWT token}
