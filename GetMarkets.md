@@ -58,7 +58,7 @@ Authorization: Bearer {JWT token}
 |resourceId|string|资源 ID |No|—|
 |category|int|投注类型分类<br>0: None (主要) ; <br>1: FullTime (全场) ; <br>2: Half (半场) ; <br>3: Corners (角球) ; <br>4: Bookings (罚牌) ; <br>5: Intervals (区间) ; <br>6: Specials (特别产品) ; <br>7: Players (选手) ; <br>8: ExtraTime (加时) ; <br>9: FastMarket (快速盘口) ; <br>10: Quarter (节) ; <br>11-19: E-Sports Map 1-9|No|—|
 |sort|int|排序<br>when bet type=1,3,7,8 and have multiple point.|No|—|
-|combo|int|赛事串关限制|No|—|
+|combo|int|赛事串关数量限制<br>0 : 该盘口不支持串关<br>2 : 下注时最少需要选2种组合<br>3 : 下注时最少需要选3种组合|No|—|
 |selections|SelectionInfo[]|盘口赔率项目列表|No|—|
 
 #### **SelectionInfo**
