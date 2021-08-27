@@ -53,4 +53,8 @@
 | B025 | Cannot Cashout | 票不能进行实时兑现 |
 | B026 | Selling Ticket Not Found | 未找到实时兑现的票 |
 | B027 | Cashout Account Not Found | 客户不能进行实时兑现 |
+| B028 | Customer Closed | 会员账号已关闭 |
+| B029 | Parlay MaxBet Less Than MinBet | 串关最大投注额小于最小投注额 |
+| B030 | Parlay No Combo Available | 超过最大 payout 请减少串关数量 |
+| B031 | Parlay Exceeds MaxMarkets | 超过最多可串关数量(最多仅支持串 20 场) |
 | UM99 | System is under maintenance | 系统正在维护中 |
