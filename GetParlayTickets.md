@@ -33,12 +33,12 @@ Authorization: Bearer {JWT token}
 |ParlayTickets|ParlayTicketInfo Array|Yes|串关注单相关信息|
 
 #### **ParlayTicketInfo**
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|SportType|int|Yes|体育项目 ID|
-|MarketId|int|Yes|盘口ID|
-|Point|decimal|Yes|球头|
-|Key|string|Yes|投注类型选项|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|SportType|int| |Yes|体育项目 ID|
+|MarketId|int| |Yes|盘口ID|
+|Point|decimal| 8.2|Yes|球头|
+|Key|string|10|Yes|投注类型选项|
 
 ## **Response**
 ```

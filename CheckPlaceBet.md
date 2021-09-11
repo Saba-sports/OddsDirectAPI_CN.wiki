@@ -6,9 +6,9 @@ GET /betting/{version}/CheckPlaceBet?VendorTransId=123456
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|VendorTransId|string|Yes|厂商注单号码|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|VendorTransId|string|50|Yes|厂商注单号码|
 
 ## **Response**
 ```

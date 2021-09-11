@@ -1,4 +1,4 @@
-﻿此API用于下注串关的注单
+此API用于下注串关的注单
 
 ## **Request**
 ```http request
@@ -41,27 +41,27 @@ Authorization: Bearer {JWT token}
 |BetInfo|BetInfo|Yes|下注相关信息|
 
 #### **BetInfo**
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|VendorTransId|string|Yes|厂商注单号码|
-|PriceOption|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
-|Tickets|Tickets Array|Yes|注单相关信息|
-|Combos|Combos Array|Yes|串关赛事相关信息|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ |----- | ------ |
+|VendorTransId|string|50|Yes|厂商注单号码|
+|PriceOption|byte|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
+|Tickets|Tickets Array| |Yes|注单相关信息|
+|Combos|Combos Array| |Yes|串关赛事相关信息|
 
 ##### **Tickets**
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|SportType|int|Yes|体育项目ID |
-|MarketId|int|Yes|盘口ID|
-|Point|decimal|Yes|球头|
-|Key|string|Yes|投注类型选项|
-|Price|decimal|Yes|赔率|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|SportType|int| |Yes|体育项目ID |
+|MarketId|int| |Yes|盘口ID|
+|Point|decimal|8.2|Yes|球头|
+|Key|string|10|Yes|投注类型选项|
+|Price|decimal|8.2|Yes|赔率|
 
 ##### **Combos**
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|ComboType|string|Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
-|Stake|int|Yes|下注金额|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|ComboType|string| |Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|Stake|int| |Yes|下注金额|
 
 ## **Response**
 ```

@@ -7,13 +7,13 @@ Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|VendorTransId|string|Yes|厂商注单号码|
-|SportType|int|Yes|体育项目 ID|
-|Orid|int|Yes|优胜冠军赔率ID|
-|Price|decimal|Yes|赔率|
-|Stake|int|Yes|下注金额|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|VendorTransId|string|50|Yes|厂商注单号码|
+|SportType|int| |Yes|体育项目 ID|
+|Orid|int| |Yes|优胜冠军赔率ID|
+|Price|decimal|8.2|Yes|赔率|
+|Stake|int| |Yes|下注金额|
 
 ## **Response**
 ```

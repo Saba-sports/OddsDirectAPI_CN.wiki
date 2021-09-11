@@ -69,7 +69,7 @@ Authorization: Bearer {JWT token}
 |leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274|
 |eventCode|string|赛事代码|No|—|
-|eventStatus|string|赛事状态<br>running/closed/postponed/ deleted|No|—|
+|eventStatus|string|赛事状态<br>running/ closed/ postponed/ deleted|No|—|
 |isMainMarket|bool|是否为主要盘口|Yes|$filter=ismainmarket eq true |
 |kickOffTime|DateTime|系统开赛时间 (时区**GMT+0**)|No|—|
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
@@ -142,7 +142,7 @@ Authorization: Bearer {JWT token}
 |isClosed|bool|赛事是否关闭|No|—|
 |inJuryTime|byte|伤停时间|No|—|
 |delayLive|bool|赛事是否延迟|No|—|
-|gameStatus|byte|球赛状态<br>1=PRC(有可能被判红牌); <br>2=PPen(有可能被判点球); <br>3=VAR(视频助理裁判); <br>4=Penalty(点球); <br>5=Injury(球员受伤); <br>6=Sudden Death(骤死赛) |No|—|
+|gameStatus|byte|球赛状态<br>1=PRC(有可能被判红牌) <br>2=PPen(有可能被判点球) <br>3=VAR(视频助理裁判) <br>4=Penalty(点球) <br>5=Injury(球员受伤) <br>6=Sudden Death(骤死赛) |No|—|
 |inPlayTime|string|目前赛事时间|No|—|
 |liveHomeScore|int|主队滚球分数|No|—|
 |liveAwayScore|int|客队滚球分数 |No|—|
@@ -217,7 +217,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |bestOfMap|int|Best Of Map标识会打几个地图|No|—|
-|isStartingSoon|bool|S是否即将开赛|No|—|
+|isStartingSoon|bool|是否即将开赛|No|—|
 |moveBO3Down|bool|控制是否显示网页的旗帜 |No|—|
 |overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No|—|
 |leagueGroup|string|电子竞技联赛名称|No|—|

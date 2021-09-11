@@ -7,12 +7,12 @@ Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|SportType|int|Yes|体育项目 ID|
-|MarketId|int|Yes|盘口ID |
-|key|string|Yes|投注类型选项|
-|OddsType|int|--|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|SportType|int| |Yes|体育项目 ID|
+|MarketId|int| |Yes|盘口ID |
+|key|string|10|Yes|投注类型选项|
+|OddsType|int| |--|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 
 
 ## **Response**
