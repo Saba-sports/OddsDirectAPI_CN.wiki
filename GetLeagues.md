@@ -23,7 +23,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description |
 | ------ | ------ | ------ |
-| leagues | array| league讯息列表 |
+| leagues | array| 联赛讯息列表 |
 
 ### **League**
 ```
@@ -43,6 +43,6 @@ Authorization: Bearer {JWT token}
 | leagueName | string | 联赛名称 | Yes | $filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 | sportType | int | 体育项目ID | Yes | $filter=sporttype eq 1|
 | sportName | string | 体育项目名称 | Yes | $filter=sportname eq 'Basketball'|
-| liveGameCount|int|该体育项目的滚球赛事数量|No|—|
-| gameCount | int | 该联赛的赛事数量 | No | —|
+| liveGameCount|int|该联赛的滚球赛事数量|No|—|
+| gameCount | int | 该联赛的非滚球赛事数量 | No | —|
 | isParlay | bool | 是否为串关赛事 | Yes | $filter=isparlay eq true|

@@ -1,0 +1,13 @@
+﻿Sports End Point
+- [GetSports](/Saba-sports/OddsDirectAPI_CN/wiki/GetSports)
+- [GetSports_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetSports-push)
+- [GetLeagues](/Saba-sports/OddsDirectAPI_CN/wiki/GetLeagues)
+- [GetLeagues_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetLeagues-push)
+- [GetEvents](/Saba-sports/OddsDirectAPI_CN/wiki/GetEvents)
+- [GetEvents_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetEvents-push)
+- [GetMarkets](/Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
+- [GetMarkets_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets-push)
+- [GetOutrights](/Saba-sports/OddsDirectAPI_CN/wiki/GetOutrights)
+- [GetOutrights_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetOutrights-push)
+- [GetPromotions](/Saba-sports/OddsDirectAPI_CN/wiki/GetPromotions)
+- [GetStreaming](/Saba-sports/OddsDirectAPI_CN/wiki/GetStreaming)
