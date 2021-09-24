@@ -11,6 +11,7 @@ Accept: text/event-stream
 | ------ | ------ |
 | query | 使用Odata指定特定格式的查询|
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| token | 透过 /login或/refreshToken 获得JWT token |
 
 ## Response
 ```

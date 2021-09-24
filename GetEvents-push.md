@@ -14,7 +14,7 @@ Accept: text/event-stream
 | until | 指定赛事结束日期，可以单独输入 |
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 | includeMarkets | 此参数仅在 **/GetEvents** 中使用，指定是否有必要回传market讯息。<br>**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;** 仅筛选指定条件Market信息。<br> **includeMarkets = none;** 将不回传Market信息。|
-
+| token | 透过 /login或/refreshToken 获得JWT token |
 ## Response
 ```
 "id": long,

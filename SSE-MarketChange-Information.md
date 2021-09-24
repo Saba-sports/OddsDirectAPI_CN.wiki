@@ -28,6 +28,7 @@
 |marketId|int|盘口ID|
 |isLive|bool|是否为滚球赛事|
 |marketStatus|string|盘口状态<br>running / suspend / closePrice / closed|
+|sort|int|排序球头<br>当投注类型bet type=1,3,7,8且有多球头时|
 |selections|SelectionInfo[]|盘口赔率项目列表|
 
 #### SelectionInfo

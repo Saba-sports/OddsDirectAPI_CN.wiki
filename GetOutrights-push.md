@@ -13,6 +13,7 @@ Accept: text/event-stream
 | from | 指定赛事开始日期，可以单独输入 |
 | until | 指定赛事结束日期，可以单独输入 |
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| token | 透过 /login或/refreshToken 获得JWT token |
 
 ## Response
 ```
