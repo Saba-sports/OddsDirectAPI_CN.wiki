@@ -5,6 +5,7 @@
 ```http request
 GET  /sports/stream/{version}/GetLeagues?from=2021-02-28&language=cs
 Accept: text/event-stream
+Accept-Encoding: br, gzip, deflate(如果可以使用Header)
 ```
 
 | Parameter | Description |
@@ -67,3 +68,14 @@ Accept: text/event-stream
 | ------ | ------ | ------ |
 |leagueId|int|联赛ID| 
 |isParlay|bool|是否为串关赛事| 
+
+## Status Enumeration
+| status状态代码 | message显示讯息 | 说明描述 | 
+| ------ | ------ | ------ |
+|0|Success|成功|
+|1|InitialData|初始數據|
+|3|Reset|重新连接|
+|97|Invalid Accept-Encoding|无效的編碼压缩格式|
+|98|Invalid OData query attributes|Odata查询属性无效或不支援|
+|99|System under maintenance|系统正在维护中|
+|100|Internal Server Error|服务器发生非预期错误|
