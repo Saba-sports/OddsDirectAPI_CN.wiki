@@ -108,7 +108,7 @@ Authorization: Bearer {JWT token}
 #### **PriceInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|stateCode|int|该串关选择的状态代码<br>0 ： 可下注状态<br>12 ： 赔率调整中<br>18 ： [**E-Sport 专用**] 赛事状态改变 ( **In-Play** 和 **Starting Soon**)<br>22 ： 赛事比分改变<br>23 ： 赛事球头改变|
+|stateCode|int|该串关选择的状态代码<br>0 ： 可下注状态<br>6 ： 球头已不存在<br>12 ： 赔率调整中<br>18 ： [**E-Sport 专用**] 赛事状态改变 ( **In-Play** 和 **Starting Soon**)<br>22 ： 赛事比分改变<br>23 ： 赛事球头改变|
 |stateMessage|string|该串关选择的状态信息 |
 |currentPrice|decimal|投注当下实时赔率|
 |marketId|int|盘口ID|

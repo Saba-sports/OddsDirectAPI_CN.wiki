@@ -1,6 +1,6 @@
 ﻿极速数据源(Odds Direct API)提供以下协议：
 * HTTP（用于拉取及查询数据）
-* SSE（目前尚无支持）。
+* [SSE](https://en.wikipedia.org/wiki/Server-sent_events) （用于訂閱推送数据）。
 
 
 极速数据源(Odds Direct API)提供了：

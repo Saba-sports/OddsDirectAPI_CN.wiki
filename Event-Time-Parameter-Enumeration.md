@@ -164,31 +164,31 @@
     <tr>
         <td>3</td>
         <td>1</td>
-        <td>true</td>
+        <td>false</td>
         <td>地图 1 进行中<br>Map 1 is ongoing</td>
     </tr>
     <tr>
         <td>3</td>
-        <td>1</td>
+        <td>2</td>
         <td>true</td>
         <td>地图 1 结束, 地图 2 准备中<br>Map 1 ended and before Map 2 start</td>
     </tr>
     <tr>
         <td>3</td>
-        <td>1</td>
-        <td>true</td>
+        <td>2</td>
+        <td>false</td>
         <td>地图 2 进行中<br>Map 2 is ongoing</td>
     </tr>
     <tr>
         <td>3</td>
-        <td>1</td>
+        <td>3</td>
         <td>true</td>
         <td>地图 2 结束, 地图 3 准备中<br>Map 2 ended and before Map 3 start</td>
     </tr>
     <tr>
         <td>3</td>
-        <td>1</td>
-        <td>true</td>
+        <td>3</td>
+        <td>false</td>
         <td>地图 3 进行中<br>Map 3 is ongoing</td>
     </tr>
 </table>
