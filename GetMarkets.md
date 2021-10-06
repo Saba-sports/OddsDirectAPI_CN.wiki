@@ -26,21 +26,20 @@ Authorization: Bearer {JWT token}
 ```
 {
     "sportType": int,
-	"eventId": int,
-	"betType": int,
-	"betTypeName": string,
-	"sportType": int,
-	"marketId": int,
-	"maxBet": decimal,
-	"isLive": bool,
-	"marketStatus": string,
-	"gameMap": short?,
-	"gameRound": short?,
-	"resourceId": string,
-	"category": int,
-	"sort": int,
-	"combo": int,
-	"selections": SelectionInfo[]
+    "eventId": int,
+    "betType": int,
+    "betTypeName": string,
+    "marketId": int,
+    "maxBet": decimal,
+    "isLive": bool,
+    "marketStatus": string,
+    "gameMap": short?,
+    "gameRound": short?,
+    "resourceId": string,
+    "category": int,
+    "sort": int,
+    "combo": int,
+    "selections": SelectionInfo[]
 }
 ```
 | Name| Format | Description | Queryable | Query Example |

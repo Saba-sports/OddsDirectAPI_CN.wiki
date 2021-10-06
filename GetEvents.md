@@ -47,6 +47,7 @@ Authorization: Bearer {JWT token}
 	"isTest": bool,
 	"isLive": bool,
 	"isParlay": bool,
+	"isCashout": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
 	"marketCount": int,

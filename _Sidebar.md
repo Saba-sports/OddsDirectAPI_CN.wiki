@@ -47,6 +47,7 @@ Statement
 Reference 
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
 - [Language Table (语系对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)
+- [Country Table (国别对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Country-Table)
 - [Currency Table (币别对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Currency-Table)
 - [Parlay Combo Enumeration (串关组合列表)](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)
 - [BetType Selection Information (投注类型与选项)](/Saba-sports/OddsDirectAPI_CN/wiki/BetType-Selection-Information)
