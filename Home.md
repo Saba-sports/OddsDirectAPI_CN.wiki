@@ -7,7 +7,7 @@
 
 
 ## 版本信息
-极速数据源(Odds Direct API)当前为**beta**版本。**Server-Side Event**将在未来释出
+极速数据源(Odds Direct API)当前为**beta**版本。
 
 ### Version beta.8
 * 添加 `/GetAnnouncement`API, 透过指定时间区间获取区间内之平台公告。
