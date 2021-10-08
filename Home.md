@@ -10,6 +10,7 @@
 极速数据源(Odds Direct API)当前为**beta**版本。
 
 ### Version beta.8
+* 添加 匿名登入功能。
 * 添加 `/GetAnnouncement`API, 透过指定时间区间获取区间内之平台公告。
 * 支持`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets` and `GetOutrights`**Server-Side Event**訂閱推送数据。
 
