@@ -18,6 +18,7 @@ Authorization: Bearer {JWT token}
 |Stake|int| |Yes|下注金额|
 |OddsOption|int| |--|下注选项<p>0：不接受盘口变更(预设) ; 1：只接受更好的赔率; 2：接受任何赔率变更</p>|
 |OddsType|int| |--|盘口赔率类型.<p>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds</p>|
+|Language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 
 ## **Response**
 ```

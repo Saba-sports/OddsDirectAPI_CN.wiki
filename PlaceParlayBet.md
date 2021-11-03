@@ -47,6 +47,7 @@ Authorization: Bearer {JWT token}
 |PriceOption|byte|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
 |Tickets|Tickets Array| |Yes|注单相关信息|
 |Combos|Combos Array| |Yes|串关赛事相关信息|
+|Language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
