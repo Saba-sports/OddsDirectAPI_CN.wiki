@@ -9,6 +9,11 @@
 ## 版本信息
 极速数据源(Odds Direct API)当前为**beta**版本。
 
+### Version beta.9
+* 添加 `Language`参数作为`PlaceBet`、`PlaceParlayBet`、`PlaceOutrightBet` API 的请求参数。
+* 添加 `StreamingUrl`参数作为`/GetStreaming` API 的返回参数。
+* 添加 `/GetOutrightTicket` API 用于获取 maxbet 和 minbet。 
+
 ### Version beta.8
 * 添加 匿名登入功能。
 * 添加 `/GetAnnouncement`API, 透过指定时间区间获取区间内之平台公告。

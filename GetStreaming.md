@@ -16,14 +16,16 @@ Authorization: Bearer {JWT token}
 ## Response
 ```
 {    
-    "StreamingUrlH5": string,
-    "StreamingUrlCN": string,
-    "StreamingUrlNonCN": string, 
+    "StreamingUrl": string?,
+    "StreamingUrlH5": string?,
+    "StreamingUrlCN": string?,
+    "StreamingUrlNonCN": string?, 
 } 
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|streamingUrlH5|string|H5 视频链结|No|—|
-|streamingUrlCN|string|.m3u8 格式视频链结(用于中国观看者)|No|—|
-|streamingUrlNonCN|string|.m3u8 格式视频链结(用于非中国观看者)|No|—|
+|streamingUrl|string?|H5 的.m3u8格式视频链结<br>需要使用 videojs 来播放影片, 作法可以参考[这里](https://videojs.github.io/videojs-contrib-hls/)|No|—|
+|streamingUrlH5|string?|H5 视频链结|No|—|
+|streamingUrlCN|string?|.m3u8 格式视频链结(用于中国观看者)|No|—|
+|streamingUrlNonCN|string?|.m3u8 格式视频链结(用于非中国观看者)|No|—|
 
