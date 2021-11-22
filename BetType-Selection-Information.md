@@ -239,7 +239,7 @@
 | 609 | Quarter X Handicap <br>第 X 节让球盘| h : home (主队) <br>a : away (客队)|
 | 610 | Quarter X Over Under <br>第 X 节大小盘| o : for over (大) <br>u : for under (小)|
 | 611 | Quarter X Odd Even <br>第 X 节单双盘| o : for odd(单) <br>e : for even(双)|
-| 612 | Quarter X Moneyline <br>第 X 节胜负盘| h : home (主队) <bt>a : away (客队)|
+| 612 | Quarter X Moneyline <br>第 X 节胜负盘| h : home (主队) <br>a : away (客队)|
 | 613 | Quarter X Race To Y Points <br>第 X 节首先获得 Y 分| h : home (主队) <br>a : away (客队)|
 | 614 | Quarter X Winning Margin 7 Way <br>第 X 节的净胜分数 7 项| h1-4 :  主队净胜 1 到 4 分 <br>h5-8 :  主队净胜 5 到 8 分 <br>h9+ : 主队净胜 9 分以上<br>d : 和局 <br>a1-4 : 客队净胜 1 到 4 分<br>a5-8 : 客队净胜 5 到 8 分<br>a9+ : 客队净胜 9 分以上|
 | 615 | Quarter X Home Team Over Under <br>第 X 节主队大小盘|o : for over ( 大 ) <br>u : for under (小)|
