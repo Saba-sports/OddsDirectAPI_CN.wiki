@@ -124,7 +124,7 @@ Authorization: Bearer {JWT token}
 	"isHt": bool,
 	"isBreak": bool,
 	"isClosed": bool,
-	"inJuryTime": int,
+	"inJuryTime": byte,
 	"delayLive": bool,
 	"gameStatus" byte,
 	"inPlayTime": string,

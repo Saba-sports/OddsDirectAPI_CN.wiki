@@ -36,11 +36,15 @@ Betting
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
 
-Cashout
-- [GetCashoutInfo](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfo)
-- [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfoByCustomer)
-- [SellBack](/Saba-sports/OddsDirectAPI_CN/wiki/SellBack)
-- [CheckSellingStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckSellingStatus)
+[comment]: <> (Cashout)
+
+[comment]: <> (- [GetCashoutInfo]&#40;/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfo&#41;)
+
+[comment]: <> (- [GetCashoutInfoByCustomer]&#40;/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfoByCustomer&#41;)
+
+[comment]: <> (- [SellBack]&#40;/Saba-sports/OddsDirectAPI_CN/wiki/SellBack&#41;)
+
+[comment]: <> (- [CheckSellingStatus]&#40;/Saba-sports/OddsDirectAPI_CN/wiki/CheckSellingStatus&#41;)
 
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
