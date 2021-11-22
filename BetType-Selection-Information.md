@@ -238,7 +238,7 @@
 | 608 | 1H Winning Margin 13 Way <br>上半场净胜分数 13 项| h1-5 : 主队净胜 1 到 5 分 <br>h6-10 : 主队净胜 6 到 10 分<br>h11-15 : 主队净胜 11 到 15 分<br>h16-20 : 主队净胜 16 到 20 分<br>h21-25 : 主队净胜 20 到 25 分<br>h26+ : 主队净胜 26 分以上 <br>d : 和局 <br>a1-5 : 客队净胜 1 到 5 分 <br>a6-10 : 客队净胜 6 到 10 分<br>a11-15 : 客队净胜 11 到 15 分<br>a16-20 : 客队净胜 16 到 20 分<br>a21-25 : 客队净胜 21 到 25 分 <br>a26+ : 客队净胜 26 分以上|
 | 609 | Quarter X Handicap <br>第 X 节让球盘| h : home (主队) <br>a : away (客队)|
 | 610 | Quarter X Over Under <br>第 X 节大小盘| o : for over (大) <br>u : for under (小)|
-| 611 | Quarter X Odd Even <br>第 X 节单双盘| o : for over (大) <br>u : for under (小)|
+| 611 | Quarter X Odd Even <br>第 X 节单双盘| o : for odd(单) <br>u : for even(双)|
 | 612 | Quarter X Moneyline <br>第 X 节胜负盘| h : home (主队) <bt>a : away (客队)|
 | 613 | Quarter X Race To Y Points <br>第 X 节首先获得 Y 分| h : home (主队) <br>a : away (客队)|
 | 614 | Quarter X Winning Margin 7 Way <br>第 X 节的净胜分数 7 项| h1-4 :  主队净胜 1 到 4 分 <br>h5-8 :  主队净胜 5 到 8 分 <br>h9+ : 主队净胜 9 分以上<br>d : 和局 <br>a1-4 : 客队净胜 1 到 4 分<br>a5-8 : 客队净胜 5 到 8 分<br>a9+ : 客队净胜 9 分以上|
