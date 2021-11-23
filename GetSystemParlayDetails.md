@@ -3,7 +3,7 @@
 ## **Request**
 
 ```http request
-GET /betting/{version}/GetSystemParlayDetails?eventids=12345,6789
+GET /betting/{version}/GetSystemParlayDetails?parlayTicketNo=12345
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
