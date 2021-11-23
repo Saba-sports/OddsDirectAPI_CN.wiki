@@ -1,4 +1,4 @@
-﻿This API is to get the game final result by event id.
+﻿获取System Parlay 中的下注详细资料。
 
 ## **Request**
 

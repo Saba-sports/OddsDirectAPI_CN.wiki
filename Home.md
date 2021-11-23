@@ -9,6 +9,12 @@
 ## 版本信息
 极速数据源(Odds Direct API)当前为**beta**版本。
 
+### Version beta.10
+* 添加 Betting Flow
+* 添加 `/CheckWaitingTicketStatus` 获取该注单状态信息。
+* 添加 `/GetSystemParlayDetails` 获取System Parlay 中的下注详细资料。
+* 添加 `/GetGameDetails` 获取赛事结果等相关信息。
+
 ### Version beta.9
 * 添加 `Language`参数作为`PlaceBet`、`PlaceParlayBet`、`PlaceOutrightBet` API 的请求参数。
 * 添加 `StreamingUrl`参数作为`/GetStreaming` API 的返回参数。

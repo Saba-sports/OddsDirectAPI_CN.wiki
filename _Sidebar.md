@@ -36,7 +36,7 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI_CN/wiki/Betting)
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 - [CheckWaitingTicketStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckWaitingTicketStatus)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
-- [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
+
 
 [comment]: <> (Cashout)
 
@@ -51,6 +51,7 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI_CN/wiki/Betting)
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
 - [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
+- [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
 
 Reference 
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
