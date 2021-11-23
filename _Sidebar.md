@@ -36,6 +36,7 @@ Betting
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 - [CheckWaitingTicketStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckWaitingTicketStatus)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
+- [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
 
 [comment]: <> (Cashout)
 
