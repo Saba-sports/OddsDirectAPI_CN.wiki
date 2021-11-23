@@ -48,6 +48,7 @@ Betting
 
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
+- [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
 
 Reference 
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
