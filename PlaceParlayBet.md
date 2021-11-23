@@ -89,7 +89,7 @@ Authorization: Bearer {JWT token}
 |totalStake|int|总下注额|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额|
-|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckPlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次确认状况)|
+|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 |
 |parlayBetAcceptSec|int|串关下注等待秒数|
 |parlayTicketStatus|string|串关下注状态<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|[**Lucky Parlay专用**] 单注注单信息列表|
@@ -116,7 +116,7 @@ Authorization: Bearer {JWT token}
 | Stake | int |	下注金额|
 | MaxBet | decimal | 最大投注限额|
 | MinBet | decimal | 最小投注限额|
-| TicketStatus | string | 注单状态<br>won/lose/void/running/draw/reject/refund/waiting|
+| TicketStatus | string | 注单状态<br>running/reject/waiting|
 
 #### **CurrentComboInfo**
 ```

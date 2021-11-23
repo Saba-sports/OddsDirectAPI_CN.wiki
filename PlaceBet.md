@@ -40,8 +40,8 @@ Authorization: Bearer {JWT token}
 |transId|long|沙巴注单号码|
 |currentPrice|decimal|盘口当下的赔率|
 |stake|decimal|下注额度|
-|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 ；2 ：未知状态(如果遇到此情况请呼叫[/CheckPlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次确认状况)| 
+|betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败| 
 |betAcceptSecond|int|等待秒数|
-|ticketStatus|string|注单状态<br>won/lose/void/running/draw/reject/refund/waiting|
+|ticketStatus|string|注单状态<br>running/reject/waiting|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额
