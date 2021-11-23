@@ -50,7 +50,7 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI_CN/wiki/Betting)
 
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
-- [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails)
+- [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetSystemParlayDetails)
 - [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
 
 Reference 
