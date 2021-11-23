@@ -35,6 +35,7 @@ Betting
 - [PlaceParlayBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet)
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
+- [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
 
 [comment]: <> (Cashout)
 
