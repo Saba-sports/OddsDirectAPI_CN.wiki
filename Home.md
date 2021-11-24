@@ -23,7 +23,7 @@
 ### Version beta.8
 * 添加 匿名登入功能。
 * 添加 `/GetAnnouncement`API, 透过指定时间区间获取区间内之平台公告。
-* 支持`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets` and `GetOutrights`**Server-Side Event**訂閱推送数据。
+* 支持`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets` 和 `GetOutrights`**Server-Sent Event**訂閱推送数据。
 
 ### Version beta.7
 * 添加 `clockDirection`&`seconds`参数在`/GetEvents`API中, 以支援更详细的赛事时间细节。
