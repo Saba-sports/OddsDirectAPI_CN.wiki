@@ -95,8 +95,8 @@ Authorization: Bearer {JWT token}
 |keyName|string|投注类型选项名称|
 |excluding|string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
 |isLucky|bool|是否为Lucky串关|
-|parlayType|string|串关类别|
-|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|parlayType|string|串关类别<br>**MixParlay:** 混合过关 <br>**System Parlay:** 串关|
+|comboType|string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold|
 |homePoint|decimal|主队让球|
 |awayPoint|decimal|客对让球|
 |point|decmial?|球头|
@@ -202,3 +202,17 @@ Authorization: Bearer {JWT token}
 |balanceChange|bool|余额是否更动 |
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |reSettlePrice|decimal|前次结算输或赢的金额|
+
+## Ticket Status Description
+| Ticket Status | 说明描述 | 
+| ------ | ------ |
+|waiting(等待中)|交易員可能因為賠率的轉換等因素，還未接受這張注單。|
+|running(进行中)|此注單還沒有結算。（注單還沒有結算的狀態有可能是這場比賽還沒有結算之類的情形.）|
+|void(作废)|在注單為 running 的狀態下，玩家下注注金返回。原因可能為我們交易員對此場賽事有些疑慮。可與我們聯繫詢問發生什麼狀況。|
+|refund(退款)|在注單為 running 的狀態下，玩家下注注金返回。原因有可能是賽事取消或發生什麼意外。|
+|reject(已取消)|在注單為 waiting 的狀態下，玩家下注注金返回。可能狀況很多。|
+|lose(输)|此注單已結算且玩家輸了此注單。|
+|won(赢)|此注單已結算且玩家贏了此注單。|
+|draw(和局)| 此注單已結算且此注單為和局。|
+|half won(半赢)|此注單已結算且玩家贏了下注額一半。|
+|half lose(半输)|此注單已結算且玩家輸了下注額一半。|
