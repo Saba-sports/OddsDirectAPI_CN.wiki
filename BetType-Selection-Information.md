@@ -5,7 +5,7 @@
 | 3 | Over/Under<br>大小盘| h : for Over (大) <br> a : for Under (小)|
 | 5 | FT.1X2<br>全场, 独赢盘| 1 : for home (主队) <br> x : for even (和局) <br> 2 : for away (客队)|
 | 6 | Total Goal<br> 总进球| 0-1: for 0-1 (0-1 球) <br> 2-3 : for 2-3 (2-3 球) <br> 4-6 : for 4-6 (4-6 球) <br> 7-over : for 7-over (7 球以上)|
-| 7 | 1H Handicap<br>上半场, 让球| h : for home team (主队) <br> a: for away team (客队)|
+| 7 | 1H Handicap<br>上半场, 让球| h : for home team (主队) <br> a : for away team (客队)|
 | 8 | 1H Over/Under<br>上半场, 大小盘| h : for Over (大) <br> a : for Under (小)|
 | 12 | 1H Odds/Even<br>上半场, 单双盘| h : for Odd (单) <br> a : for Even (双)|
 | 13 | Clean Sheet <br>零失球| hy : for home yes 主 是 (主队没失球) <br> hn : for home no 主 否 (主队有失球) <br> ay : for away yes 客 是 (客队没失球) <br> an : for away no 客 否 (客队有失球)|
@@ -24,14 +24,14 @@
 | 28 | 3-way handicap <br> 三项让分投注| 1 : for Home (主队) <br> x : for Draw (和局) <br> 2 : for Away (客队)|
 | 121 | Home No Bet <br>主队不获胜 |a : 客队<br>x : 和局|
 | 122 | Away No Bet <br>客队不获胜 |h : 主队<br>x : 和局|
-| 123 | Draw/No Draw <br>和局/不是和局|h : 和局<br>a: 不是和局|
+| 123 | Draw/No Draw <br>和局/不是和局|h : 和局<br>a : 不是和局|
 | 124 | FT.1X2 HDP <br>全场 1X2 亚洲盘|1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
 | 125 | 1H 1X2 HDP <br>上半场 1X2 亚洲盘|	1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
 | 126 | 1H Total Goal <br> 上半场总进球| 0-1: for 0-1 (0-1 球) <br> 2-3 : for 2-3 (2-3 球) <br> 4-over : for 4&over (4 球以上)|
 | 127 | 1H First Goal/Last Goal <br>上半场最先进球/最后进球| 1:1 – for home first goal (主队最先进球) <br>1:2 – for home last goal (主队最后进球) <br>2:1 – for away first goal (客队最先进球) <br>2:2 – for away last goal (客队最后进球) <br>0:0 – for no goals (没有任何进球)|
 | 128 | HT/FT Odd/Even <br>半场/全场 单/双| oo : half time odd, full time odd (半场单, 全场单) <br>oe : half time odd, full time even (半场单, 全场双) <br>eo : half time even, full time odd (半场双, 全场单) <br>ee : half time even, full time even (半场双, 全场双)|
-| 133 | Home To Win Both Halves <br>主队胜出上下半场| Y : for yes (是) <br>N : for no (否)|
-| 134 | Away To Win Both Halves <br>客队胜出上下半场| Y : for yes (是) <br>N : for no (否)|
+| 133 | Home To Win Both Halves <br>主队胜出上下半场| y : for yes (是) <br>n : for no (否)|
+| 134 | Away To Win Both Halves <br>客队胜出上下半场| y : for yes (是) <br>n : for no (否)|
 | 135 | Penalty Shootout <br> 点球决胜| y : for yes (是) <br>n : for no (否)|
 | 140 | Highest Scoring Half <br>进球最多的半场| 1h : for First Half (上半场)<br> 2h : for Second Half (下半场) <br>tie : for Tie (一样多)|
 | 141 | Highest Scoring Half Home Team <br>主队进球最多的半场| 1h : for First Half (上半场) <br>2h : for Second Half (下半场) <br>tie : for Tie (一样多)|
@@ -39,11 +39,11 @@
 | 143 | 1H Result/Total Goals <br>上半场赛果/总进球数| ho : 主队 - 大<br>hu : 主队 - 小<br>do : 和局 - 大<br>du : 和局 - 小<br>ao : 客队 - 大 <br>au : 客队 - 小|
 | 144 | Result/Total Goals <br>赛果 / 总进球大小| hu : home/under (主队 / 小) <br>ho : home/over (主队 / 大) <br>du : draw/under (和局 / 小) <br>do : draw/over (和局 / 大) <br>au: away/under (客队 / 小) <br>ao: away/over (客队 / 大)|
 | 145 | Both Teams To Score <br>两队都进球| y : 是<br>n : 否|
-| 146 | 2H Both Teams To Score <br>下半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
-| 147 | Home To Score In Both Halves <br>主队两个半场皆进球|Y : for yes (是) <br>N : for no (否)|
-| 148 | Away To Score In Both Halves <br>客队两个半场皆进球|Y : for yes (是) <br>N : for no (否)|
-| 149 | Home To Win Either Half <br>主队胜出其中一个半场| Y : for yes (是) <br>N : for no (否)|
-| 150 | Away To Win Either Half <br>客队胜出其中一个半场|Y : for yes (是)<br>N : for no (否)|
+| 146 | 2H Both Teams To Score <br>下半场两队皆进球| y : for yes (是)<br> n : for no (否)|
+| 147 | Home To Score In Both Halves <br>主队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
+| 148 | Away To Score In Both Halves <br>客队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
+| 149 | Home To Win Either Half <br>主队胜出其中一个半场| y : for yes (是) <br>n : for no (否)|
+| 150 | Away To Win Either Half <br>客队胜出其中一个半场|y : for yes (是)<br>n : for no (否)|
 | 151 | 1H Double Chance <br> 上半场双重机会| 1x : for home or draw (主队或和局)<br> 2x : for away or draw (客队或和局)<br> 12 : for home or away (主队或客队)|
 | 152 | Half Time/Full Time Correct Score <br>上半场/全场波胆|0:0/0:0 – for 0-0/0-0<br>0:0/0:1 – for 0-0/0-1<br>0:0/0:2 – for 0-0/0-2<br>0:0/0:3 – for 0-0/0-3<br>0:0/0:4 – for 0-0/0-4<br>0:0/1:0 – for 0-0/1-0<br>0:0/1:1 – for 0-0/1-1<br>0:0/1:2 – for 0-0/1-2<br>0:0/1:3 – for 0-0/1-3<br>0:0/1:4 – for 0-0/1-4<br>0:0/2:0 – for 0-0/2-0<br>0:0/2:1 – for 0-0/2-1<br>0:0/2:2 – for 0-0/2-2<br>0:0/2:3 – for 0-0/2-3<br>0:0/2:4 – for 0-0/2-4<br>0:0/3:0 – for 0-0/3-0<br>0:0/3:1 – for 0-0/3-1<br>0:0/3:2 – for 0-0/3-2<br>0:0/3:3 – for 0-0/3-3<br>0:0/3:4 – for 0-0/3-4<br>0:0/4:0 – for 0-0/4-0<br>0:0/4:1 – for 0-0/4-1<br>0:0/4:2 – for 0-0/4-2<br>0:0/4:3 – for 0-0/4-3<br>0:0/4:4 – for 0-0/4-4<br>0:0/aos – for0-0/aos (其他)<br>0:1/0:1 – for 0-1/0-1<br>0:1/0:2 – for 0-1/0-2<br>0:1/0:3 – for 0-1/0-3<br>0:1/0:4 – for 0-1/0-4<br>0:1/1:1 – for 0-1/1-1<br>0:1/1:2 – for 0-1/1-2<br>0:1/1:3 – for 0-1/1-3<br>0:1/1:4 – for 0-1/1-4<br>0:1/2:1 – for 0-2/2-1<br>0:1/2:2 – for 0-2/2-2<br>0:1/2:3 – for 0-2/2-3<br>0:1/2:4 – for 0-1/2-4<br>0:1/3:1 – for 0-1/3-1<br>0:1/3:2 – for 0-1/3-2<br>0:1/3:3 – for 0-1/3-3<br>0:1/3:4 – for 0-1/3-4<br>0:1/4:1 – for 0-1/4-1<br>0:1/4:2 – for 0-1/4-2<br>0:1/4:3 – for 0-1/4-3<br>0:1/4:4 – for 0-1/4-4<br>0:1/aos –for 0-1/aos (其他)<br>0:2/0:2 – for 0-2/0-2<br>0:2/0:3 – for 0-2/0-3<br>0:2/0:4 – for 0-2/0-4<br>0:2/1:2 – for 0-2/1-2<br>0:2/1:3 – for 0-2/1-3<br>0:2/1:4 – for 0-2/1-4<br>0:2/2:2 – for 0-2/2-2<br>0:2/2:3 – for 0-2/2-3<br>0:2/2:4 – for 0-2/2-4<br>0:2/3:2 – for 0-2/3-2<br>0:2/3:3 – for 0-2/3-3<br>0:2/3:4 – for 0-2/3-4<br>0:2/4:2 – for 0-2/4-2<br>0:2/4:3 – for 0-2/4-3<br>0:2/4:4 – for 0-2/4-4<br>0:2/aos – for 0-2/aos (其他)<br>0:3/0:3 – for 0-3/0-3<br>0:3/0:4 – for 0-3/0-4<br>0:3/1:3 – for 0-3/1-3<br>0:3/1:4 – for 0-3/1-4<br>0:3/2:3 – for 0-3/2-3<br>0:3/2:4 – for 0-3/2-4<br>0:3/3:3 – for 0-3/3-3<br>0:3/3:4 – for 0-3/3-4<br>0:3/4:3 – for 0-3/4-3<br>0:3/4:4 – for 0-3/4-4<br>0:3/aos – for 0-3/aos (其他)<br>1:0/1:0 – for 1-0/1-0<br>1:0/1:1 – for 1-0/1-1<br>1:0/1:2 – for 1-0/1-2<br>1:0/1:3 – for 1-0/1-3<br>1:0/1:4 – for 1-0/1-4<br>1:0/2:0 – for 1-0/2-0<br>1:0/2:1 – for 1-0/2-1<br>1:0/2:2 – for 1-0/2-2<br>1:0/2:3 – for 1-0/2-3<br>1:0/2:4 – for 1-0/2-4<br>1:0/3:0 – for 1-0/3-0<br>1:0/3:1 – for 1-0/3-1<br>1:0/3:2 – for 1-0/3-2<br>1:0/3:3 – for 1-0/3-3<br>1:0/3:4 – for 1-0/3-4<br>1:0/4:0 – for 1-0/4-0<br>1:0/4:1 – for 1-0/4-1<br>1:0/4:2 – for 1-0/4-2<br>1:0/4:3 – for 1-0/4-3<br>1:0/4:4 – for 1-0/4-4<br>1:0/aos – for 1-0/aos (其他)<br>1:1/1:1 – for 1-1/1-1<br>1:1/1:2 – for 1-1/1-2<br>1:1/1:3 – for 1-1/1-3<br>1:1/1:4 – for 1-1/1-4<br>1:1/2:1 – for 1-1/2-1<br>1:1/2:2 – for 1-1/2-2<br>1:1/2:3 – for 1-1/2-3<br>1:1/2:4 – for 1-1/2-4<br>1:1/3:1 – for 1-1/3-1<br>1:1/3:2 – for 1-1/3-2<br>1:1/3:3 – for 1-1/3-3<br>1:1/3:4 – for 1-1/3-4<br>1:1/4:1 – for 1-1/4-1<br>1:1/4:2 – for 1-1/4-2<br>1:1/4:3 – for 1-1/4-3<br>1:1/4:4 – for 1-1/4-4<br>1:1/aos – for 1-1/aos (其他)<br>1:2/1:2 – for 1-2/1-2<br>1:2/1:3 – for 1-2/1-3<br>1:2/1:4 – for 1-2/1-4<br>1:2/2:2 – for 1-2/2-2<br>1:2/2:3 – for 1-2/2-3<br>1:2/2:4 – for 1-2/2-4<br>1:2/3:2 – for 1-2/3-2<br>1:2/3:3 – for 1-2/3-3<br>1:2/3:4 – for 1-2/3-4<br>1:2/4:2 – for 1-2/4-2<br>1:2/4:3 – for 1-2/4-3<br>1:2/4:4 – for 1-2/4-4<br>1:2/aos – for 1-2/aos (其他)<br>1:3/1:3 – for 1-3/1-3<br>1:3/1:4 – for 1-3/1-4<br>1:3/2:3 – for 1-3/2-3<br>1:3/2:4 – for 1-3/2-4<br>1:3/3:3 – for 1-3/3-3<br>1:3/3:4 – for 1-3/3-4<br>1:3/4:3 – for 1-3/4-3<br>1:3/4:4 – for 1-3/4-4<br>1:3/aos – for 1-3/aos (其他)<br>2:0/2:0 – for 2-0/2-0<br>2:0/2:1 – for 2-0/2-1<br>2:0/2:2 – for 2-0/2-2<br>2:0/2:3 – for 2-0/2-3<br>2:0/2:4 – for 2-0/2-4<br>2:0/3:0 – for 2-0/3-0<br>2:0/3:1 – for 2-0/3-1<br>2:0/3:2 – for 2-0/3-2<br>2:0/3:3 – for 2-0/3-3<br>2:0/3:4 – for 2-0/3-4<br>2:0/4:0 – for 2-0/4-0<br>2:0/4:1 – for 2-0/4-1<br>2:0/4:2 – for 2-0/4-2<br>2:0/4:3 – for 2-0/4-3<br>2:0/4:4 – for 2-0/4-4<br>2:0/aos – for 2-0/aos (其他)<br>2:1/2:1 – for 2-1/2-1<br>2:1/2:2 – for 2-1/2-2<br>2:1/2:3 – for 2-1/2-3<br>2:1/2:4 – for 2-1/2-4<br>2:1/3:1 – for 2-1/3-1<br>2:1/3:2 – for 2-1/3-2<br>2:1/3:3 – for 2-1/3-3<br>2:1/3:4 – for 2-1/3-4<br>2:1/4:1 – for 2-1/4-1<br>2:1/4:2 – for 2-1/4-2<br>2:1/4:3 – for 2-1/4-3<br>2:1/4:4 – for 2-1/4-4<br>2:1/aos – for 2-1/aos (其他)<br>2:2/2:2 – for 2-2/2-2<br>2:2/2:3 – for 2-2/2-3<br>2:2/2:4 – for 2-2/2-4<br>2:2/3:2 – for 2-2/3-2<br>2:2/3:3 – for 2-2/3-3<br>2:2/3:4 – for 2-2/3-4<br>2:2/4:2 – for 2-2/4-2<br>2:2/4:3 – for 2-2/4-3<br>2:2/4:4 – for 2-2/4-4<br>2:2/aos – for 2-2/aos (其他)<br>2:3/2:3 – for 2-3/2-3<br>2:3/2:4 – for 2-3/2-4<br>2:3/3:3 – for 2-3/3-3<br>2:3/3:4 – for 2-3/3-4<br>2:3/4:3 – for 2-3/4-3<br>2:3/4:4 – for 2-3/4-4<br>2:3/aos – for 2-3/aos (其他)<br>3:0/3:0 – for 3-0/3-0<br>3:0/3:1 – for 3-0/3-1<br>3:0/3:2 – for 3-0/3-2<br>3:0/3:3 – for 3-0/3-3<br>3:0/3:4 – for 3-0/3-4<br>3:0/4:0 – for 3-0/4-0<br>3:0/4:1 – for 3-0/4-1<br>3:0/4:2 – for 3-0/4-2<br>3:0/4:3 – for 3-0/4-3<br>3:0/4:4 – for 3-0/4-4<br>3:0/aos – for 3-0/aos (其他)<br>3:1/3:1 – for 3-1/3-1<br>3:1/3:2 – for 3-1/3-2<br>3:1/3:3 – for 3-1/3-3<br>3:1/3:4 – for 3-1/3-4<br>3:1/4:1 – for 3-1/4-1<br>3:1/4:2 – for 3-1/4-2<br>3:1/4:3 – for 3-1/4-3<br>3:1/4:4 – for 3-1/4-4<br>3:1/aos – for 3-1/aos (其他)<br>3:2/3:2 – for 3-2/3-2<br>3:2/3:3 – for 3-2/3-3<br>3:2/3:4 – for 3-2/3-4<br>3:2/4:2 – for 3-2/4-2<br>3:2/4:3 – for 3-2/4-3<br>3:2/4:4 – for 3-2/4-4<br>3:2/aos – for 3-2/aos (其他)<br>3:3/3:3 – for 3-3/3-3<br>3:3/3:4 – for 3-3/3-4<br>3:3/4:3 – for 3-3/4-3<br>3:3/4:4 – for 3-3/4-4<br>3:3/aos – for 3-3/aos (其他)|
 | 153 | Game Handicap <br> 局数获胜者| h : for home team (主队) <br>a : for away team (客队)|
@@ -67,28 +67,28 @@
 | 173 | Extra Time Yes/No <br>加时赛 – 是/否|y : 是<br>n : 否|
 | 174 | Extra Time And Goal <br>加时赛/进球|y : 是 <br>n : 否|
 | 175 | Match Decided Method <br>获胜的方式|hr : 主队 / 正规赛<br>he : 主队 / 加时赛<br>hp : 主队 / 点球决胜<br>ar : 客队 / 正规赛<br>ae : 客队 / 加时赛<br>ap : 客队 / 点球决胜|
-| 176 | First Ten Minutes 1X2 <br>前 10 分钟独赢盘|1 : 主队<br>X : 和<br>2 : 客队|
-| 177 | 2H 1X2 <br>下半场独赢盘| 1 : for 2H.1 (主队) <br>X : for 2H.X (和局)<br> 2 : for 2H.2 (客队)|
+| 176 | First Ten Minutes 1X2 <br>前 10 分钟独赢盘|1 : 主队<br>x : 和<br>2 : 客队|
+| 177 | 2H 1X2 <br>下半场独赢盘| 1 : for 2H.1 (主队) <br>x : for 2H.X (和局)<br> 2 : for 2H.2 (客队)|
 | 178 | 2H Over/Under <br>下半场大小盘|o : 大<br>u : 小|
 | 179 | Exact 1H Goals <br>准确的上半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球<br>g3 : 3 球<br>g4 : 4 球和以上|
 | 180 | 1H Next Goal <br>上半场下一个进球|1 : 主队<br>x : 无<br>2 : 客队|
 | 181 | 1H Exact Home Team Goals<br>上半场准确的主队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
 | 182 | 1H Exact Away Team Goals<br>上半场准确的客队进球|g0 : 0 球 <br>g1 : 1 球 <br>g2 : 2 球 <br>g3 : 3 球和以上|
-| 184 | 2H Odd/Even <br>下半场单双盘| O : bet Odd (单)<br> E : bet Even (双)|
+| 184 | 2H Odd/Even <br>下半场单双盘| o : bet Odd (单)<br> e : bet Even (双)|
 | 185 | 2H Draw No Bet <br>下半场获胜球队| h : 主队 <br>a : 客队|
-| 186 | 2H Double Chance <br>下半场双重机会| HD : for Home/Draw (主队 /  和局)<br> HA : for Home/Away (主队 / 客队)<br> DA : for Draw/Away (和局 / 客队)|
+| 186 | 2H Double Chance <br>下半场双重机会| hd : for Home/Draw (主队 /  和局)<br> ha : for Home/Away (主队 / 客队)<br> da : for Draw/Away (和局 / 客队)|
 | 187 | Exact 2H Goals <br>准确的下半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球和以上|
-| 188 | 1H Both Teams To Score <br>上半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
-| 189 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| Y : for yes (是) <br>N : for no (否)|
-| 190 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|Y : for yes (是) <br>N : for no (否)|
+| 188 | 1H Both Teams To Score <br>上半场两队皆进球| y : for yes (是)<br> n : for no (否)|
+| 189 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| y : for yes (是) <br>n : for no (否)|
+| 190 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|y : for yes (是) <br>n : for no (否)|
 | 191 | 1H Draw No Bet <br>上半场获胜球队 |h : 主队<br>a : 客队|
 | 192 | First Goal Specific Time (10 min) <br>特定时间的第一个进球 (10 分钟)|1-10 : 1-10 分钟<br>11-20 : 11-20 分钟<br>21-30 : 21-30 分钟<br>31-40 : 31-40 分钟<br>41-50 : 41-50 分钟<br>51-60 : 51-60 分钟<br>61-70 : 61-70 分钟<br>71-80 : 71-80 分钟<br>81-90 : 81-90 分钟<br>none : 无|
 | 193 | First Goal Specific Time (15 min) <br>特定时间的第一个进球 (15 分钟)|1-15 : 1-15 分钟<br>16-30 : 16-30 分钟<br>31-45 : 31-45 分钟<br>46-60 : 46-60 分钟<br>61-75 : 61-75 分钟<br>76-90 : 76-90 分钟<br>none : 无|
 | 194 | Corners Odd/Even <br>角球单双盘|o : 单<br>e : 双|
 | 195 | Home Team Exact Corners <br>主队准确的角球|0-2 : 0 – 2 角球<br>3-4 : 3 – 4 角球<br>5-6 : 5 – 6 角球<br>7-over : 7 球和以上|
 | 196 | Away Team Exact Corners<br>客队准确的角球|0-2 : 0 – 2 角球<br>3-4 : 3 – 4 角球<br>5-6 : 5 – 6 角球<br>7-over: 7 球和以上|
-| 197 | Home Team Total Corners Over/Under <br>主队角球数大小盘|o: 大<br>u: 小|
-| 198 | Away Team Total Corners Over/Under <br>客队角球数大小盘|o: 大<br>u: 小|
+| 197 | Home Team Total Corners Over/Under <br>主队角球数大小盘|o : 大<br>u : 小|
+| 198 | Away Team Total Corners Over/Under <br>客队角球数大小盘|o : 大<br>u : 小|
 | 199 | Total Corners <br>角球总数|0-8 : 0–8 角球<br>9-11 : 9–11角球<br>12-over : 12角球和以上|
 | 200 | 1H Home Team Exact Corners<br>上半场主队准确的角球数|0:1 : 0–1角球<br> 2 : 2角球<br> 3 : 3角球<br>4-over : 4 角球和以上|
 | 201 | 1H Away Team Exact Corners <br>上半场客队准确的角球数|0:1 : 0–1角球<br> 2 : 2角球<br> 3 : 3角球<br>4-over : 4 角球和以上|
@@ -160,21 +160,21 @@
 | 424 | First Goal Method <br>第一个进球方式| s : shot (射门)<br> h : header (头射)<br> p : penalty (罚球)<br> fk : free kick (任意球)<br> og : own goal (乌龙球)<br> ng : no goal (没进球)|
 | 425 | To Win From Behind <br>落后反超获胜的球队| h : Home (主队)<br> a : Away (客队)|
 | 426 | 1h Winning Margin <br>上半场净胜球数| h1 : home to win by 1 goal (主队净胜 1 球)<br> h2+ : home to win by 2up goals (主队净胜 2 球以上)<br> d : score draw (和局)<br> a1 : away to win by 1 goal (客队净胜 1 球)<br> a2+ : away to win by 2up goals (客队净胜 2 球以上) <br>ng : no goal (没进球)|
-| 427 | 1H Both Teams To Score <br>上半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
-| 428 | 2H Odd/Even <br>下半场单双盘| O : bet Odd (单)<br> E : bet Even (双)|
+| 427 | 1H Both Teams To Score <br>上半场两队皆进球| y : for yes (是)<br> n : for no (否)|
+| 428 | 2H Odd/Even <br>下半场单双盘| o : bet Odd (单)<br> e : bet Even (双)|
 | 429 | Exact 2nd Half Goals <br>准确的下半场总进球|0 : No Goal (没进球)<br>1 : 1 Goal (进 1 球)<br>2 : 2 Goals (进 2 球)<br>3-over : 3-Over (进3球以上)|
 | 430 | 2H 1X2 <br>下半场独赢盘| 1 : for 2H.1 (主队) <br>X : for 2H.X (和局)<br> 2 : for 2H.2 (客队)|
-| 431 | 2H Double Chance <br>下半场双重机会| HD : for Home/Draw (主队 /  和局)<br> HA : for Home/Away (主队 / 客队)<br> DA : for Draw/Away (和局 / 客队)|
-| 432 | 2H Draw No Bet <br>下半场获胜球队| h:  主队 <br>a:  客队|
-| 433 | 2H Both Teams To Score <br>下半场两队皆进球| Y : for yes (是)<br> N : for no (否)|
-| 434 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| Y : for yes (是) <br>N : for no (否)|
-| 435 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|Y : for yes (是) <br>N : for no (否)|
-| 436 | Home To Score In Both Halves <br>主队两个半场皆进球|Y : for yes (是) <br>N : for no (否)|
-| 437 | Away To Score In Both Halves <br>客队两个半场皆进球|Y : for yes (是) <br>N : for no (否)|
-| 438 | Home To Win Both Halves <br>主队胜出上下半场| Y : for yes (是) <br>N : for no (否)|
-| 439 | Away To Win Both Halves <br>客队胜出上下半场| Y : for yes (是) <br>N : for no (否)|
-| 440 | Home To Win Either Half <br>主队胜出其中一个半场| Y : for yes (是) <br>N : for no (否)|
-| 441 | Away To Win Either Half <br>客队胜出其中一个半场|Y : for yes (是)<br>N : for no (否)|
+| 431 | 2H Double Chance <br>下半场双重机会| hd : for Home/Draw (主队 /  和局)<br> ha : for Home/Away (主队 / 客队)<br> da : for Draw/Away (和局 / 客队)|
+| 432 | 2H Draw No Bet <br>下半场获胜球队| h :  主队 <br>a :  客队|
+| 433 | 2H Both Teams To Score <br>下半场两队皆进球| y : for yes (是)<br> n : for no (否)|
+| 434 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| y : for yes (是) <br>n : for no (否)|
+| 435 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|y : for yes (是) <br>n : for no (否)|
+| 436 | Home To Score In Both Halves <br>主队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
+| 437 | Away To Score In Both Halves <br>客队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
+| 438 | Home To Win Both Halves <br>主队胜出上下半场| y : for yes (是) <br>n : for no (否)|
+| 439 | Away To Win Both Halves <br>客队胜出上下半场| y : for yes (是) <br>n : for no (否)|
+| 440 | Home To Win Either Half <br>主队胜出其中一个半场| y : for yes (是) <br>n : for no (否)|
+| 441 | Away To Win Either Half <br>客队胜出其中一个半场|y : for yes (是)<br>n : for no (否)|
 | 442 | Highest Scoring Half  <br>进球最多的半场| 1h : for First Half (上半场)<br> 2h : for Second Half (下半场) <br>tie : for Tie (一样多)|
 | 443 | Highest Scoring Half Home Team <br>主队进球最多的半场| 1h : for First Half (上半场) <br>2h : for Second Half (下半场) <br>tie : for Tie (一样多)|
 | 444 | Highest Scoring Half Away Team <br>客队进球最多的半场| 1h : for First Half (上半场) <br>2h : for Second Half (下半场) <br>tie : for Tie (一样多)|
@@ -257,7 +257,7 @@
 | 627 | Quarter X Last Digit Score <br>第 X 节总分末位数| 0-9 <br>Last digit of both of teams in Quarter X Score.|
 | 628 | Quarter X Home Team Last Digit Score <br>主队第 X 节总分末位数|  0-9 <br>Last digit of home team in Quarter X Score.|
 | 629 | Quarter X Away Team Last Digit Score <br>客队第 X 节总分末位数|  0-9 <br>Last digit of away team in Quarter X Score.|
-| 630 | Quarter X 1X2 <br>第 X 节独赢盘| 1 : (主队) <br>X : (和局) <br>2 : (客队)|
+| 630 | Quarter X 1X2 <br>第 X 节独赢盘| 1 : (主队) <br>x : (和局) <br>2 : (客队)|
 | 631 | Quarter X Double Chance <br>第 X 节双重机会| hd : (主队或和局) <br>da : (和局或客队) <br>ha : (主队或客队)|
 | 632 | Correct Quarter Odd/Even <br>赛节单双盘| oooo : Odd/Odd/Odd/Odd (单/单/单/单) <br>oooe : Odd/Odd/Odd/Even (单/单/单/双) <br>ooeo : Odd/Odd/Even/Odd (单/单/双/单) <br>oeoo : Odd/Even/Odd/Odd (单/双/单/单) <br>eooo : Even/Odd/Odd/Odd (双/单/单/单) <br>eeee : Even/Even/Even/Even (双/双/双/双) <br>eeeo : Even/Even/Even/Odd (双/双/双/单) <br>eeoe : Even/Even/Odd/Even (双/双/单/双) <br>eoee : Even/Odd/Even/Even (双/单/双/双) <br>oeee : Odd/Even/Even/Even (单/双/双/双) <br>ooee : Odd/Odd/Even/Even (单/单/双/双) <br>oeoe : Odd/Even/Odd/Even (单/双/单/双) <br>eoeo : Even/Odd/Even/Odd (双/单/双/单) <br>eeoo : Even/Even/Odd/Odd (双/双/单/单) <br>eooe : Even/Odd/Odd/Even (双/单/单/双) <br>oeeo : Odd/Even/Even/Odd (单/双/双/单)|
 | 633 | Quarter 1/Quarter 2 Result <br>第 1/2 节结果| Hh : Home/Home (主队/主队) <br>hd : Home/Draw (主队/和局) <br>ha : Home/Away (主队/客队)<br>dh : Draw/Home (和局/主队) <br>dd : Draw/Draw (和局/和局) <br>da : Draw/Away (和局/客队) <br>ah : Away/Home (客队/主队) <br>ad : Away/Draw (客队/和局) <br>aa : Away/Away (客队/客队)|
@@ -275,7 +275,7 @@
 | 645 | 1st Half/2nd Half Result <br>上/下半场结果| hh : Home/Home (主队/主队)<br>hd : Home/Draw (主队/和局)<br>ha : Home/Away (主队/客队)<br>dh : Draw/Home (和局/主队) <br>da : Draw/Away (和局/客队)<br>ah : Away/Home (客队/主队)<br>ad : Away/Draw (客队/和局) <br>aa : Away/Away (客队/客队)|
 | 646 | Match Handicap & Total <br>比赛让分和总分| ho : Home team handicap & Over (主队/大) <br>hu : Home team handicap & under (主队/小) <br>ao : Away team handicap & Over (客队/大) <br>au : Away team handicap & Under (客队/小)|
 | 701 | Match Handicap<br> 比赛让局|h : Home Team (主队) <br>a : Away Team (客队)|
-| 702 | Match Number of Games <br>比赛局数盘|o : Over ( 大 ) <br>u: Under (小)|
+| 702 | Match Number of Games <br>比赛局数盘|o : Over ( 大 ) <br>u : Under (小)|
 | 703 | Match Correct Score <br>比赛正确比分| 0-2 : 0 – 2 <br>1-2 : 1 – 2 <br>2-0 : 2 – 0 <br>2-1 : 2 – 1|
 | 704 | Match Point Handicap <br>比赛让分盘|h : Home Team (主队) <br>a : Away Team (客队)|
 | 705 | Match Point Over/Under <br>比赛分数大小盘|o : Over (大) <br>u : Under (小)|
@@ -302,7 +302,7 @@
 | 1324 | Set x Game y Winner <br>第 x 盘 – 第 y 局获胜者|h : for home team (主队)<br>a : for away team (客队)|
 | 9001 | Map X Moneyline <br>地图 X 胜负盘| h : home (主队) <br>a : away (客队)|
 | 9002 | Map X Total Kills Handicap <br>地图 X 击杀总数  – 让分盘|h : home (主队) <br>a : away (客队)|
-| 9003 | Map X Total Kills Over/Under <br>地图 X 击杀总数 – 大小 盘|o: over ( 大 ) <br>u: under (小)|
+| 9003 | Map X Total Kills Over/Under <br>地图 X 击杀总数 – 大小 盘|o : over ( 大 ) <br>u : under (小)|
 | 9004 | Map X Total Kills Moneyline <br>地图 X 击杀总数 – 胜负盘|h : home (主队) <br>a : away (客队)|
 | 9005 | Map X Total Kills Odd/Even <br>地图 X 击杀总数 – 单双盘|o : for odd (单) <br>e : for even (双)|
 | 9006 | Map X First Blood <br>地图 X 第一滴血| h : home (主队) <br>a : away (客队)|
