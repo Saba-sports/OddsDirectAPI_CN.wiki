@@ -21,7 +21,7 @@ Authorization: Bearer {JWT token}
     "sportType": int,
     "marketId": int,
     "isDecimalType": bool,
-    "point": decimal,
+    "point": decimal?,
     "key": string,
     "betType": int,
     "oddsType": int,
@@ -38,7 +38,7 @@ Authorization: Bearer {JWT token}
 |SportType|int|赛事ID |
 |MarketId|int|盘口ID |
 |IsDecimalType|bool|是否仅支持欧洲盘|
-|Point|decimal|球头|
+|Point|decimal?|球头|
 |Key|string|投注类型选项|
 |BetType|int|投注类型ID|
 |OddsType|int|盘口赔率类型<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|

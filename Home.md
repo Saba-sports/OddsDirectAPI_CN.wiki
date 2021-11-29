@@ -9,6 +9,9 @@
 ## 版本信息
 极速数据源(Odds Direct API)当前为**beta**版本。
 
+### Version beta.11 
+* 修改 `/GetSingleTicket` & `/GetParlayTickets` 如果球头无意义 point 回传null
+
 ### Version beta.10
 * 添加 Betting Flow
 * 添加 `/CheckWaitingTicketStatus` 获取该注单状态信息。
