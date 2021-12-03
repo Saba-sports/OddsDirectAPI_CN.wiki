@@ -9,6 +9,9 @@
 ## 版本信息
 极速数据源(Odds Direct API)当前为**beta**版本。
 
+### Version beta.12
+* 添加 `/CheckUserBalance` 获取会员余额信息。
+
 ### Version beta.11 
 * 修改 `/GetSingleTicket` & `/GetParlayTickets` 如果球头无意义 point 回传null
 
