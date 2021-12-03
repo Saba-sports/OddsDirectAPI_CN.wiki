@@ -53,6 +53,9 @@ Statement
 - [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetSystemParlayDetails)
 - [GetGameDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetGameDetails)
 
+UserInfo
+- [CheckUserBalance](/Saba-sports/OddsDirectAPI_CN/wiki/CheckUserBalance)
+
 Reference 
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
 - [Language Table (语系对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)
