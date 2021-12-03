@@ -57,7 +57,7 @@
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|
 |hasLiveMarket|bool|是否有滚球盘口|
 |marketCount|int|该赛事的所有盘口数量|
-|marketCategories|int[]|该赛事的所有盘口投注类型|
+|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球) <br>4: Bookings (罚牌) <br>5: Intervals (区间) <br>6: Specials (特别产品) <br>7: Players (选手) <br>8: ExtraTime (加时) <br>9: FastMarket (快速盘口) <br>10: Quarter (节) <br>11-19: E-Sports Map 1-9|
 |gameInfo|GameInfo|球赛相关信息|
 |soccerInfo|SoccerInfo|足球相关信息|
 |tennisInfo|TennisInfo|网球相关信息|

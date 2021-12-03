@@ -70,7 +70,7 @@ Authorization: Bearer {JWT token}
 |leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274|
 |eventCode|string|赛事代码|No|—|
-|eventStatus|string|赛事状态<br>running/ closed/ postponed/ deleted|No|—|
+|eventStatus|string|赛事状态<br>running/ closed/ postponed/ deleted|Yes|$filter=eventStatus eq 'running'|
 |isMainMarket|bool|是否为主要盘口|Yes|$filter=ismainmarket eq true |
 |kickOffTime|DateTime|系统开赛时间 (时区**GMT+0**)|No|—|
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
@@ -84,9 +84,9 @@ Authorization: Bearer {JWT token}
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|
-|marketCategories|int[]|该赛事的所有盘口投注类型|No|—|
-|streamingOption|int|视频ID |No|—|
-|channelCode|string|视频代码|No|—|
+|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球) <br>4: Bookings (罚牌) <br>5: Intervals (区间) <br>6: Specials (特别产品) <br>7: Players (选手) <br>8: ExtraTime (加时) <br>9: FastMarket (快速盘口) <br>10: Quarter (节) <br>11-19: E-Sports Map 1-9|No|—|
+|streamingOption|int|视频ID |Yes|$filter=streamingOption eq 131072|
+|channelCode|string|视频代码|Yes|$filter=channelCode ne null|
 |teamInfo|TeamInfo|团队相关信息|No|—|
 |gameInfo|GameInfo|球赛相关信息|No|—|
 |soccerInfo|SoccerInfo|足球相关信息|No|—|
