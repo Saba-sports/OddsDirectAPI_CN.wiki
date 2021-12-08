@@ -12,6 +12,9 @@
 
 [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception)
 
+System
+- [GetMaintenanceTime](/Saba-sports/OddsDirectAPI_CN/wiki/GetMaintenanceTime)
+
 SportsBook
 - [GetSports](/Saba-sports/OddsDirectAPI_CN/wiki/GetSports)
 - [GetSports_push](/Saba-sports/OddsDirectAPI_CN/wiki/GetSports-push)
