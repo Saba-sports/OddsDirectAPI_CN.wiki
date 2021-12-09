@@ -12,6 +12,7 @@
 ### Version beta.12
 * 添加 `/CheckUserBalance` 获取会员余额信息。
 * 添加 `/GetMaintenanceTime` 获取系统维护时间。
+* 修改 `/GetGameDetails` 支援多语系查询。
 
 ### Version beta.11 
 * 修改 `/GetSingleTicket` & `/GetParlayTickets` 如果球头无意义 point 回传null
