@@ -5,6 +5,7 @@
 GET  /sports/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 

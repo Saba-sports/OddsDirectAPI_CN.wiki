@@ -5,6 +5,7 @@
 GET  /sports/{version}/GetStreaming?sportType=xx&streamingOption=xx&channelCode=xx
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |

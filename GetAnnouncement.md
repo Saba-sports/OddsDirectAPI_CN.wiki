@@ -6,6 +6,7 @@ GET
 URI: /sports/{version}/GetAnnouncement?start=2021-02-01&end=2021-02-05&stickOption=0&language=en
 Content-Type: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |

@@ -4,6 +4,7 @@
 ```http request
 GET  /cashout/{version}/GetCashoutInfoByCustomer
 Accept: application/json
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 

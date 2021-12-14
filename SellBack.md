@@ -4,6 +4,7 @@
 ```http request
 POST  /cashout/{version}/SellBack?transId=123456&sellStake=10&cashoutRate=0.7&key=xxxxx
 Accept: application/json
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |

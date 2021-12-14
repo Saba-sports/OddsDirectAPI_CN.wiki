@@ -4,6 +4,7 @@
 ```http request
 POST  /betting/{version}/PlaceParlayBet
 Content-Type: application/json
+X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 #### **使用json方式将参数带入请求** 
