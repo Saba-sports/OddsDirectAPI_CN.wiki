@@ -1,4 +1,4 @@
-﻿用于检查单张注单的状态。当呼叫 PlaceBet API 后，如果收到回传错误讯息为 2 的时候，要呼叫此 API 确认注单的状态。  
+﻿用于检查单张注单的状态。当呼叫 PlaceBet API 后，如果连线逾时请呼叫此 API 确认注单的状态。  
 
 ## **Request**
 ```http request
@@ -28,5 +28,5 @@ Authorization: Bearer {JWT token}
 |transId|long|沙巴注单编号|
 |currentPrice|decimal|当下赔率|
 |stake|decimal|下注额度|
-|betStatus|short|注單狀態<br>0 ：下注成功 ；1 ：下注失敗 ；2 ：未知狀態(如果遇到此情況請呼叫[/CheckBetDetail]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次確認狀況)|
+|betStatus|short|注單狀態<br>0 ：下注成功 ；1 ：下注失敗 ；2 ：未知狀態(如果遇到此情況請呼叫[/CheckPlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次確認狀況)|
 |ticketStatus|string|注单状态<br>won/lose/void/running/draw/reject/refund/waiting|
