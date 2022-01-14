@@ -85,7 +85,7 @@ Authorization: Bearer {JWT token}
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|
-|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球) <br>4: Bookings (罚牌) <br>5: Intervals (区间) <br>6: Specials (特别产品) <br>7: Players (选手) <br>8: ExtraTime (加时) <br>9: FastMarket (快速盘口) <br>10: Quarter (节) <br>11-19: E-Sports Map 1-9|No|—|
+|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球)/Bookings (罚牌) <br>4: Intervals (区间) <br>5: Specials (特别产品) <br>6: Players (选手) <br>7: FastMarket (快速盘口) <br>8: Quarter (节) <br>9: ExtraTime (加时) <br>10: Penalty (点球) <br>11-19: E-Sports Map 1-9 (电子竞技适用 – 地图 1~9)|No|—|
 |streamingOption|int|视频ID |Yes|$filter=streamingOption eq 131072|
 |channelCode|string|视频代码|Yes|$filter=channelCode ne null|
 |teamInfo|TeamInfo|团队相关信息|No|—|
@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|livePeriod|byte|目前进行到第几节|No|—|
+|livePeriod|byte|目前进行到第几节<br>如果值为 0，则不显示於前端。这意味着比赛正处于特殊时期。|No|—|
 |clockDirection|string|赛事时间计算方式<br>inc：从0开始计数到赛事结束<br> dec：从特定值开始计数到0|No|—|
 |seconds|int|当前赛事时间以秒为单位|No|—|
 |isNeutral|bool|是否为中立场|No|—|

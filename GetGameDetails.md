@@ -10,8 +10,8 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-| EventIds | string | 5100 | Yes |赛事ID<br>使用 "*,*" 区隔赛事ID |
-| Language | string |  | |指定欲回应的数据语系，预设 "**en**"<br>请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| eventIds | string | 5100 | Yes |赛事ID<br>使用 "*,*" 区隔赛事ID |
+| language | string |  | |指定欲回应的数据语系，预设 "**en**"<br>请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## **Response**
 ```

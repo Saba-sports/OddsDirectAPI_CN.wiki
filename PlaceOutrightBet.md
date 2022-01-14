@@ -10,12 +10,12 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|VendorTransId|string|50|Yes|厂商注单号码|
-|SportType|int| |Yes|体育项目 ID|
-|Orid|int| |Yes|优胜冠军赔率ID|
-|Price|decimal|8.2|Yes|赔率|
-|Stake|int| |Yes|下注金额|
-|Language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
+|vendorTransId|string|50|Yes|厂商注单号码|
+|sportType|int| |Yes|体育项目 ID|
+|orid|int| |Yes|优胜冠军赔率ID|
+|price|decimal|8.2|Yes|赔率|
+|stake|int| |Yes|下注金额|
+|language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 
 ## **Response**
 ```

@@ -11,10 +11,10 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|Start|Datetime|Yes|指定开始的日期时间 |
-|End|Datetime|Yes|指定结束的日期时间|
-|IsSettled|bool|Yes|票券是否已结算|
-|Language|string|Yes|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+|start|Datetime|Yes|指定开始的日期时间 |
+|end|Datetime|Yes|指定结束的日期时间|
+|isSettled|bool|Yes|票券是否已结算|
+|language|string|Yes|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## **Response**
 ```

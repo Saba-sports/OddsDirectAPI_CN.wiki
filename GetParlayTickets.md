@@ -22,16 +22,16 @@ Authorization: Bearer {JWT token}
 {
   "parlayTickets": [
     {
-      "SportType": int,
-      "MarketId": int,
-      "Point": decimal,
-      "Key": string
+      "sportType": int,
+      "marketId": int,
+      "point": decimal,
+      "key": string
     },
     {
-      "SportType": int,
-      "MarketId": int,
-      "Point": decimal,
-      "Key": string
+      "sportType": int,
+      "marketId": int,
+      "point": decimal,
+      "key": string
     }
   ]
 }
@@ -39,15 +39,15 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|ParlayTickets|ParlayTicketInfo Array|Yes|串关注单相关信息|
+|parlayTickets|ParlayTicketInfo Array|Yes|串关注单相关信息|
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|SportType|int| |Yes|体育项目 ID|
-|MarketId|int| |Yes|盘口ID|
-|Point|decimal| 8.2| |球头, 预设为0|
-|Key|string|10|Yes|投注类型选项|
+|sportType|int| |Yes|体育项目 ID|
+|marketId|int| |Yes|盘口ID|
+|point|decimal| 8.2| |球头, 预设为0|
+|key|string|10|Yes|投注类型选项|
 
 ## **Response**
 ```

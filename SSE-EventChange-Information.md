@@ -57,7 +57,7 @@
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|
 |hasLiveMarket|bool|是否有滚球盘口|
 |marketCount|int|该赛事的所有盘口数量|
-|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球) <br>4: Bookings (罚牌) <br>5: Intervals (区间) <br>6: Specials (特别产品) <br>7: Players (选手) <br>8: ExtraTime (加时) <br>9: FastMarket (快速盘口) <br>10: Quarter (节) <br>11-19: E-Sports Map 1-9|
+|marketCategories|int[]|该赛事的所有盘口投注类型<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球)/Bookings (罚牌) <br>4: Intervals (区间) <br>5: Specials (特别产品) <br>6: Players (选手) <br>7: FastMarket (快速盘口) <br>8: Quarter (节) <br>9: ExtraTime (加时) <br>10: Penalty (点球) <br>11-19: E-Sports Map 1-9 (电子竞技适用 – 地图 1~9)|
 |gameInfo|GameInfo|球赛相关信息|
 |soccerInfo|SoccerInfo|足球相关信息|
 |tennisInfo|TennisInfo|网球相关信息|
@@ -68,7 +68,7 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|livePeriod|byte|目前进行到第几节|
+|livePeriod|byte|目前进行到第几节<br>如果值为 0，则不显示於前端。这意味着比赛正处于特殊时期。|
 |seconds|int|当前赛事时间以秒为单位|
 |isNeutral|bool|是否为中立场|
 |isHt|bool|是否为中场休息|

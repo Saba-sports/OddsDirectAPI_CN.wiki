@@ -9,6 +9,12 @@
 ## 版本信息
 极速数据源(Odds Direct API)当前为**beta**版本。
 
+### Version beta.13
+* 添加 [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description) 。
+* 修改 `/GetMarket` 参数`category`投注类型分类说明。
+* 修改 所有的API输入参数为驼峰式命名。
+* 添加 `/GetEvents` 参数`livePeriod`说明。
+
 ### Version beta.12
 * 添加 `/CheckUserBalance` 获取会员余额信息。
 * 添加 `/GetMaintenanceTime` 获取系统维护时间。

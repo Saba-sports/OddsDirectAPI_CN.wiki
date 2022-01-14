@@ -12,9 +12,9 @@ Authorization: Bearer {JWT token}
 {
     "betInfo": 
     {
-        "VendorTransId": string,
-        "PriceOption": int,
-        "Tickets": [
+        "vendorTransId": string,
+        "priceOption": int,
+        "tickets": [
         {
             "sporttype": int,
             "marketid": int,
@@ -29,41 +29,42 @@ Authorization: Bearer {JWT token}
             "key": string,
             "price": decimal
         }],
-        "Combos": [
+        "combos": [
         {
             "combotype": string,
             "stake": int
-        }]
+        }],
+        "language": string
     }
 }
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|BetInfo|BetInfo|Yes|下注相关信息|
+|betInfo|BetInfo|Yes|下注相关信息|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ |----- | ------ |
-|VendorTransId|string|50|Yes|厂商注单号码|
-|PriceOption|byte|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
-|Tickets|Tickets Array| |Yes|注单相关信息|
-|Combos|Combos Array| |Yes|串关赛事相关信息|
-|Language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
+|vendorTransId|string|50|Yes|厂商注单号码|
+|priceOption|byte|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
+|tickets|Tickets Array| |Yes|注单相关信息|
+|combos|Combos Array| |Yes|串关赛事相关信息|
+|language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|SportType|int| |Yes|体育项目ID |
-|MarketId|int| |Yes|盘口ID|
-|Point|decimal|8.2|Yes|球头|
-|Key|string|10|Yes|投注类型选项|
-|Price|decimal|8.2|Yes|赔率|
+|sportType|int| |Yes|体育项目ID |
+|marketId|int| |Yes|盘口ID|
+|point|decimal|8.2|Yes|球头|
+|key|string|10|Yes|投注类型选项|
+|price|decimal|8.2|Yes|赔率|
 
 ##### **Combos**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|ComboType|string| |Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
-|Stake|int| |Yes|下注金额|
+|comboType|string| |Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|stake|int| |Yes|下注金额|
 
 ## **Response**
 ```

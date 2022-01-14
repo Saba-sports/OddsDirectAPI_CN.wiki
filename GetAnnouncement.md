@@ -11,10 +11,10 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|Start|Datetime|Yes|指定开始的日期时间 |
-|End|Datetime|Yes|指定结束的日期时间<br>* 查询最长为七天|
-|StickOption|int|--|查询一般公告或是特殊置顶公告 <br> 0 : 全部公告 (預設)<br>1 : 特殊置顶公告 <br>2 : 一般公告|
-|Language|string|--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)<br>预设为英文 |
+|start|Datetime|Yes|指定开始的日期时间 |
+|end|Datetime|Yes|指定结束的日期时间<br>* 查询最长为七天|
+|stickOption|int|--|查询一般公告或是特殊置顶公告 <br> 0 : 全部公告 (預設)<br>1 : 特殊置顶公告 <br>2 : 一般公告|
+|language|string|--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)<br>预设为英文 |
 
 ## Response
 ```
