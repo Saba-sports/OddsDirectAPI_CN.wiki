@@ -68,7 +68,7 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|livePeriod|byte|目前进行到第几节<br>如果值为 0，则不显示於前端。这意味着比赛正处于特殊时期。|
+|livePeriod|byte|目前进行到第几节<br>如果值为 0，则前端不显示时间。这意味着比赛正处于特殊时期。|
 |seconds|int|当前赛事时间以秒为单位|
 |isNeutral|bool|是否为中立场|
 |isHt|bool|是否为中场休息|

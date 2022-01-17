@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|livePeriod|byte|目前进行到第几节<br>如果值为 0，则不显示於前端。这意味着比赛正处于特殊时期。|No|—|
+|livePeriod|byte|目前进行到第几节<br>如果值为 0，则前端不显示时间。这意味着比赛正处于特殊时期。|No|—|
 |clockDirection|string|赛事时间计算方式<br>inc：从0开始计数到赛事结束<br> dec：从特定值开始计数到0|No|—|
 |seconds|int|当前赛事时间以秒为单位|No|—|
 |isNeutral|bool|是否为中立场|No|—|
