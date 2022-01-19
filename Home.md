@@ -16,7 +16,7 @@
 * 修改 `PlaceParlayBet`流程，针对原**B006,B007,B008,B009,B010,B011,B012**错误，调整成回复`betStatus=1`(下注失败)且返回最新`priceInfo`。
 </details>
 
-<details open><summary>beta 版本</summary>
+<details><summary>beta 版本</summary>
 
 ### beta.13
 * 添加 [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description) 。
