@@ -7,45 +7,54 @@
 
 
 ## 版本信息
-极速数据源(Odds Direct API)当前为**beta**版本。
+极速数据源(Odds Direct API)当前为**v1**版本。
 
-### Version beta.13
+<details open><summary>v1 版本</summary>
+
+### v1.1
+* 发布版本 v1。
+* 修改 `PlaceParlayBet`流程，针对原**B006,B007,B008,B009,B010,B011,B012**错误，调整成回复`betStatus=1`(下注失败)且返回最新`priceInfo`。
+</details>
+
+<details open><summary>beta 版本</summary>
+
+### beta.13
 * 添加 [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description) 。
 * 修改 `/GetMarket` 参数`category`投注类型分类说明。
 * 修改 所有的API输入参数为驼峰式命名。
 * 添加 `/GetEvents` 参数`livePeriod`说明。
 
-### Version beta.12
+### beta.12
 * 添加 `/CheckUserBalance` 获取会员余额信息。
 * 添加 `/GetMaintenanceTime` 获取系统维护时间。
 * 修改 `/GetGameDetails` 支援多语系查询。
 
-### Version beta.11 
+### beta.11 
 * 修改 `/GetSingleTicket` & `/GetParlayTickets` 如果球头无意义 point 回传null
 
-### Version beta.10
+### beta.10
 * 添加 Betting Flow
 * 添加 `/CheckWaitingTicketStatus` 获取该注单状态信息。
 * 添加 `/GetSystemParlayDetails` 获取System Parlay 中的下注详细资料。
 * 添加 `/GetGameDetails` 获取赛事结果等相关信息。
 
-### Version beta.9
+### beta.9
 * 添加 `Language`参数作为`PlaceBet`、`PlaceParlayBet`、`PlaceOutrightBet` API 的请求参数。
 * 添加 `StreamingUrl`参数作为`/GetStreaming` API 的返回参数。
 * 添加 `/GetOutrightTicket` API 用于获取 maxbet 和 minbet。 
 
-### Version beta.8
+### beta.8
 * 添加 匿名登入功能。
 * 添加 `/GetAnnouncement`API, 透过指定时间区间获取区间内之平台公告。
 * 支持`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets` 和 `GetOutrights`**Server-Sent Event**訂閱推送数据。
 
-### Version beta.7
+### beta.7
 * 添加 `clockDirection`&`seconds`参数在`/GetEvents`API中, 以支援更详细的赛事时间细节。
 * 添加 `beachVolleyBallInfo`参数在`/GetEvents`API中, 以支援沙滩排球的赛事相关信息。
 * 添加 API所需的壓縮協議(Accept-Encoding)。
 * 修改 GetCashoutInfo API, 以支援多筆票券查詢实时兑现相关信息。
 
-### Version beta.6
+### beta.6
 * 添加 `isCashout`参数在`/GetEvents`API中。
 * 添加 `outrightGame`参数在`/GetSports`API中。 
 * 添加 `/GetStraming`API来获取体育视频连结。
@@ -53,26 +62,27 @@
 * 添加 `cashoutEnabled`&`cashouts` 参数在`/GetBetDetails`API中。
 * 添加 `streamingOption` & `channelCode`参数在`/GetEvents`API中,並刪除了`virtualgameinfo`參數。
 
-### 版本 beta.5
+### beta.5
 * 修改 `/login`和`/refreshToken`输入参数。
 
-### 版本 beta.4
+### beta.4
 * 添加 `marketCount`和`marketCategories`参数在`/GetEvents`API中。
 * 修改 队伍名称的空格字符。
 * 修改 GetEvents API的回應，默认情况下仅返回主要盘口信息。
 
-### 版本 beta.3
+### beta.3
 * 添加 `liveGameCount`参数在`/GetSports`和`/GetLeagues`API中，以获取所有的滚球赛事数量。
 * 修改`/GetMarkets`API，将无意义的球头返回为空（参数`point`格式修改为decimal?)。
 * 修改 `/GetMarkets`API，将在查询单个event时返回所有盘口信息。
 
-### 版本 beta.2
+### beta.2
 * 添加 新的staging 环境`apistaging.wx7777.com`，旧的环境将在不久后失效。 
 * 添加 `kickOffTime` & `homeIconUrl` & `awayIconUrl`在`/GetEvents`中。
 * 添加 `GetPromotions`API来获取热门推荐赛事相关信息包含部分盘口信息
 
-### 版本 beta.1 
+### beta.1 
 * 添加 `isLive`查询选项在`/GetEvents`中。
 * 添加 `placeOutrightBet`API来下注优胜冠军。
 * 修改 `/GetMarkets`中OddsPriceInfo class 参数修改为decimal格式。
 
+</details>
