@@ -30,7 +30,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| sportList | Array| Specifies the  result information of sport. |
+| sportList | Array| 各体育赛果信息列表 |
 
 | Parameter | Format | Description |
 | ------ | ------ | ------ |

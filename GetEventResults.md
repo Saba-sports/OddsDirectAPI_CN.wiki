@@ -168,8 +168,10 @@ Authorization: Bearer {JWT token}
 |cornerSequence|string|角球进球顺序 |No| — |
 |penaltySequence|string|点球进球顺序|No| — |
 |firstGoalMethod|string|第一个进球的方法<br>Shot(射门), Header(头球), Penalty(点球), Free Kick(任意球), Own Goal(乌龙球), No Goal(无进球) |No| — |
-|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |
 |specialData|Object Array|球赛事的特殊信息 |No| — |
+
+[comment]: <> (|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |)
+
 #### SpecialData
 | Parameter | Format | Description | Queryable |  Query Example |
 | ------ | ------ | ------ | ------ | ------ |  
