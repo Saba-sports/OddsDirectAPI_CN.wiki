@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.2
+* 添加 4个用于实时兑现的API`/GetCashoutPrice`、`/SellBack`、`/CheckSellingStatus` & `/ConfirmSellingResult`
+
 ### v1.1
 * 发布版本 v1。
 * 修改 `PlaceParlayBet`流程，针对原**B006,B007,B008,B009,B010,B011,B012**错误，调整成回复`betStatus=1`(下注失败)且返回最新`priceInfo`。

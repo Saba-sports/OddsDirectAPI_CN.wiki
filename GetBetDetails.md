@@ -105,31 +105,10 @@ Authorization: Bearer {JWT token}
 |homeScore|int?|下注时主队得分|
 |awayScore|int?|下注时客队得分|
 |cashoutEnable|bool|是否可以实时兑现|
-|cashouts|CashoutDataInfo|实时兑现票的信息列表|
+|alreadyCashout|bool|是否已经实时兑现|
+|cashoutPrice|decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
 |parlayData|ParlayDataInfo|串关信息列表|
 |resettles|ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
-
-#### **CashoutDataInfo**
-```
-[
-    {
-        "cashoutId": long,
-        "cashoutTime": DateTime,
-        "cashoutStake":decimal
-        "cashoutAmount":decimal
-        "cashoutStatus":string
-        "cashoutSettlementPrice":decimal
-    }
-]
-```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|cashoutId|long|实时兑现票的ID|
-|cashoutTime|DateTime|实时兑现的交易时间|
-|cashoutStake|decimal|实时兑现的投注额|
-|cashoutAmount|decimal|实时兑现的金额|
-|cashoutStatus|string|实时兑现的注单状态|
-|cashoutSettlementPrice|decimal|实时兑现结算的赢利或亏损金额|
 
 #### **ParlayDataInfo**
 ```
