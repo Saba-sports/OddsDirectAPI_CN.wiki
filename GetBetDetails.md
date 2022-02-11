@@ -58,7 +58,8 @@ Authorization: Bearer {JWT token}
         "homeScore": int?,
         "awayScore": int?,
         "cashoutEnable": bool,
-        "cashouts": CashoutDataInfo[],
+        "alreadyCashout": bool,
+        "cashoutPrice": decimal, 
         "parlayData": ParlayDataInfo[],
         "resettles": ResettlesInfo[]
     }
