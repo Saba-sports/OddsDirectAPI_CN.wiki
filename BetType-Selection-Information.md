@@ -372,8 +372,8 @@
 | 9070 | Map X Round Y Total Kills Over/Under <br>地图 X 回合  Y 击杀总数 – 大小盘| o : over (大) <br>u : under (小)|
 | 9071 | Map X Round Y Total Kills Odd/Even <br>地图 X 回合 Y 击杀总数 – 单双盘|o : for odd (单) <br>e : for even (双)|
 | 9072 | Map X Round Y First Kill <br>地图 X 回合 Y 最先击杀| h : home (主队) <br>a : away (客队)|
-| 9073 | Map X Round Y Bomb Plant <br>地图 X  回合 Y  炸弹安装| h : home (主队) <br>a : away (客队)|
-| 9075 | Map X Final Round Bomb Plant <br>地图 X 最终回合炸弹安装|h : home (主队) <br>a : away (客队)|
+| 9073 | Map X Round Y Bomb Plant <br>地图 X  回合 Y  炸弹安装| y : for Yes (是) <br>n : for No (否)|
+| 9075 | Map X Final Round Bomb Plant <br>地图 X 最终回合炸弹安装|y : for Yes (是) <br>n : for No (否)|
 | 9076 | Map X Clutches Handicap <br>地图 X Clutches – 让分盘| h : home (主队) <br>a : away (客队)|
 | 9077 | Map X Round Y Total Kills Handicap <br>地图 X 回合 Y 击杀总数 – 让分盘|h : home (主队) <br>a : away (客队)|
 | 9078 | Map X Total Towers Odd/Even <br>地图 X 防御塔 – 单双盘|o : for odd (单) <br>e : for even (双)|
@@ -388,7 +388,7 @@
 | 9087 | Map X Overtime <br>地图 X  加时赛|y : for Yes (是) <br>n : for No (否)|
 | 9088 | Correct Map Score <br>正确地图比分| Key for E-Sports BO2 Event <br>0:2 – for 0-2<br>1:1 – for 1-1<br>2:0 – for 2-0<br><br>Key for E-Sports BO3 Event<br>0:2 – for 0-2<br>1:2 – for 1-2<br>2:0 – for 2-0<br>2:1 – for 2-1<br><br>Key for E-Sports BO5 Event<br>0:3 – for 0-3<br>1:3 – for 1-3<br>2:3 – for 2-3<br>3:0 – for 3-0 <br>3:1 – for 3-1 <br>3:2 – for 3-2 <br><br>Key for E-Sports BO7 Event <br>0:4 – For 0-4 <br>1:4 – For 1-4 <br>2:4 – For 2-4 <br>3:4 – For 3-4 <br>4:0 – For 4-0 <br>4:1 – For 4-1 <br>4:2 – For 4-2 <br>4:3 – For 4-3|
 | 9400 | Super Over Winner <br>超级轮获胜者盘| h : 主队 <br>a : 客队|
-| 9401 | Toss Winner <br>赢得抛硬币盘| h :  主队 <br>a :  客队|
+| 9401 | Toss Winner <br>赢得抛硬币盘| h : 主队 <br>a : 客队|
 | 9404 | Home Inns Runs <br>主队赛局跑位盘| o : 大 <br>u : 小| 
 | 9405 | Away Inns Runs <br>客队赛局跑位盘| o : 大 <br>u : 小|
 | 9406 | Home 1st Inns Runs <br>主队首局跑位盘| o : 大 <br>u : 小|
