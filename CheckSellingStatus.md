@@ -21,7 +21,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 | transId | long | 注单号码 |
-| sellingStatus | int | 兑现票据的状态<br>0：Waiting, 1：Accept, 2：Reject|
+| sellingStatus | int | 兑现票据的状态<br>1：Waiting, 2：Accept, 3：Reject|
 | soldStake | decimal | 兑现的注额 |
 | paid | decimal | 兑现的金额 |
 
