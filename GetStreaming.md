@@ -12,7 +12,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ |
 |sportType|int|Yes|体育项目ID|
 |streamingOption|int|Yes|视频ID (从`/GetEvents`API 取得)|
-|channelCode|string|Yes|视频代码 (从`/GetEvents`API 取得)|
+|channelCode|string|Yes|视频代码 (从`/GetEvents`API 取得)<br>* 需要先**url encode** 再带入|
 
 ## Response
 ```
