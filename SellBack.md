@@ -19,7 +19,7 @@ Authorization: Bearer {JWT token}
     "sellingStatus":  int,
     "soldStake": decimal,
     "paid":decimal,
-    "newPriceInfo":PriceInfo
+    "newCashoutPriceInfo":PriceInfo
 } 
 ```
 | Parameter | Format | Description |
@@ -28,7 +28,7 @@ Authorization: Bearer {JWT token}
 | sellingStatus | int | 兑现票据的状态<br>1：Waiting<br>2：Accept<br>3：Reject<br>5：New Offer|
 | soldStake | decimal | 兑现的注额 |
 | paid | decimal | 兑现的金额 |
-| newPriceInfo | PriceInfo | 当 sellingStatus 为 5 (NewOffer) 时,提供新的兑现资讯 |
+| newCashoutPriceInfo| PriceInfo | 当 sellingStatus 为 5 (NewOffer) 时,提供新的兑现资讯 |
 
 ### **PriceInfo**
 ```
