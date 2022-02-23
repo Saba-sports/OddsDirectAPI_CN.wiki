@@ -86,7 +86,8 @@
 - [GetCashoutPrice](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutPrice)
 - [SellBack](/Saba-sports/OddsDirectAPI_CN/wiki/SellBack)
 - [CheckSellingStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckSellingStatus)
-- [ConfirmSellingResult](/Saba-sports/OddsDirectAPI_CN/wiki/ConfirmSellingResult)
+
+[//]: # (- [ConfirmSellingResult]&#40;/Saba-sports/OddsDirectAPI_CN/wiki/ConfirmSellingResult&#41;)
 
 </details>
  

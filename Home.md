@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.2
-* 添加 4个用于实时兑现的API`/GetCashoutPrice`、`/SellBack`、`/CheckSellingStatus` & `/ConfirmSellingResult`。
+* 添加 3个用于实时兑现的API`/GetCashoutPrice`、`/SellBack` & `/CheckSellingStatus`。
 * 添加 3个用于的获取赛果信息的API`/GetSportResults`、`/GetEventResults` & `/GetOutrightResults`。 
 * 修改 `/GetBetDetails` API，支援实时兑现显示，添加 2个参数`alreadyCashout` & `cashoutPrice`，移除 1个参`cashouts`。
 
