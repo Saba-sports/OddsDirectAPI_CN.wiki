@@ -62,4 +62,5 @@
 | B031 | Parlay Exceeds MaxMarkets | 超过最多可串关数量(最多仅支持串 20 场) |
 | B032 | Single Wallet Failed| 单一钱包系统执行失败 |
 | B033 | Parlay Same Event| 串关使用相同的赛事 |
+| B034 | Single Wallet Cannot Accept Worse Odds| 单一钱包不支援接受更差的赔率 |
 | UM99 | System is under maintenance | 系统正在维护中 |
