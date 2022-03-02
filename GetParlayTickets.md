@@ -20,6 +20,7 @@ Authorization: Bearer {JWT token}
 #### **使用json方式将参数带入请求**
 ```
 {
+  "language": string,
   "parlayTickets": [
     {
       "sportType": int,
@@ -37,9 +38,10 @@ Authorization: Bearer {JWT token}
 }
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|parlayTickets|ParlayTicketInfo Array|Yes|串关注单相关信息|
+| Parameter     | Format                 | Mandatory | Description |
+|---------------|------------------------|-----------| ------ |
+| language      | string                 | --        |指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
+| parlayTickets | ParlayTicketInfo Array | Yes       |串关注单相关信息|
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
@@ -55,6 +57,7 @@ Authorization: Bearer {JWT token}
     "combos": [
         {
             "comboType": string,
+            "comboTypeName": string,
             "price": double,
             "betCount": int,
             "minBet": decimal,
@@ -106,13 +109,14 @@ Authorization: Bearer {JWT token}
 |priceInfo|PriceInfo|盘口赔率相关信息|
 
 #### **ComboInfo**
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
-|price|double|赔率|
-|betCount|int|注单数|
-|maxBet|decimal|最大下注限额|
-|minBet|decimal|最小下注限额|
+| Parameter     | Format | Description |
+|---------------| ------ | ------ |
+| comboType     |string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+| comboTypeName |string|串关组合名称含注单张数|
+| price         |double|赔率|
+| betCount      |int|注单数|
+| maxBet        |decimal|最大下注限额|
+| minBet        |decimal|最小下注限额|
 
 #### **PriceInfo**
 | Parameter | Format | Description |

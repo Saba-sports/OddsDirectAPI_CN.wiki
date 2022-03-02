@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.3
+* 添加 `/GetParlayTickets` 输入参数 `language` 且新增 `comboTypeName`显示串关组合名称含注单张数。
+
 ### v1.2
 * 添加 3个用于实时兑现的API`/GetCashoutPrice`、`/SellBack` & `/CheckSellingStatus`。
 * 添加 3个用于的获取赛果信息的API`/GetSportResults`、`/GetEventResults` & `/GetOutrightResults`。 
@@ -22,6 +25,9 @@
 </details>
 
 <details><summary>beta 版本</summary>
+
+### beta.14
+* 添加 `/GetParlayTickets` 输入参数 `language` 且新增 `comboTypeName`显示串关组合名称含注单张数。
 
 ### beta.13
 * 添加 [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description) 。
