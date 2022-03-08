@@ -3,7 +3,7 @@
 
 ## Request
 ```http request
-GET  /sports/{version}/GetEventResult?from=2022-01-01&until=2022-01-02&language=cs
+GET  /sports/{version}/GetEventResults?from=2022-01-01&until=2022-01-02&language=cs
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
 X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
