@@ -8,14 +8,14 @@ X-Forwarded-For: client ip (如果通过代理使用API需要额外带入)
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ | ------ |
-|vendorTransId|string|50|Yes|厂商注单号码|
-|sportType|int| |Yes|体育项目 ID|
-|orid|int| |Yes|优胜冠军赔率ID|
-|price|decimal|8.2|Yes|赔率|
-|stake|int| |Yes|下注金额|
-|language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
+| Parameter | Format | Length | Mandatory | Description                                                                       |
+| ------ | ------ | ------ | ------ |-----------------------------------------------------------------------------------|
+|vendorTransId|string|50|Yes| 厂商注单号码<br>当呼叫下注时碰到连线逾时，请使用此ID来呼叫 [/CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet) 确认注单状态，建议使用不重复的值                                                                         |
+|sportType|int| |Yes| 体育项目 ID                                                                           |
+|orid|int| |Yes| 优胜冠军赔率ID                                                                          |
+|price|decimal|8.2|Yes| 赔率                                                                                |
+|stake|int| |Yes| 下注金额                                                                              |
+|language|string| |--| 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## **Response**
 ```

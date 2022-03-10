@@ -45,7 +45,7 @@ Authorization: Bearer {JWT token}
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ |----- | ------ |
-|vendorTransId|string|50|Yes|厂商注单号码|
+|vendorTransId|string|50|Yes|厂商注单号码<br>当呼叫下注时碰到连线逾时，请使用此ID来呼叫 [/CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet) 确认注单状态，建议使用不重复的值|
 |priceOption|byte|byte|--|下注选项<br>0：不接受盘口变更 (预设) ; 1：接受任何赔率|
 |tickets|Tickets Array| |Yes|注单相关信息|
 |combos|Combos Array| |Yes|串关赛事相关信息|

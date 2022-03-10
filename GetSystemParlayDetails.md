@@ -1,5 +1,5 @@
 ﻿获取System Parlay 中的下注详细资料。
-
+* 仅支持查询**结算**的Parlay注单
 ## **Request**
 
 ```http request
