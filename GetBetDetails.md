@@ -31,6 +31,7 @@ Authorization: Bearer {JWT token}
         "awayTeamId": int,
         "awayTeamName": string,
         "kickOffTime": DateTime,
+        "globalShowTime": DateTime,
         "sportType": int,
         "sportName": string,
         "betType": int,
@@ -66,50 +67,51 @@ Authorization: Bearer {JWT token}
 ]
 
 ```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|transId|long|注单号码|
-|memberId|string|厂商会员标识符|
-|operatorId|string|厂商账号|
-|leagueId|int?|联赛ID|
-|leagueName|string|联赛名称|
-|eventId|int|赛事ID |
-|homeTeamId|int|主队ID|
-|homeTeamName|string|主队名称|
-|awayTeamId|int|客队ID|
-|awayTeamName|string|客队名称|
-|kickOffTime|datetime|赛事开赛时间|
-|sportType|int?|体育项目ID|
-|sportName|string|体育项目名称|
-|betType|int|投注类型|
-|betTypeName|string|投注类型名称|
-|parlayTicketNo|long|串关票券编号|
-|price|decimal|赔率|
-|stake|decimal|下注金额|
-|transTime|datetime|交易时间 |
-|status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|settlementPrice|decimal|结算的赢利或亏损金额|
-|currency|int|币别ID，请参阅[Currency Table]( /Saba-sports/OddsDirectAPI_CN/wiki/Currency-Table) |
-|oddsType|int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
-|oddsTypeName|string|盘口赔率类型名称|
-|oddsInfo|string|特殊投注类型时才显示信息<br>当**betType = 468 或 469**|
-|key|string|投注类型选项|
-|keyName|string|投注类型选项名称|
-|excluding|string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
-|isLucky|bool|是否为Lucky串关|
-|parlayType|string|串关类别<br>**MixParlay:** 混合过关 <br>**System Parlay:** 串关|
-|comboType|string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold|
-|homePoint|decimal|主队让球|
-|awayPoint|decimal|客对让球|
-|point|decmial?|球头|
-|eSportGameId|int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
-|homeScore|int?|下注时主队得分|
-|awayScore|int?|下注时客队得分|
-|cashoutEnable|bool|是否可以实时兑现|
-|alreadyCashout|bool|是否已经实时兑现|
-|cashoutPrice|decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
-|parlayData|ParlayDataInfo|串关信息列表|
-|resettles|ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
+| Parameter       | Format | Description |
+|-----------------| ------ | ------ |
+| transId         |long|注单号码|
+| memberId        |string|厂商会员标识符|
+| operatorId      |string|厂商账号|
+| leagueId        |int?|联赛ID|
+| leagueName      |string|联赛名称|
+| eventId         |int|赛事ID |
+| homeTeamId      |int|主队ID|
+| homeTeamName    |string|主队名称|
+| awayTeamId      |int|客队ID|
+| awayTeamName    |string|客队名称|
+| kickOffTime     |datetime|系统开赛时间 (时区**GMT+0**)|
+| globalShowTime  |datetime|赛事开赛时间(时区**GMT+0**)|
+| sportType       |int?|体育项目ID|
+| sportName       |string|体育项目名称|
+| betType         |int|投注类型|
+| betTypeName     |string|投注类型名称|
+| parlayTicketNo  |long|串关票券编号|
+| price           |decimal|赔率|
+| stake           |decimal|下注金额|
+| transTime       |datetime|交易时间 |
+| status          |string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+| settlementPrice |decimal|结算的赢利或亏损金额|
+| currency        |int|币别ID，请参阅[Currency Table]( /Saba-sports/OddsDirectAPI_CN/wiki/Currency-Table) |
+| oddsType        |int|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
+| oddsTypeName    |string|盘口赔率类型名称|
+| oddsInfo        |string|特殊投注类型时才显示信息<br>当**betType = 468 或 469**|
+| key             |string|投注类型选项|
+| keyName         |string|投注类型选项名称|
+| excluding       |string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
+| isLucky         |bool|是否为Lucky串关|
+| parlayType      |string|串关类别<br>**MixParlay:** 混合过关 <br>**System Parlay:** 串关|
+| comboType       |string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold|
+| homePoint       |decimal|主队让球|
+| awayPoint       |decimal|客对让球|
+| point           |decmial?|球头|
+| eSportGameId    |int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
+| homeScore       |int?|下注时主队得分|
+| awayScore       |int?|下注时客队得分|
+| cashoutEnable   |bool|是否可以实时兑现|
+| alreadyCashout  |bool|是否已经实时兑现|
+| cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
+| parlayData      |ParlayDataInfo|串关信息列表|
+| resettles       |ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
 
 #### **ParlayDataInfo**
 ```
@@ -124,6 +126,7 @@ Authorization: Bearer {JWT token}
 		"awayTeamId": int,
 		"awayTeamName": string,
 		"kickOffTime": DateTime,
+		"globalShowTime": DateTime,
 		"price": decimal,
 		"betType": int,
 		"betTypeName": string,
@@ -140,30 +143,32 @@ Authorization: Bearer {JWT token}
 	}
 ]
 ```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|parlayId|long|Parlay注单号码|
-|leagueId|int|联赛ID |
-|leagueName|string|联赛名称|
-|eventId|int|赛事ID |
-|homeTeamId|int|主队ID |
-|homeTeamName|string|主队名称|
-|awayTeamId|int|客队ID |
-|awayTeamName|string|客队名称|
-|kickOffTime|datetime|赛事开赛时间|
-|price|decimal|赔率|
-|betType|int|投注类型|
-|betTypeName|string|投注类型名称|
-|key|string|投注类型选项|
-|keyName|string|投注类型选项名称|
-|sportType|int|体育项目ID|
-|sportName|string|体育项目名称
-|homePoint|decimal|主队让球|
-|awayPoint|decimal|客队让球|
-|point|decimal?|球头|
-|status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|下注时主队得分|
-|awayScore|int?|下注时客队得分|
+
+| Parameter      | Format | Description                                                                                   |
+|----------------| ------ |-----------------------------------------------------------------------------------------------|
+|parlayId|long| Parlay注单号码                                                                                    |
+|leagueId|int| 联赛ID                                                                                          |
+|leagueName|string| 联赛名称                                                                                          |
+|eventId|int| 赛事ID                                                                                          |
+|homeTeamId|int| 主队ID                                                                                          |
+|homeTeamName|string| 主队名称                                                                                          |
+|awayTeamId|int| 客队ID                                                                                          |
+|awayTeamName|string| 客队名称                                                                                          |
+|kickOffTime|datetime| 赛事开赛时间 (时区**GMT+0**)                                                                          |
+| globalShowTime  |datetime| 赛事开赛时间 (时区**GMT+0**)                                                                          |
+|price|decimal| 赔率                                                                                            |
+|betType|int| 投注类型                                                                                          |
+|betTypeName|string| 投注类型名称                                                                                        |
+|key|string| 投注类型选项                                                                                        |
+|keyName|string| 投注类型选项名称                                                                                      |
+|sportType|int| 体育项目ID                                                                                        |
+|sportName|string| 体育项目名称                                                                                        |
+|homePoint|decimal| 主队让球                                                                                          |
+|awayPoint|decimal| 客队让球                                                                                          |
+|point|decimal?| 球头                                                                                            |
+|status|string| 注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|homeScore|int?| 下注时主队得分                                                                                       |
+|awayScore|int?| 下注时客队得分                                                                                       |
 
 
 #### **ResettlesInfo**
