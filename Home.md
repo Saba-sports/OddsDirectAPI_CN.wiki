@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.4
-* 添加 `/GetStreaming` 新增 `StreamingUrlStreamer` 显示主播串流连结。
+* 添加 `/GetStreaming` 新增 `StreamingUrlStreamer` 显示主播串流链结。
 
 ### v1.3
 * 添加 `/GetParlayTickets` 输入参数 `language` 且新增 `comboTypeName` 显示串关组合名称含注单张数。
