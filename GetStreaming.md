@@ -21,6 +21,7 @@ Authorization: Bearer {JWT token}
     "StreamingUrlH5": string?,
     "StreamingUrlCN": string?,
     "StreamingUrlNonCN": string?, 
+    "StreamingUrlStreamer": string?
 } 
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -29,4 +30,5 @@ Authorization: Bearer {JWT token}
 |streamingUrlH5|string?|H5 视频链结|No|—|
 |streamingUrlCN|string?|.m3u8 格式视频链结(用于中国观看者)|No|—|
 |streamingUrlNonCN|string?|.m3u8 格式视频链结(用于非中国观看者)|No|—|
+|streamingUrlStreamer|string?|主播串流视频链结|No|—|
 
