@@ -62,7 +62,8 @@ Authorization: Bearer {JWT token}
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
         "parlayData": ParlayDataInfo[],
-        "resettles": ResettlesInfo[]
+        "resettles": ResettlesInfo[],
+        "resourceId": string
     }
 ]
 
@@ -112,6 +113,7 @@ Authorization: Bearer {JWT token}
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
 | parlayData      |ParlayDataInfo|串关信息列表|
 | resettles       |ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
+| resourceId       |string|资源 ID |
 
 #### **ParlayDataInfo**
 ```
@@ -139,7 +141,8 @@ Authorization: Bearer {JWT token}
 		"point": decimal?,
 		"status": string,
 		"homeScore": int?,
-		"awayScore": int?
+		"awayScore": int?,
+                "resourceId": string
 	}
 ]
 ```
@@ -169,6 +172,7 @@ Authorization: Bearer {JWT token}
 |status|string| 注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?| 下注时主队得分                                                                                       |
 |awayScore|int?| 下注时客队得分                                                                                       |
+|resourceId|string| 资源 ID                                                                                       |
 
 
 #### **ResettlesInfo**
