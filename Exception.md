@@ -22,6 +22,7 @@
 | ------ | ------ | ------ |
 | A001 | Unauthorized | login 或 refreshToken验证失败 |
 | A002 | Member not found | 系统验证找不到客户信息 |
+| A003 | Prohibited Visit | 客户没有访问权限 |
 | E001 | Internal Server Error | 服务器发生非预期错误 |
 | E002 | Invalid parameter input | 参数输入无效或不支援 |
 | E003 | Invalid OData query attributes | Odata查询属性无效或不支援|
@@ -63,4 +64,5 @@
 | B032 | Single Wallet Failed| 单一钱包系统执行失败 |
 | B033 | Parlay Same Event| 串关使用相同的赛事 |
 | B034 | Single Wallet Cannot Accept Worse Odds| 单一钱包不支援接受更差的赔率 |
+| B035 | Disabled Parlay Event| 赛事禁止串关 |
 | UM99 | System is under maintenance | 系统正在维护中 |
