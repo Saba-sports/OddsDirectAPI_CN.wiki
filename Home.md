@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.5
+* 添加 `resourceId`参数作为`/GetBetDetails` API 的返回参数。
+
 ### v1.4
 * 添加 `/GetStreaming` 新增 `StreamingUrlStreamer` 显示主播串流链结。
 
