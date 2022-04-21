@@ -113,7 +113,7 @@ Authorization: Bearer {JWT token}
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
 | parlayData      |ParlayDataInfo|串关信息列表|
 | resettles       |ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
-| resourceId       |string|资源 ID |
+| resourceId       |string|投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 
 #### **ParlayDataInfo**
 ```
@@ -172,7 +172,7 @@ Authorization: Bearer {JWT token}
 |status|string| 注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?| 下注时主队得分                                                                                       |
 |awayScore|int?| 下注时客队得分                                                                                       |
-|resourceId|string| 资源 ID                                                                                       |
+|resourceId|string| 投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 
 
 #### **ResettlesInfo**
