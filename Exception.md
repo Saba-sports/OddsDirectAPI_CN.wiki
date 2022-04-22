@@ -65,4 +65,5 @@
 | B033 | Parlay Same Event| 串关使用相同的赛事 |
 | B034 | Single Wallet Cannot Accept Worse Odds| 单一钱包不支援接受更差的赔率 |
 | B035 | Disabled Parlay Event| 赛事禁止串关 |
+| B036 | No Valid Parlay Combination| 无可使用的串关组合 |
 | UM99 | System is under maintenance | 系统正在维护中 |
