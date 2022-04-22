@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.6
-* 添加 **B036** 错误作为`/GetParlayTickets`、`/PlaceParlayBet` API 当输入无效组合时返回。
+* 添加 **B036** 错误作为`/GetParlayTickets` API 当输入无效组合时返回。
 
 ### v1.5
 * 添加 `resourceId`参数作为`/GetBetDetails` API 的返回参数。
