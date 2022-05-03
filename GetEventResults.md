@@ -169,6 +169,9 @@ Authorization: Bearer {JWT token}
 |penaltySequence|string|点球进球顺序|No| — |
 |firstGoalMethod|string|第一个进球的方法<br>Shot(射门), Header(头球), Penalty(点球), Free Kick(任意球), Own Goal(乌龙球), No Goal(无进球) |No| — |
 |specialData|Object Array|球赛事的特殊信息 |No| — |
+|deathSuddenPenaltySequence|string|骤死赛点球进球顺序|No| — |
+|isPenaltyHandicap|bool|此赛事是否为点球让分盘赛果|No| — |
+|isPenaltyOverUnder|bool|此赛事是否为点球大小盘赛果|No| — |
 
 [comment]: <> (|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |)
 
@@ -177,6 +180,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |  
 |leagueId|int|联赛ID|No| — |
 |leagueName|string|联赛名称|No| — |
+|eventId|int|赛事ID|No| — |
 |homeId|int|主队ID|No| — |
 |homeName|string|主队名称|No| — |
 |awayId|int|客队ID|No| — |
