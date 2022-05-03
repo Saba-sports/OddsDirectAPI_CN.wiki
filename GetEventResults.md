@@ -78,6 +78,7 @@ Authorization: Bearer {JWT token}
                             { 
                                 "leagueId": int, 
                                 "leagueName": string, 
+                                "eventId": int,
                                 "homeId": int, 
                                 "homeName": string, 
                                 "awayId": int, 
@@ -89,7 +90,10 @@ Authorization: Bearer {JWT token}
                                 "sort": int, 
                                 "status": string 
                             } 
-                        ] 
+                        ],
+                        "deathSuddenPenaltySequence": string,
+                        "isPenaltyHandicap": bool,
+                        "isPenaltyOverUnder": bool
                     }, 
                     "eSportDetail": { 
                         "maps": [ 
