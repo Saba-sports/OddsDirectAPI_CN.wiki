@@ -11,6 +11,10 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.7
+* 添加 `eventId`在`/GetEventResult`的`soccerDetail.specialData`
+* 添加 `deathSuddenPenaltySequence`、`isPenaltyHandicap`、`isPenaltyOverUnder`在`/GetEventResult`的`soccerDetail`
+
 ### v1.6
 * 添加 **B036** 错误作为`/GetParlayTickets` API 当输入无效组合时返回。
 
