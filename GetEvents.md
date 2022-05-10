@@ -110,10 +110,10 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |homeId|int|主队ID|Yes|$filter=homeId eq 17892|
 |homeName|string|主队名称|Yes|$filter=contains(homename,'Field')|
-|homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain：homeIconUrl栏位返回的domain|No|-|
+|homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 |awayId|int|客队ID|Yes|$filter=awayid eq 714227|
 |awayName|string|客队名称 |Yes|$filter=contains(awayname,'Lakers')|
-|awayIconUrl|string|客队队徽URL, 如果图片不存在请使用预设客队队徽URL<br>{domain}/TeamImg/team_flag_away.png<br>domain：awayIconUrl栏位返回的domain|No|-|
+|awayIconUrl|string|客队队徽URL, 如果图片不存在请使用预设客队队徽URL<br>{domain}/TeamImg/team_flag_away.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 
 #### **GameInfo**
 ```
