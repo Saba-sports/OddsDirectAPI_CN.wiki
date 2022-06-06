@@ -1,4 +1,5 @@
-﻿
+Token 有效時間為十分钟﻿
+
 ### Request
 ```http request
 POST /login
