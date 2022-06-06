@@ -1,4 +1,4 @@
-Token 有效時間為十分钟﻿
+Token 有效時間為十分钟﻿, 十分钟内可重复使用
 
 ### Request
 ```http request
