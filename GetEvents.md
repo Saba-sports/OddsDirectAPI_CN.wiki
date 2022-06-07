@@ -221,7 +221,7 @@ Authorization: Bearer {JWT token}
 |bestOfMap|int|Best Of Map标识会打几个地图|No|—|
 |isStartingSoon|bool|是否即将开赛|No|—|
 |moveBO3Down|bool|控制是否显示网页的旗帜 |No|—|
-|overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No|—|
+|overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string|电子竞技联赛名称|No|—|
 |leagueGroupId|int|电子竞技联赛ID|No|—|
 
