@@ -69,6 +69,6 @@ Authorization: Bearer {JWT token}
 |awayScore|int|客队终场得分<br>在高尔夫球赛事中, 'homeScore' 和 'awayScore' 这两个字段为杆数; 若为独赢&获胜者的高尔夫球赛事，数字大者为输。|
 |htHomeScore|int|主队半场得分|
 |htAwayScore|int|客队半场得分|
-|gameStatus|string|赛事状态: <br>**running**: 赛事尚未开始或正在进行中<br>**closed**: 赛事在未开赛前即关闭<br>**postponed**: 赛事延赛<br>**completed**: 赛事已结算<br>**refund**: 赛事取消|
+|gameStatus|string|赛事状态: <br>**running(進行中)**: 赛事尚未开始或正在进行中<br>**closed(赛事关闭)**: 赛事在未开赛前即关闭<br>**postponed(延期)**: 赛事延赛<br>**completed(已完场)**: 赛事已结算<br>**refund(退款)**: 赛事取消|
 |winItem|string?|主客队终场得分<br>适用 冰上曲棍球(4) /网球(5) /排球(6) /棒球(8) /羽毛球(9) /泰拳(44)|
 |cornerSequence|string?|角球进球顺序|
