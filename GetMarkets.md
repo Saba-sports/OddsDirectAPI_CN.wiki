@@ -58,7 +58,7 @@ Authorization: Bearer {JWT token}
 |resourceId|string|投注类型中的 X 和 Y 值<br>格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|No|—|
 |category|int|投注类型分类<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球)/Bookings (罚牌) <br>4: Intervals (区间) <br>5: Specials (特别产品) <br>6: Players (选手) <br>7: FastMarket (快速盘口) <br>8: Quarter (节) <br>9: ExtraTime (加时) <br>10: Penalty (点球) <br>11-19: E-Sports Map 1-9 (电子竞技适用 – 地图 1~9)|Yes|$filter=category eq 0|
 |sort|int|排序球头<br>当投注类型bet type=1,3,7,8且有多球头时|Yes|$filter=sort eq 1|
-|combo|int|赛事串关数量限制<br>0: 该盘口不支持串关<br>2: 下注时最少需要选2种组合<br>3: 下注时最少需要选3种组合<br>以此类推|Yes|$filter=combo ge 2|
+|combo|int|赛事串关数量限制<br>0: 该盘口不支持串关<br>2: 下注时最少需要选2种组合<br>3: 下注时最少需要选3种组合<br>4,5....以此类推|Yes|$filter=combo ge 2|
 |selections|SelectionInfo[]|盘口赔率项目列表|No|—|
 
 #### **SelectionInfo**
