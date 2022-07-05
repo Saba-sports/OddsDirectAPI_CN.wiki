@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.8
+* `/GetOutrights`的`eventStatus`改為`outrightStatus`
+
 ### v1.7
 * 添加 `eventId`在`/GetEventResult`的`soccerDetail.specialData`
 * 添加 `deathSuddenPenaltySequence`、`isPenaltyHandicap`、`isPenaltyOverUnder`在`/GetEventResult`的`soccerDetail`
