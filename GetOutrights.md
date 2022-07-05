@@ -36,7 +36,7 @@ Authorization: Bearer {JWT token}
 	"eventCode": string,
 	"lDisplayMode": int,
 	"eventDate": DateTime,
-	"eventStatus": string,
+	"outrightStatus": string,
 	"isTest": bool,
 	"leagueGroup": string,
 	"teams": Team[]
@@ -51,7 +51,7 @@ Authorization: Bearer {JWT token}
 |eventCode|string|赛事标识符|No|—|
 |lDisplayMode|int|指定联赛的显示模式。<br>0：All<br> 1：Olympic<br> 2：World Cup<br> 3：Euro<br> 4：Winter Olympic<br> 5：COPA America|No|—|
 |eventDate|DateTime|赛事日期|No|—|
-|eventStatus|string|优胜冠军状态<br>running/closed|No|—|
+|outrightStatus|string|优胜冠军状态<br>running/closed|No|—|
 |isTest|bool|是否为测试赛事|No|—|
 |leagueGroup|string|优胜冠军联赛群组(EN)|No|—|
 |teams|Teams|队伍相关信息|No|—|
