@@ -1,4 +1,4 @@
-﻿该API用于获取兑现票据的状态。 呼叫```/SellBack```后，需等待1秒再呼叫```/CheckSellingStatus```。
+﻿该API用于获取兑现票据的状态。 呼叫```/SellBack```后，需等待2秒再呼叫```/CheckSellingStatus```。
 ## Request
 ```http request
 GET  /cashout/{version}/CheckSellingStatus?transId=123456
