@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.9
+* `GetEvents` 添加 `leagueIconUrl`
+
 ### v1.8
 * `/GetOutrights`的`eventStatus`改為`outrightStatus`
 
