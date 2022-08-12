@@ -36,6 +36,7 @@ Authorization: Bearer {JWT token}
 	"sportName": string,
 	"leagueId": int,
 	"leagueName": string,
+        "leagueIconUrl": string,
 	"eventId": int,
 	"eventCode": string,
 	"eventStatus": string,
@@ -69,6 +70,7 @@ Authorization: Bearer {JWT token}
 |sportName|string|体育项目名称|Yes|$filter=sportname eq 'Soccer'|
 |leagueId|int|联赛ID|Yes|$filter=leagueid eq 56038|
 |leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
+|leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br>{domain}/LeagueImg/league_flag.png<br>domain请用leagueIconUrl返回的domain取代|No|-|
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274|
 |eventCode|string|赛事代码|No|—|
 |eventStatus|string|赛事状态<br>running/ closed/ postponed/ deleted|Yes|$filter=eventStatus eq 'running'|
