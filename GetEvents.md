@@ -62,6 +62,9 @@ Authorization: Bearer {JWT token}
 	"tennisInfo": TennisInfo | null,
 	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
 	"eSportInfo": ESportInfo | null,
+        "basketballInfo": BasketballInfo | null,
+        "baseballInfo": BaseballInfo | null,
+        "volleyBallInfo": VolleyballInfo | null,
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -96,6 +99,9 @@ Authorization: Bearer {JWT token}
 |tennisInfo|TennisInfo|网球相关信息|No|—|
 |beachVolleyBallInfo|BeachVolleyBallInfo|沙滩排球相关信息|No|—|
 |eSportInfo|ESportInfo|电子竞技相关信息|No|—|
+|basketballInfo|BasketballInfo|篮球相关信息|No|—|
+|baseballInfo|BaseballInfo|棒球相关信息|No|—|
+|volleyballInfo|VolleyballInfo|排球相关信息|No|—|
 
 #### **TeamInfo**
 ```
@@ -226,6 +232,71 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string|电子竞技联赛名称|No|—|
 |leagueGroupId|int|电子竞技联赛ID|No|—|
-
+#### **BasketballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"lastestLivePeriod":int,
+	"homeOverTimeScore": int,
+	"awayOverTimeScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|lastestLivePeriod|int|目前进行节数|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|课队延长赛比分|No|—|
+#### **BaseballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homeOverTimeScore": int,
+	"awayOverTimeScore": int,
+	"baseHasRunner": bool[],
+        "currentInning": int,
+        "currentBattingTeam": int,
+        "currentOuts": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|lastestLivePeriod|int|目前进行节数|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|课队延长赛比分|No|—|
+|baseHasRunner|bool[]|垒上是否有跑者<br>第一笔项目为一垒是否有跑者，二、三垒以此类推|No|—|
+|currentInning|int|目前局數|No|—|
+|currentBattingTeam|int|目前打击队伍<br>1=主队，2=客队|No|—|
+|currentOuts|int|目前出局数|No|—|
+#### **VolleyballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homePointScore":int,
+	"awayPointScore":int,
+	"currentServe":int, 
+	"homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"playerInjury":int,
+        "lastestLivePeriod":int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|homePointScore|int|主隊目前總比分|No|—|
+|awayPointScore|int|客队目前总比分|No|—|
+|currentServe|int|目前发球队伍<br>1=主队，2=客队|No|—|
+|homeCurrentPoint|int|主队目前局数比分|No|—|
+|awayCurrentPoint|int|客队目前局数比分|No|—|
+|playerInjury|int|球员受伤<br> 0=无人，1=主队，2=客队，3=两队都有|No|—|
+|latestLivePeriod|int|目前局数|No|—|
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
