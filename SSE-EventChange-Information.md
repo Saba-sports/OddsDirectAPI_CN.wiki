@@ -43,7 +43,7 @@
            playerInjury,
            isRain,
        },
-       ESportInfo:{
+       eSportInfo:{
            bestOfMap,
 	   isStartingSoon,
 	   moveBO3Down,
@@ -51,14 +51,14 @@
 	   leagueGroup,
 	   leagueGroupId
        },
-       BasketballInfo:{
+       basketballInfo:{
 	   homeGameScore,
 	   awayGameScore,
 	   latestLivePeriod,
 	   homeOverTimeScore,
 	   awayOverTimeScore
        },
-       BaseballInfo:{
+       baseballInfo:{
            homeGameScore,
 	   awayGameScore,
 	   homeOverTimeScore,
@@ -68,7 +68,7 @@
            currentBattingTeam,
            currentOuts
        },
-       VolleyballInfo:{
+       volleyballInfo:{
            homeGameScore,
 	   awayGameScore,
 	   homePointScore,
