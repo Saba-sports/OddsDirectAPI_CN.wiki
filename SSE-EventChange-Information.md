@@ -95,8 +95,10 @@
 |soccerInfo|SoccerInfo|足球相关信息|
 |tennisInfo|TennisInfo|网球相关信息|
 |BeachVolleyBallInfo|BeachVolleyBallInfo|沙滩排球相关信息|
-|ESportInfo|ESportInfo|电子竞技相关信息|
-
+|eSportInfo|ESportInfo|电子竞技相关信息|
+|basketballInfo|BasketballInfo|篮球相关信息|
+|baseballInfo|BaseballInfo|棒球相关信息|
+|volleyballInfo|VolleyballInfo|排球相关信息|
 #### GameInfo
 
 | Name| Format | Description |
@@ -158,37 +160,37 @@
 
 #### **BasketballInfo**
 
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|主队目前得分|No|—|
-|awayGameScore|int[]|客队目前得分|No|—|
-|latestLivePeriod|int|目前进行节数|No|—|
-|homeOverTimeScore|int|主隊延長賽得分|No|—|
-|awayOverTimeScore|int|客队延长赛得分|No|—|
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|
+|awayGameScore|int[]|客队目前得分|
+|latestLivePeriod|int|目前进行节数|
+|homeOverTimeScore|int|主隊延長賽得分|
+|awayOverTimeScore|int|客队延长赛得分|
 
 #### **BaseballInfo**
 
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|主队目前得分|No|—|
-|awayGameScore|int[]|客队目前得分|No|—|
-|homeOverTimeScore|int|主隊延長賽比分|No|—|
-|awayOverTimeScore|int|客队延长赛比分|No|—|
-|baseHasRunner|bool[]|垒上是否有跑者<br>第一笔项目为一垒是否有跑者，二、三垒以此类推|No|—|
-|currentInning|int|目前局数|No|—|
-|currentBattingTeam|int|目前打击队伍<br>1=主队，2=客队|No|—|
-|currentOuts|int|目前出局数|No|—|
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|
+|awayGameScore|int[]|客队目前得分|
+|homeOverTimeScore|int|主隊延長賽比分|
+|awayOverTimeScore|int|客队延长赛比分|
+|baseHasRunner|bool[]|垒上是否有跑者<br>第一笔项目为一垒是否有跑者，二、三垒以此类推|
+|currentInning|int|目前局数|
+|currentBattingTeam|int|目前打击队伍<br>1=主队，2=客队|
+|currentOuts|int|目前出局数|
 
 #### **VolleyballInfo**
 
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|主队每盘获得局数|No|—|
-|awayGameScore|int[]|客队每盘获得局数|No|—|
-|homePointScore|int|主队目前总比分|No|—|
-|awayPointScore|int|客队目前总比分|No|—|
-|currentServe|int|目前发球方|No|—|
-|homeCurrentPoint|int|主队目前比分|No|—|
-|awayCurrentPoint|int|客队目前比分|No|—|
-|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
-|latestLivePeriod|int|目前进行的节数|No|—|
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|
+|awayGameScore|int[]|客队每盘获得局数|
+|homePointScore|int|主队目前总比分|
+|awayPointScore|int|客队目前总比分|
+|currentServe|int|目前发球方|
+|homeCurrentPoint|int|主队目前比分|
+|awayCurrentPoint|int|客队目前比分|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |
+|latestLivePeriod|int|目前进行的节数|
