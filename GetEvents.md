@@ -61,7 +61,10 @@ Authorization: Bearer {JWT token}
 	"soccerInfo": SoccerInfo | null,
 	"tennisInfo": TennisInfo | null,
 	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
-	"eSportInfo": ESportInfo | null
+	"eSportInfo": ESportInfo | null,
+        "basketballInfo": BasketballInfo | null,
+        "baseballInfo": BaseballInfo | null,
+        "volleyBallInfo": VolleyballInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -96,7 +99,9 @@ Authorization: Bearer {JWT token}
 |tennisInfo|TennisInfo|网球相关信息|No|—|
 |beachVolleyBallInfo|BeachVolleyBallInfo|沙滩排球相关信息|No|—|
 |eSportInfo|ESportInfo|电子竞技相关信息|No|—|
-
+|basketballInfo|BasketballInfo|Specifies the information of the Basketball.|No|—|
+|baseballInfo|BaseballInfo|Specifies the information of the Baseball.|No|—|
+|volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|No|—|
 #### **TeamInfo**
 ```
 {
@@ -226,6 +231,72 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|联赛信息<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string|电子竞技联赛名称|No|—|
 |leagueGroupId|int|电子竞技联赛ID|No|—|
+#### **BasketballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"latestLivePeriod":int,
+	"homeOverTimeScore": int,
+	"awayOverTimeScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the current score of home team.|No|—|
+|awayGameScore|int[]|Specifies the current score of away team.|No|—|
+|latestLivePeriod|int|Specifies current period|No|—|
+|homeOverTimeScore|int|Specifies the current overtime score of home team.|No|—|
+|awayOverTimeScore|int|Specifies the current overtime score of away team.|No|—|
+#### **BaseballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homeOverTimeScore": int,
+	"awayOverTimeScore": int,
+	"baseHasRunner": bool[],
+    "currentInning": int,
+    "currentBattingTeam": int,
+    "currentOuts": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the current score of home team.|No|—|
+|awayGameScore|int[]|Specifies the current score of away team.|No|—|
+|latestLivePeriod|int|Currrent Game Period|No|—|
+|homeOverTimeScore|int|Specifies the current overtime score of home team.|No|—|
+|awayOverTimeScore|int|Specifies the current overtime score of away team.|No|—|
+|baseHasRunner|bool[]|Specifies which base has runner.<br>First Item Indicates True If There's a Runner on First Base And So On|No|—|
+|currentInning|int|Specifies current inning number|No|—|
+|currentBattingTeam|int|Specifies Current Batting Team<br>1=Home，2=Away |No|—|
+|currentOuts|int|Specifies current outs in batting team|No|—|
+#### **VolleyballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homePointScore":int,
+	"awayPointScore":int,
+	"currentServe":int, 
+	"homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"playerInjury":int,
+    "lastestLivePeriod":int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|homePointScore|int|Specifies Home Team Total Score|No|—|
+|awayPointScore|int|Specifies Away Team Total Score|No|—|
+|currentServe|int|Specifies which team is the current server.|No|—|
+|homeCurrentPoint|int|Specifies home team score in current period|No|—|
+|awayCurrentPoint|int|Specifies away team score in current period|No|—|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
+|latestLivePeriod|int|Specifies current period|No|—|
 
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
