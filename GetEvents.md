@@ -243,11 +243,11 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Specifies the current score of home team.|No|—|
-|awayGameScore|int[]|Specifies the current score of away team.|No|—|
-|latestLivePeriod|int|Specifies current period|No|—|
-|homeOverTimeScore|int|Specifies the current overtime score of home team.|No|—|
-|awayOverTimeScore|int|Specifies the current overtime score of away team.|No|—|
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|latestLivePeriod|int|目前进行节数|No|—|
+|homeOverTimeScore|int|主隊延長賽得分|No|—|
+|awayOverTimeScore|int|客队延长赛得分|No|—|
 #### **BaseballInfo**
 ```
 {
@@ -263,15 +263,14 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Specifies the current score of home team.|No|—|
-|awayGameScore|int[]|Specifies the current score of away team.|No|—|
-|latestLivePeriod|int|Currrent Game Period|No|—|
-|homeOverTimeScore|int|Specifies the current overtime score of home team.|No|—|
-|awayOverTimeScore|int|Specifies the current overtime score of away team.|No|—|
-|baseHasRunner|bool[]|Specifies which base has runner.<br>First Item Indicates True If There's a Runner on First Base And So On|No|—|
-|currentInning|int|Specifies current inning number|No|—|
-|currentBattingTeam|int|Specifies Current Batting Team<br>1=Home，2=Away |No|—|
-|currentOuts|int|Specifies current outs in batting team|No|—|
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|客队延长赛比分|No|—|
+|baseHasRunner|bool[]|垒上是否有跑者<br>第一笔项目为一垒是否有跑者，二、三垒以此类推|No|—|
+|currentInning|int|目前局数|No|—|
+|currentBattingTeam|int|目前打击队伍<br>1=主队，2=客队|No|—|
+|currentOuts|int|目前出局数|No|—|
 #### **VolleyballInfo**
 ```
 {
@@ -288,15 +287,15 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
-|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
-|homePointScore|int|Specifies Home Team Total Score|No|—|
-|awayPointScore|int|Specifies Away Team Total Score|No|—|
-|currentServe|int|Specifies which team is the current server.|No|—|
-|homeCurrentPoint|int|Specifies home team score in current period|No|—|
-|awayCurrentPoint|int|Specifies away team score in current period|No|—|
-|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
-|latestLivePeriod|int|Specifies current period|No|—|
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homePointScore|int|主队目前总比分|No|—|
+|awayPointScore|int|客队目前总比分|No|—|
+|currentServe|int|目前发球方|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
+|latestLivePeriod|int|目前进行的节数|No|—|
 
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
