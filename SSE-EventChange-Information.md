@@ -44,7 +44,22 @@
            isRain,
        },
        ESportInfo:{
-           isStartingSoon
+           bestOfMap,
+	   isStartingSoon,
+	   moveBO3Down,
+	   overTimeSession,
+	   leagueGroup,
+	   leagueGroupId
+       },
+       BasketballInfo:{
+	   homeGameScore,
+	   awayGameScore,
+	   latestLivePeriod,
+	   homeOverTimeScore,
+	   awayOverTimeScore
+       },
+       BaseballInfo:{
+           
        }
    }
 ]
@@ -116,4 +131,46 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|isStartingSoon|bool|是否即将开赛|
+|bestOfMap|int|Specifies how many maps will be use.|No|—|
+|isStartingSoon|bool|Specifies the competition is starting soon.|No|—|
+|moveBO3Down|bool|Specifies to display a flag in web page.|No|—|
+|overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|Yes|$filter=overTimeSession eq 1|
+|leagueGroup|string|Specifies the name of the league group.|No|—|
+|leagueGroupId|int|Specifies the identifier of the league group.|No|—|
+
+#### **BasketballInfo**
+
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|latestLivePeriod|int|目前进行节数|No|—|
+|homeOverTimeScore|int|主隊延長賽得分|No|—|
+|awayOverTimeScore|int|客队延长赛得分|No|—|
+
+#### **BaseballInfo**
+
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队目前得分|No|—|
+|awayGameScore|int[]|客队目前得分|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|客队延长赛比分|No|—|
+|baseHasRunner|bool[]|垒上是否有跑者<br>第一笔项目为一垒是否有跑者，二、三垒以此类推|No|—|
+|currentInning|int|目前局数|No|—|
+|currentBattingTeam|int|目前打击队伍<br>1=主队，2=客队|No|—|
+|currentOuts|int|目前出局数|No|—|
+
+#### **VolleyballInfo**
+
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homePointScore|int|主队目前总比分|No|—|
+|awayPointScore|int|客队目前总比分|No|—|
+|currentServe|int|目前发球方|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
+|latestLivePeriod|int|目前进行的节数|No|—|
