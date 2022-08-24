@@ -59,7 +59,25 @@
 	   awayOverTimeScore
        },
        BaseballInfo:{
-           
+           homeGameScore,
+	   awayGameScore,
+	   homeOverTimeScore,
+	   awayOverTimeScore,
+	   baseHasRunner,
+           currentInning,
+           currentBattingTeam,
+           currentOuts
+       },
+       VolleyballInfo:{
+           homeGameScore,
+	   awayGameScore,
+	   homePointScore,
+	   awayPointScore,
+	   currentServe, 
+	   homeCurrentPoint,
+	   awayCurrentPoint,
+	   playerInjury,
+           lastestLivePeriod
        }
    }
 ]
