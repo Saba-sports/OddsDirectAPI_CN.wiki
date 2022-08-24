@@ -10,6 +10,7 @@
 极速数据源(Odds Direct API)当前为**v1**版本。
 
 <details open><summary>v1 版本</summary>
+
 ### v2.0
 * `GetEvents` 添加 `basketBallInfo`, `baseBallInfo`, `volleyBallInfo`
 
