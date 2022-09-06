@@ -1,5 +1,5 @@
 ## Keep alive
-表示此用户连接成功，并且仍在连接。
+表示此用户连接成功，并且每八秒会发送```KEEPALIVE```表示仍在连接中。
 ## Status Enumeration
 | status状态代码 | message显示讯息 | Description说明描述 | 
 | ------ | ------ | ------ |
