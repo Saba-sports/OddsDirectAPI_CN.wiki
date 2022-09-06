@@ -129,7 +129,7 @@
 </details>
 
 ### Reference 
-- [Server-sent events (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Server-sent-events)
+- [Server-sent events (服务器发送事件)](/Saba-sports/OddsDirectAPI_CN/wiki/Server-sent-events)
 - [Sport Table (体育项目对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Sport-Table)
 - [Language Table (语系对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)
 - [Country Table (国别对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Country-Table)
