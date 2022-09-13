@@ -190,7 +190,7 @@ Authorization: Bearer {JWT token}
 |homePointScore|string|主队目前局数比分|No|—|
 |awayPointScore|string|客队目前局数比分|No|—|
 |currentSet|int|目前盘数|No|—|
-|currentServe|int|目前发球方|No|—|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 
 #### **BeachVolleyBallInfo**
 ```
@@ -208,7 +208,7 @@ Authorization: Bearer {JWT token}
 |homeGameScore|int[]|主队每盘获得局数|No|—|
 |awayGameScore|int[]|客队每盘获得局数|No|—|
 |currentSet|int|目前盘数|No|—|
-|currentServe|int|目前发球方|No|—|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
 |isRain|bool|是否为雨天|No|—|
 
@@ -291,7 +291,7 @@ Authorization: Bearer {JWT token}
 |awayGameScore|int[]|客队每盘获得局数|No|—|
 |homePointScore|int|主队目前总比分|No|—|
 |awayPointScore|int|客队目前总比分|No|—|
-|currentServe|int|目前发球方|No|—|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 |homeCurrentPoint|int|主队目前比分|No|—|
 |awayCurrentPoint|int|客队目前比分|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
