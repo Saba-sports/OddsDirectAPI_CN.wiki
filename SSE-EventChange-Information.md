@@ -134,7 +134,7 @@
 |homePointScore|string|主队目前局数比分|
 |awayPointScore|string|客队目前局数比分|
 |currentSet|int|目前盘数|
-|currentServe|int|目前发球方|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 
 #### BeachVolleyBallInfo
 
@@ -143,7 +143,7 @@
 |homeGameScore|int[]|主队每盘获得局数|
 |awayGameScore|int[]|客队每盘获得局数|
 |currentSet|int|目前盘数|
-|currentServe|int|目前发球方|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |
 |isRain|bool|是否为雨天|
 
@@ -189,7 +189,7 @@
 |awayGameScore|int[]|客队每盘获得局数|
 |homePointScore|int|主队目前总比分|
 |awayPointScore|int|客队目前总比分|
-|currentServe|int|目前发球方|
+|currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
 |homeCurrentPoint|int|主队目前比分|
 |awayCurrentPoint|int|客队目前比分|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |
