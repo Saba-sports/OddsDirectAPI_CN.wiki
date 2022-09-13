@@ -45,4 +45,5 @@
 | 44 |Muay Thai | 泰拳 |
 | 45 |BeachVolleyball | 沙滩排球 |
 | 55 |Finance | 金融 |
+| 56 |Lotto | 乐透 |
 | 99 |Other Sports | 其他 |
