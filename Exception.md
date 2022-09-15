@@ -42,8 +42,7 @@
 | B008 | Point Changed | 球头已更新 |
 | B009 | Point Expired | 球头已过期 |
 | B010 | Odds Changed | 赔率已更新 <br/>PlaceBet, PlaceOutright時回傳新賠率，格式請查閱PlaceBet,PlaceOutrightBet Param<br/>
-```json
-
+```
 {
     "statusCode": 400,
     "errorCode": "B010",
