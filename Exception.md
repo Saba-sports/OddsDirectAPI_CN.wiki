@@ -3,7 +3,8 @@
 {
   "statusCode": int,  
   "errorCode": string,  
-  "message": string, 
+  "message": string,
+  "traceId": string
 }
 ```
 ### Http状态代码说明
@@ -40,7 +41,21 @@
 | B007 | Score Changed | 分数已更新 |
 | B008 | Point Changed | 球头已更新 |
 | B009 | Point Expired | 球头已过期 |
-| B010 | Odds Changed | 赔率已更新 |
+| B010 | Odds Changed | 赔率已更新 <br/>PlaceBet, PlaceOutright時回傳新賠率，格式請查閱PlaceBet,PlaceOutrightBet Param<br/>
+```json
+
+{
+    "statusCode": 400,
+    "errorCode": "B010",
+    "message": "Odds Changed",
+    "details": {
+        "newOffer": {
+           ....
+        }
+    },
+    "traceId": "58300f339bb7da469ed9873dbe6901ef"
+}```<br/>格式請參閱PlaceBet,P
+|
 | B011 | Odds Suspend | 赔率正在调整 |
 | B012 | Odds Error | 赔率错误 |
 | B013 | Stake Problem | 投注数量超过最大值或低于最小值 |
