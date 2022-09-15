@@ -53,7 +53,8 @@
         }
     },
     "traceId": "58300f339bb7da469ed9873dbe6901ef"
-}```<br/>格式請參閱PlaceBet,P
+}
+```
 |
 | B011 | Odds Suspend | 赔率正在调整 |
 | B012 | Odds Error | 赔率错误 |
