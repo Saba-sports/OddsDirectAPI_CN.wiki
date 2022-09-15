@@ -13,8 +13,6 @@
 }
 ```
 
-### NewOffer回传栏位说明
-仅只有发生<font style="color:red">E010<font>状态码时才会显示
 
 ### Http状态代码说明
 | HTTP Code | 说明描述 |
