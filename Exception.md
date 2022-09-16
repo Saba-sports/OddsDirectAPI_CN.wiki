@@ -43,7 +43,7 @@
 | B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |
 | B004 | Invalidate Vendor Id | 无效的厂商编号 |
-| B005 | Event closed or Invalid market ID | 赛事已关闭或无效的market ID |
+| B005 | Event closed or Invalid market ID | 赛事已关闭或无效的market ID <br/> EX:Event Closed or Invalid Market ; Market ID xxxxxxxxxxx |
 | B006 | E-Sport Status Changed | [**E-Sport 专用**] 赛事状态改变 ( **In-Play** 和 **Starting Soon**)|
 | B007 | Score Changed | 分数已更新 |
 | B008 | Point Changed | 球头已更新 |
@@ -53,7 +53,7 @@
 | B012 | Odds Error | 赔率错误 |
 | B013 | Stake Problem | 投注数量超过最大值或低于最小值 |
 | B014 | Over Max Bet | 单场赛事的投注数量超过了最大值 |
-| B015 | Price Closed | 价格关闭且market暂时关闭 |
+| B015 | Price Closed | 价格关闭且market暂时关闭 <br/> EX: Market ID xxxxxxxxxxx : Close price |
 | B016 | Market Closed | market已关闭 |
 | B017 | Insufficient balance | 客户余额不足 |
 | B018 | Disabled Bet | 账号无法投注 |
@@ -71,7 +71,7 @@
 | B030 | Parlay No Combo Available | 超过最大 payout 请减少串关数量 |
 | B031 | Parlay Exceeds MaxMarkets | 超过最多可串关数量(最多仅支持串 20 场) |
 | B032 | Single Wallet Failed| 单一钱包系统执行失败 |
-| B033 | Parlay Same Event| 串关使用相同的赛事 |
+| B033 | Parlay Same Event| 串关使用相同的赛事 <br> EX: Parlay Same Event ; MarketIds : xxxxxxxxxxx, xxxxxxxxxxx |
 | B034 | Single Wallet Cannot Accept Worse Odds| 单一钱包不支援接受更差的赔率 |
 | B035 | Disabled Parlay Event| 赛事禁止串关 |
 | B036 | No Valid Parlay Combination| 无可使用的串关组合 |
