@@ -43,7 +43,7 @@
 | B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |
 | B004 | Invalidate Vendor Id | 无效的厂商编号 |
-| B005 | Event closed or Invalid market ID | 赛事已关闭或无效的market ID <br/> EX:Event Closed or Invalid Market ; Market ID xxxxxxxxxxx |
+| B005 | Event closed or Invalid market ID | 赛事已关闭或无效的market ID <br/> EX: Event Closed or Invalid Market ; Market ID xxxxxxxxxxx |
 | B006 | E-Sport Status Changed | [**E-Sport 专用**] 赛事状态改变 ( **In-Play** 和 **Starting Soon**)|
 | B007 | Score Changed | 分数已更新 |
 | B008 | Point Changed | 球头已更新 |
