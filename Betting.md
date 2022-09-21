@@ -1,1 +1,1 @@
-﻿![Betting Flow](/Saba-sports/OddsDirectAPI/blob/master/BettingFlow.png?raw=true "Betting Flow")
+﻿![Betting Flow](/Saba-sports/OddsDirectAPI/blob/master/Betting%20FlowV2.jpg?raw=true "Betting Flow")
