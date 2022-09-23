@@ -76,4 +76,5 @@
 | B035 | Disabled Parlay Event| 赛事禁止串关 |
 | B036 | No Valid Parlay Combination| 无可使用的串关组合 |
 | B037 | Duplicated Bet| 重複下注 |
+| B038 | Over Max Payout Per Match| 已超出最大赔付金额 |
 | UM99 | System is under maintenance | 系统正在维护中 |
