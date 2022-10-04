@@ -148,7 +148,7 @@ Authorization: Bearer {JWT token}
 |awayGameScore|string|客队的總比賽得分 <br>适用 网球(5),排球(6),羽毛球(9),壁球(30),沙滩排球(45),藤球(48) |No| — |
 |sessionScores|Object Array|各节的详细信息|No| — |
 |overTimeScores|Object Array|各加时賽的详细信息 |No| — |
-|gameStatus|string|赛事状态<br>Running(进行中),Completed(已完场),Refund FT(退款(全场)),Refund HT(退款(半场)),Refund(退款),Pending(延期),Abandoned 1H(在上半场中止),Abandoned 2H(在下半场中止),Under Settlement(结算中),Result Pending(赛果待定)<br>仅支援以下状态字串<br>running<br>internal<br>completed<br>refundft<br>refundht<br>refund<br>postponed<br>abandoned1h<br>abandoned2h<br>resultpending<br>undersettlement|No| $filter=gameStatus eq 'refundft' |
+|gameStatus|string|赛事状态<br>Running(进行中),Completed(已完场),Refund FT(退款(全场)),Refund HT(退款(半场)),Refund(退款),Pending(延期),Abandoned 1H(在上半场中止),Abandoned 2H(在下半场中止),Under Settlement(结算中),Result Pending(赛果待定)<br>查询仅支援以下状态字串<br>running<br>internal<br>completed<br>refundft<br>refundht<br>refund<br>postponed<br>abandoned1h<br>abandoned2h<br>resultpending<br>undersettlement|No| $filter=gameStatus eq 'refundft' |
 |winDetail|string|获胜方法的详细信息<br>仅适用 泰拳(44) |No| — |
 |eventTime|DateTime|赛事时间 (时区GMT+0)|No| — |
 |soccerDetail| SoccerDetail Array|足球赛果详细信息 |No| — |
