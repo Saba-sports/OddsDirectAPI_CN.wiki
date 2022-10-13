@@ -51,7 +51,7 @@
 | B010 | Odds Changed | 赔率已更新，并回传新赔率<br/>格式请查阅[PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) 输入参数|
 | B011 | Odds Suspend | 赔率正在调整 |
 | B012 | Odds Error | 赔率错误 |
-| B013 | Stake Problem | 投注数量超过最大值或低于最小值 |
+| B013 | Stake Problem | 投注额超过最大值或低于最小值 |
 | B014 | Over Max Bet | 单场赛事的投注数量超过了最大值 |
 | B015 | Price Closed | 价格关闭且market暂时关闭 <br/> EX: Market ID xxxxxxxxxxx : Close price |
 | B016 | Market Closed | market已关闭 |
