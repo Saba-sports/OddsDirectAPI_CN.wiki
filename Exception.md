@@ -39,6 +39,7 @@
 | E006 | Unauthorized vendor| 未被授权的厂商 |
 | E007 | Streaming Temporarily Closed| 厂商暂时关闭体育视频 |
 | E008 | Invalid Operation| 无效的操作 |
+| E009 | Access Limit Reached| 短时间失败次数过多而限制访问 |
 | B001 | Failed Execution | 系统执行失败|
 | B002 | Customer Not Deposited | 客戶未存款 |
 | B003 | Duplicated Transaction Id | 厂商交易编号重复 |
