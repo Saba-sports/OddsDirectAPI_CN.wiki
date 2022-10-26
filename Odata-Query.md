@@ -22,3 +22,9 @@
 | or | 或 | $filter=sporttype eq 1 or sporttype eq 2|
 | and | 和 | $filter=sporttype eq 1 and isparlay eq true|
 | contains | 包含某些信息 | $filter=contains(leagueName,'NBA')|
+
+#### **Support odata functions**
+| 运算符 | 说明描述 | 例子 |
+| ------ | ------ | ------ |
+| toupper | 将字符串转换为其等效的大写字母 | $filter=contains(toupper(leagueName/en), toupper('nba'))<br>支持字符串类型字段，如果需要过滤“name”​​字段，必须使用“/”切换语言类型 |
+| tolower | 将字符串转换为其等效的小写字母 | $filter=contains(tolower(leagueName/en), tolower('nba'))<br>支持字符串类型字段，如果需要过滤“name”​​字段，必须使用“/”切换语言类型 |
