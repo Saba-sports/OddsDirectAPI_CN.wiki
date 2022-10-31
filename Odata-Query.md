@@ -21,8 +21,7 @@
 | in | 在某列表中 | $filter=sporttype in (1,2)|
 | or | 或 | $filter=sporttype eq 1 or sporttype eq 2|
 | and | 和 | $filter=sporttype eq 1 and isparlay eq true|
-| contains | 包含某些信息 | $filter=contains(leagueName,'NBA')<br>當需要過濾指定關鍵字的時候，需使用 eq false<br>
-e.g. $filter=contains(leaguename, 'NBA') eq false|
+| contains | 包含某些信息 | $filter=contains(leagueName,'NBA')<br>當需要過濾指定關鍵字的時候，需使用 eq false<br>e.g. $filter=contains(leaguename, 'NBA') eq false|
 
 #### **Support odata functions**
 | 运算符 | 说明描述 | 例子 |
