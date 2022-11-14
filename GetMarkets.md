@@ -46,7 +46,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|体育项目ID|Yes|$filter=sporttype eq 1|
-|eventId|int|赛事ID|Yes|$filter=eventid eq 38255274 |
+|eventId|int|赛事ID|Yes|$filter=eventid eq 38255274 <br>备註：使用eventid eq 语法可以将该eventid的所有market全部回传|
 |betType|int|投注类型|Yes|$filter=bettype eq 128|
 |betTypeName|string|投注类型名称|No|—|
 |marketId|int|盘口ID|Yes|$filter=marketed eq 274175476|
