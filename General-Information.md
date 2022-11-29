@@ -23,7 +23,7 @@ Odds Direct API可以提供我们的客户很好的使用者体验。该API提�
 * [PlaceParlayBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet)
 * [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 * [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)       
-* [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetail) 
+* [GetBetDetails](/Saba-sports/OddsDirectAPI_CN/wiki/GetBetDetails) 
 * [GetCashoutInfo](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfo)
 * [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI_CN/wiki/GetCashoutInfoByCustomer)
 * [SellBack](/Saba-sports/OddsDirectAPI_CN/wiki/SellBack)
