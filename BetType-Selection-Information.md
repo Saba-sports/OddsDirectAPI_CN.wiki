@@ -80,7 +80,7 @@
 | 187 | Exact 2H Goals <br>准确的下半场总进球|g0 : 0 球<br>g1 : 1 球<br>g2 : 2 球和以上|
 | 188 | 1H Both Teams To Score <br>上半场两队皆进球| y : for yes (是)<br> n : for no (否)|
 | 189 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| y : for yes (是) <br>n : for no (否)|
-| 190 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|y : for yes (是) <br>n : for no (否)|
+| 190 | Both Halves	Under 1.5 Yes/No <br>两个半场小 1.5 球 – 是/否|y : for yes (是) <br>n : for no (否)|
 | 191 | 1H Draw No Bet <br>上半场获胜球队 |h : 主队<br>a : 客队|
 | 192 | First Goal Specific Time (10 min) <br>特定时间的第一个进球 (10 分钟)|1-10 : 1-10 分钟<br>11-20 : 11-20 分钟<br>21-30 : 21-30 分钟<br>31-40 : 31-40 分钟<br>41-50 : 41-50 分钟<br>51-60 : 51-60 分钟<br>61-70 : 61-70 分钟<br>71-80 : 71-80 分钟<br>81-90 : 81-90 分钟<br>none : 无|
 | 193 | First Goal Specific Time (15 min) <br>特定时间的第一个进球 (15 分钟)|1-15 : 1-15 分钟<br>16-30 : 16-30 分钟<br>31-45 : 31-45 分钟<br>46-60 : 46-60 分钟<br>61-75 : 61-75 分钟<br>76-90 : 76-90 分钟<br>none : 无|
@@ -168,7 +168,7 @@
 | 432 | 2H Draw No Bet <br>下半场获胜球队| h :  主队 <br>a :  客队|
 | 433 | 2H Both Teams To Score <br>下半场两队皆进球| y : for yes (是)<br> n : for no (否)|
 | 434 | Both Halves Over 1.5 Yes/No <br>两个半场大 1.5 球 – 是/否| y : for yes (是) <br>n : for no (否)|
-| 435 | Both Halves	Under 1.5 Yes/No <br>上半场客队准确的角球数|y : for yes (是) <br>n : for no (否)|
+| 435 | Both Halves	Under 1.5 Yes/No <br>两个半场小 1.5 球 – 是/否|y : for yes (是) <br>n : for no (否)|
 | 436 | Home To Score In Both Halves <br>主队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
 | 437 | Away To Score In Both Halves <br>客队两个半场皆进球|y : for yes (是) <br>n : for no (否)|
 | 438 | Home To Win Both Halves <br>主队胜出上下半场| y : for yes (是) <br>n : for no (否)|
