@@ -75,6 +75,5 @@ Authorization: Bearer {JWT token}
 |teamName|string|队伍名称|No|—|
 |price|decimal|赔率 (欧洲盘)|No|—|
 |maxBet|int|最大投注额.|No|—|
-|oddsStatus|string|盘口状态<br>running/suspend/closePrice/
-closed/Completed|No|—|
+|oddsStatus|string|盘口状态<br>running/suspend/closePrice/closed/Completed|No|—|
 |isUpdate|bool|赔率使否异动|No|—|
