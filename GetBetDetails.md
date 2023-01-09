@@ -61,7 +61,7 @@ Authorization: Bearer {JWT token}
         "cashoutEnable": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
-        "parlayData": ParlayDataInfo[],
+        "parlayInfo": parlayInfo[],
         "resettles": ResettlesInfo[],
         "resourceId": string
     }
@@ -111,11 +111,11 @@ Authorization: Bearer {JWT token}
 | cashoutEnable   |bool|是否可以实时兑现|
 | alreadyCashout  |bool|是否已经实时兑现|
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
-| parlayData      |ParlayDataInfo|串关信息列表|
+| parlayInfo      |parlayInfo|串关信息列表|
 | resettles       |ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
 | resourceId       |string|投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 
-#### **ParlayDataInfo**
+#### **parlayInfo**
 ```
 [
 	{
