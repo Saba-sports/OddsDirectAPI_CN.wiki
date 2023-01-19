@@ -192,3 +192,40 @@
         <td>地图 3 进行中<br>Map 3 is ongoing</td>
     </tr>
 </table>
+
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>LivePeriod</th>
+        <th>IsHT</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Football<br>美式足球</td>
+        <td rowspan="6">3</td>
+        <td>0</td>
+        <td>true</td>
+        <td>中場休息</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>第 1 节 1Q</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>第 2 节 1Q</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>false</td>
+        <td>第 3 节 1Q</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>false</td>
+        <td>第 4 节 1Q</td>
+    </tr>
+</table>
