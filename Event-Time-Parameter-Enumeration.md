@@ -295,10 +295,6 @@
         <td rowspan="6">4</td>
         <td rowspan="6">3</td>
         <td>1</td>
-        <td>上半场 1st Half</td>
-    </tr>
-    <tr>
-        <td>1</td>
         <td> 第 1 节 1Q </td>
     </tr>
     <tr>
