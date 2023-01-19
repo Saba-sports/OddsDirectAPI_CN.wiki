@@ -197,6 +197,7 @@
     <tr>
         <th>Sports</th>
         <th>SportType</th>
+        <th>GameSession</th>
         <th>LivePeriod</th>
         <th>IsHT</th>
         <th>Description</th>
@@ -204,6 +205,7 @@
     <tr>
         <td rowspan="6">Football<br>美式足球</td>
         <td rowspan="6">3</td>
+        <td rowspan="6">4</td>
         <td>0</td>
         <td>true</td>
         <td>中場休息</td>
@@ -234,6 +236,7 @@
     <tr>
         <th>Sports</th>
         <th>SportType</th>
+        <th>GameSession</th>
         <th>LivePeriod</th>
         <th>IsHT</th>
         <th>Description</th>
@@ -241,6 +244,7 @@
     <tr>
         <td rowspan="6">Handball<br>手球</td>
         <td rowspan="6">24</td>
+        <td rowspan="6">2</td>
         <td>0</td>
         <td>true</td>
         <td>中場休息</td>
@@ -260,6 +264,7 @@
     <tr>
         <th>Sports</th>
         <th>SportType</th>
+        <th>GameSession</th>
         <th>LivePeriod</th>
         <th>IsHT</th>
         <th>Description</th>
@@ -267,6 +272,7 @@
     <tr>
         <td rowspan="6">Rugby<br>橄榄球</td>
         <td rowspan="6">26</td>
+        <td rowspan="6">2</td>
         <td>0</td>
         <td>true</td>
         <td>中場休息</td>
