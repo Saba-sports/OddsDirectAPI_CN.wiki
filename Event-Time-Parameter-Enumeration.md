@@ -229,3 +229,30 @@
         <td>第 4 节 1Q</td>
     </tr>
 </table>
+
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>LivePeriod</th>
+        <th>IsHT</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Handball<br>手球</td>
+        <td rowspan="6">24</td>
+        <td>0</td>
+        <td>true</td>
+        <td>中場休息</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>上半场 1st Half</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>false</td>
+        <td>下半场 2nd Half</td>
+    </tr>
+</table>
