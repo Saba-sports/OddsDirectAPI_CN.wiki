@@ -77,7 +77,7 @@
 	   homeCurrentPoint,
 	   awayCurrentPoint,
 	   playerInjury,
-           lastestLivePeriod
+           latestLivePeriod
        }
    }
 ]
