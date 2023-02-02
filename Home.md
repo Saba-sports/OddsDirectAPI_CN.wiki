@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v2.1
+* 开放排球新玩法 BetType `3900` ~ `3918`
+
 ### v2.0
 * `GetEvents` 添加 `basketBallInfo`, `baseBallInfo`, `volleyBallInfo`
 
