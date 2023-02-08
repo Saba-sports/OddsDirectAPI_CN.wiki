@@ -106,6 +106,8 @@
 | 213 | 1H Home Team Player Sent Off <br>上半场主队球员驱逐离场|y : 是<br>n : 否|
 | 214 | Away Team Player Sent Off <br>客队球员驱逐离场|y : 是<br>n : 否|
 | 215 | 1H Away Team Player Sent Off <br>上半场客队球员驱逐离场|y : 是<br>n : 否|
+| 219 | Set X Points Handicap <br>第 X 局让分盘|h : 主队<br>a : 客队|
+| 220 | Set X Total Points Over/Under <br>第 X 局大小|o : 大<br>u : 小|
 | 221 |	Next 1 minute <br>下一分钟| 2 : goal yes (进球-是) <br> -2 : goal no (进球-否) <br>4 : corner yes (角球-是) <br>-4 corner no (角球-否) <br>8 : free-kick yes (任意球-是) <br>-8 : free-kick no (任意球-否) <br>16 : goal-kick yes (龙门球-是) <br>-16 : goal-kick no (龙门球-否) <br>32 : throw-in yes (界外球-是) <br>-32 : throw-in no (界外球-否)|
 | 222 | Next 5 minute <br>下五分钟| 2 : goal yes (进球-是) <br>-2 : goal no (进球-否) <br>4 : corner yes (角球-是) <br>-4 corner no (角球-否) <br>8 : free-kick yes (任意球-是) <br>-8 : free-kick no (任意球-否) <br>16 : goal-kick yes (龙门球-是) <br>-16 : goal-kick no (龙门球-否) <br>32 : throw-in yes (界外球-是) <br>-32 : throw-in no (界外球-否) <br>128 : penalty-yes (点球-是)|
 | 223 |	What will happen first in next 1 minute <br>下一分钟首先会发生什么|1 : none (无) <br>2 : goal yes (进球) <br>5: corner yes (角球) <br>8 : free-kick (任意球) <br>16 : goal-kick (龙门球)<br>32 : throw-in (界外球)|
