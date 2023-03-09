@@ -95,7 +95,7 @@ Authorization: Bearer {JWT token}
                         "isPenaltyHandicap": bool,
                         "isPenaltyOverUnder": bool
                     }, 
-                    "eSportDetail": { 
+                    "eSportMapDetail": { 
                         "maps": [ 
                             { 
                                 "map": int, 
@@ -152,7 +152,7 @@ Authorization: Bearer {JWT token}
 |winDetail|string|获胜方法的详细信息<br>仅适用 泰拳(44) |No| — |
 |eventTime|DateTime|赛事时间 (时区GMT+0)|No| — |
 |soccerDetail| SoccerDetail Array|足球赛果详细信息 |No| — |
-|eSportDetail| ESportDetail Array|电子竞技赛果详细信息|No| — |
+|eSportMapDetail| eSportMapDetail Array|电子竞技赛果详细信息|No| — |
 
 ### SessionScores / OverTimeScores
 | Parameter | Format | Description | Queryable |  Query Example |
@@ -196,7 +196,7 @@ Authorization: Bearer {JWT token}
 |sort|int|排序|No| — |
 |status|string|赛事状态<br>Running(进行中),Completed(已完场),Refund FT(退款(全场)),Refund HT(退款(半场)),Refund(退款),Pending(延期),Abandoned 1H(在上半场中止),Abandoned 2H(在下半场中止),Under Settlement(结算中),Result Pending(赛果待定)|No| — |
 
-### ESportDetail
+### eSportMapDetail
 | Parameter | Format | Description | Queryable |  Query Example | 
 | ------ | ------ | ------ | ------ | ------ |
 |maps|Object Array| 电子竞技各地图的详细信息|No| — |
