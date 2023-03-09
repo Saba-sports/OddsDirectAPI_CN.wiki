@@ -58,7 +58,7 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
-        "cashoutEnable": bool,
+        "cashoutEnabled": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
         "parlayInfo": parlayInfo[],
