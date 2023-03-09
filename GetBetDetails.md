@@ -108,7 +108,7 @@ Authorization: Bearer {JWT token}
 | eSportGameId    |int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
 | homeScore       |int?|下注时主队得分|
 | awayScore       |int?|下注时客队得分|
-| cashoutEnable   |bool|是否可以实时兑现|
+| cashoutEnabled  |bool|是否可以实时兑现|
 | alreadyCashout  |bool|是否已经实时兑现|
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
 | parlayInfo      |parlayInfo|串关信息列表|
