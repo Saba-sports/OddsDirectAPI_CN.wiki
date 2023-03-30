@@ -123,8 +123,7 @@ Authorization: Bearer {JWT token}
 |leagueId |int|联赛ID|Yes|$filter=leagueid eq 56038 |
 |leagueName |string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE' or $filter=contains(leaguename,'NBA') |
 |countryCode|string|联赛国别代码|No| — |
-|eSportGroup|int?|电子竞技群组<br>联赛信息<br/>
-1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others |No| — |
+|eSportGroup|int?|电子竞技群组<br>联赛信息<br/>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others |No| — |
 |gameSession|int|赛事比赛有多少节|No| — |
 |isTest|bool|是否为测试赛事|No| — |
 |events|Object Array|赛事赛果信息列表|No| — |
