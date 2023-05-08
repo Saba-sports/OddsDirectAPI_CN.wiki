@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v2.2
+* 新增支援印尼文
+
 ### v2.1
 * 开放排球新玩法 BetType `3900` ~ `3918`
 
