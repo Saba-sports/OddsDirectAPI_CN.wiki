@@ -8,3 +8,4 @@
 |th | Thai | 泰文 |
 |vn | Vietnamese | 越南文 |
 |zhcn | New Chinese Simplified | 新简体中文 |
+|id | Bahasa Indonesia | 印度尼西亚语 |
