@@ -1,30 +1,50 @@
-﻿| Currency ID | ISO Code | ISO Name |
-| ------ | ------ | ------ |
-| 2 | MYR | Malaysian Ringgit |
-| 3 | USD | US Dollar |
-| 4 | THB | Thai Baht |
-| 6 | EUR | Euro |
-| 12| GBP | British Pound |
-| 13| RMB | Chinese Renminbi |
-| 15| IDR | Indonesia Rupiah |
-| 20| UUS | Virtual Dollar (for testing propose) |
-| 32| JAP | Japan Yen |
-| 41| CHF | Swiss Franc |
-| 45| WON | Korean Won |
-| 46| BND | Brunei Dollar |
-| 49| MXN | Mexican Peso |
-| 50| CAN | Canadian Dollar  |
-| 51| INH(VND) | Vietnamese Dong |
-| 52| DKK | Danish Krone |
-| 53| SEK | Swedish Krona |
-| 54| NOK | Norwegian Krone |
-| 55| RUB | Russian Ruble |
-| 56| PLN | Polish Zloty |
-| 57| CZK | Czech Koruny |
-| 58| RON | Romanian Leu |
-| 61| INR | Indian Rupee |
-| 70| MMK(MKK)| Burmese Kyat |
-| 71| KHR | Cambodian Riel |
-| 73| LIR | Turkish Lira |
-| 96| USDT | USDT |
-| 97| BDT | Bangladeshi Taka |
+﻿|**币别代码**|**ISO货币代号**|**ISO货币名称**|**币值比例<br>(我方系统)  :  (实际货币)**|
+| ------ | ------ | ------ | ------ |
+|2|MYR|马元|1:1|
+|3|USD|美元|1:1|
+|4|THB|泰铢|1:1|
+|6|EUR|欧元|1:1|
+|12|GBP|英镑|1:1|
+|13|RMB|人民币|1:1|
+|15|IDR|印度尼西亚盾|1:1000|
+|**20**|**UUS**|虚拟货币(测试环境使用)|-|
+|32|JAP|日圆|1:1|
+|41|CHF|瑞士法郎|1:1|
+|42|PHP|菲律宾比索|1:1|
+|45|WON|韩元|1:1|
+|46|BND|文莱元|1:1|
+|49|MXN|墨西哥比绍|1:1|
+|50|CAN|加币|1:1|
+|51|INH(VND)|越南盾|1:1000|
+|52|DKK|丹麦克朗|1:1|
+|53|SEK|瑞典克朗|1:1|
+|54|NOK|挪威克朗|1:1|
+|55|RUB|俄罗斯卢布|1:1|
+|56|PLN|波兰兹罗提|1:1|
+|57|CZK|捷克克朗|1:1|
+|58|RON|罗马尼亚列伊|1:1|
+|61|INR|印度卢比|1:1|
+|70|MMK(MKK)|缅甸元|1:1000|
+|71|KHR|柬埔寨瑞尔|1:1000|
+|73|LIR|土耳其里拉|1:1|
+|79|KES|肯尼亚先令|1:1|
+|82|BRL|巴西雷亚尔|1:1|
+|90|AED|阿联酋迪拉姆|1:1|
+|93|LAK|老挝基普(寮国基普)|1:1000|
+|96|USDT|USDT|1:1|
+|97|BDT|孟加拉国塔卡|1:1|
+|121|PKR|巴基斯坦卢比|1:1|
+|122|KZT|哈萨克坦吉|1:1|
+|123|NPR|尼泊尔卢比|1:1|
+|124|RMB2|人民币<br>(只支援沙巴白牌中国版)|1:1|
+|125|INH2(VND)|越南盾<br>(只支援沙巴白牌中国版)|1:1000|
+|126|TB2|泰铢<br>(只支援沙巴白牌中国版)|1:1|
+|127|INR2|印度卢比<br>(只支援沙巴白牌中国版)|1:1|
+|128|PE2|菲律宾比索<br>(只支援沙巴白牌中国版)|1:1|
+|129|IN2(IDR)|印度尼西亚盾<br>(只支援沙巴白牌中国版)|1 : 1000|
+|130|Won2|韩元<br>(只支援沙巴白牌中国版)|1:1|
+|131|RM2|马元<br>(只支援沙巴白牌中国版)|1:1|
+|132|US$2|美元<br>(只支援沙巴白牌中国版)|1:1|
+|133|TND|突尼斯第纳尔|1:1|
+|134|ZMW|赞比亚克瓦查|1:1|
+|135|TZS|坦桑尼亚先令|1:1|
