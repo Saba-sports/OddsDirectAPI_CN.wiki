@@ -78,5 +78,5 @@
 | B036 | No Valid Parlay Combination| 无可使用的串关组合 |
 | B037 | Duplicated Bet| 重複下注 |
 | B038 | Over Max Payout Per Event| 单场赛事已超出最大赔付金额 |
-| B039 | Parlay odds lower than min odds| 赔率小于最小限制赔率 |
+| B039 | Parlay odds lower than min odds| 赔率小于串关最小限制赔率 |
 | UM99 | System is under maintenance | 系统正在维护中 |
