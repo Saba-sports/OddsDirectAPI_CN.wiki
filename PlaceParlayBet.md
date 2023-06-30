@@ -173,3 +173,29 @@ Authorization: Bearer {JWT token}
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客队得分|
+
+#### **AbnormalParlays**
+```
+"details": {
+        "abnormalParlays": [
+            {
+                "comboType": string,
+                "abnormalMarketList": [
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    },
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    }
+                ]
+            }
+        ]
+    }
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|marketId|int|盘口ID|
+|minOdds|decimal|此盘口最低串关赔率限制|
