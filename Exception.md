@@ -48,6 +48,18 @@
 | B008 | Point Changed | 球头已更新 |
 | B009 | Point Expired | 球头已过期 |
 | B010 | Odds Changed | 赔率已更新，并回传新赔率<br/>格式请查阅[PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) 输入参数|
+```
+{
+ 
+  "details": {
+           "newOffer":{
+                 ....
+        }
+    }
+}
+```
+| |  |  | 
+| ------ | ------ | ------ |
 | B011 | Odds Suspend | 赔率正在调整 |
 | B012 | Odds Error | 赔率错误 |
 | B013 | Stake Problem | 投注额超过最大值或低于最小值 |
@@ -76,5 +88,26 @@
 | B036 | No Valid Parlay Combination| 无可使用的串关组合 |
 | B037 | Duplicated Bet| 重複下注 |
 | B038 | Over Max Payout Per Event| 单场赛事已超出最大赔付金额 |
-| B039 | Parlay odds lower than min odds| 赔率小于串关最小限制赔率，并返回[AbnormalParlays](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet)表示哪个串关组合小于最小赔率 |
+| B039 | Parlay odds lower than min odds| 赔率小于串关最小限制赔率，并返回AbnormalParlays表示哪个串关组合小于最小赔率，其中minOdds代表此盘口最低串关赔率限制|
+```
+"details": {
+        "abnormalParlays": [
+            {
+                "comboType": string,
+                "abnormalMarketList": [
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    },
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    }
+                ]
+            }
+        ]
+    }
+```
+| |  |  | 
+| ------ | ------ | ------ |
 | UM99 | System is under maintenance | 系统正在维护中 |
