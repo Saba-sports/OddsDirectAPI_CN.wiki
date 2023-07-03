@@ -110,4 +110,5 @@
 ```
 | |  |  | 
 | ------ | ------ | ------ |
+| B040 | Parlay combo max payout over limit| 此串关组合达到赔付上限 |
 | UM99 | System is under maintenance | 系统正在维护中 |
