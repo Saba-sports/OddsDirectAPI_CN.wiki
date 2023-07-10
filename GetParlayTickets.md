@@ -136,3 +136,9 @@ Authorization: Bearer {JWT token}
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客对得分|
+#### **ParlayAbnormalMarket**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|MarketId|int|盘口ID|
+|MinOdds|decimal|赔率最小限制|
+
