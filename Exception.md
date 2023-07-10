@@ -78,8 +78,8 @@
 | B038 | Over Max Payout Per Event| 单场赛事已超出最大赔付金额                                                                                                                                                                                                                                                                                                                                                                     
 | B039 | Parlay odds lower than min odds| 赔率小于串关最小限制赔率，依照使用情境(getParlayTicket or placeParlayBet)并返回response <br>
 getParlayTicket : 
-<pre>"details": {<br/>  "getParlayTicket": [<br/>  {<br/>    [getParlayTicket response](/Saba-sports/OddsDirectAPI_CN/wiki/GetParlayTickets)<br/>   <br/>  }]<br/>}</pre> <br>
+<pre>"details": {<br/>  "getParlayTicket": [<br/>  {<br/>    <br/>   <br/>  }]<br/>}</pre> <br>
 getParlayTicket : 
-<pre>"details": {<br/>  "placeParlayBet": [<br/>  {<br/>    [PlaceParlayBet response](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet) <br/>   <br/>  }]<br/>}</pre>|
+<pre>"details": {<br/>  "placeParlayBet": [<br/>  {<br/>     <br/>   <br/>  }]<br/>}</pre>|
 | B040 | Parlay combo max payout over limit| 此串关组合达到赔付上限                                                                                                                                                                                                                                                                                                                                                                       |
 | UM99 | System is under maintenance | 系统正在维护中                                                                                                                                                                                                                                                                                                                                                                           |
