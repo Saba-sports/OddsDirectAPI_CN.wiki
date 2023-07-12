@@ -430,8 +430,8 @@
 | 9110 |Map X 10th Kill|h : for home team(主队)<br>a : for away team(客队)|
 | 9111 |Map X 15th Kill|h : for home team(主队)<br>a : for away team(客队)|
 | 9112 |Map X 20th Kill|h : for home team(主队)<br>a : for away team(客队)|
-| 9113 |Map X Lane With Most Turrets Destroyed|t : for top<br>b : for bottom|
-| 9114 |Map X First Turret Location|nb : for top or middle<br>b : for bottom|
+| 9113 |Map X Lane With Most Turrets Destroyed|t : for top(上路)<br>b : for bottom(下路)|
+| 9114 |Map X First Turret Location|nb : for top or middle(上路 或 中路)<br>b : for bottom(下路)|
 | 9115 |Map X Total Gold Moneyline|h : for home team(主队)<br>a : for away team(客队)|
 | 9116 |Map X Total Gold Handicap|h : for home team(主队)<br>a : for away team(客队)|
 | 9117 |Map X Total Gold Over/Under|o : for over(大)<br>u : for under(小)|
@@ -441,7 +441,7 @@
 | 9121 |Map X First Tyrant Time Over/Under|o : for over(大)<br>u : for under(小)|
 | 9122 |Map X First Dark Tyrant|h : for home team(主队)<br>a : for away team(客队)|
 | 9123 |Map X First Overlord Time Over/Under|o : for over(大)<br>u : for under(小)|
-| 9124 |Map X Will Storm Dragon Be Killed Yes/No|y : for yes<br>n : for no(否)|
+| 9124 |Map X Will Storm Dragon Be Killed Yes/No|y : for yes(是)<br>n : for no(否)|
 | 9125 |Map X First Herald|h : for home team(主队)<br>a : for away team(客队)|
 | 9126 |Map X First Herald Time Over/Under|o : for Over(大)<br>u : for Under(小)|
 | 9127 |Map X First Baron Time Over/Under|o : for Over(大)<br>u : for Under(小)|
