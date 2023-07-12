@@ -435,9 +435,9 @@
 | 9115 |Map X Total Gold Moneyline|h : for home team(主队)<br>a : for away team(客队)|
 | 9116 |Map X Total Gold Handicap|h : for home team(主队)<br>a : for away team(客队)|
 | 9117 |Map X Total Gold Over/Under|o : for over(大)<br>u : for under(小)|
-| 9118 |Map X Home Team Total Gold Over/Under|o : for over<br>u : for under(小)|
-| 9119 |Map X Away Team Total Gold Over/Under|o : for over<br>u : for under(小)|
-| 9120 |Map X Total Gold Odd/Even|o : for odd<br>e : for even(双)|
+| 9118 |Map X Home Team Total Gold Over/Under|o : for over(大)<br>u : for under(小)|
+| 9119 |Map X Away Team Total Gold Over/Under|o : for over(大)<br>u : for under(小)|
+| 9120 |Map X Total Gold Odd/Even|o : for odd(单)<br>e : for even(双)|
 | 9121 |Map X First Tyrant Time Over/Under|o : for over(大)<br>u : for under(小)|
 | 9122 |Map X First Dark Tyrant|h : for home team(主队)<br>a : for away team(客队)|
 | 9123 |Map X First Overlord Time Over/Under|o : for over(大)<br>u : for under(小)|
