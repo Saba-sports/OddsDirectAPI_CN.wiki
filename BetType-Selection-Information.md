@@ -448,9 +448,9 @@
 | 9128 |Map X First Baron No. Players Buff Over/Under|o : for Over(大)<br>u : for Under(小)|
 | 9129 |Map X First Inhibitor Time Over/Under|o : for Over(大)<br>u : for Under(小)|
 | 9130 |Map X First Inhibitor Location|m : for Mid(中路)<br>nm : for Top or Bottom(上路 或 下路)|
-| 9131 |Map X First Dragon Time Over/Under|o : for Over<br>u : for Under(小)|
-| 9132 |Map X First Will Elder Dragon Be Killed Yes/No|y : for Yes<br>n : for No|
-| 9133 |Map X First Will Any Aegis Be Snatched Yes/No|y : for Yes<br>n : for No|
+| 9131 |Map X First Dragon Time Over/Under|o : for Over(大)<br>u : for Under(小)|
+| 9132 |Map X First Will Elder Dragon Be Killed Yes/No|y : for Yes(是)<br>n : for No(否)|
+| 9133 |Map X First Will Any Aegis Be Snatched Yes/No|y : for Yes(是)<br>n : for No(否)|
 | 9134 |Map X First Tower Time Over/Under|o : for Over(大)<br>u : for Under(小)|
 | 9135 |Map X First Tower Location Over/Under|t : for Top(中路)<br>nt : for Mid or Bottom(上路 或 下路)|
 | 9136 |Map X First Roshan Time Time Over/Under|o : for Over(大)<br>u : for Under(小)|
