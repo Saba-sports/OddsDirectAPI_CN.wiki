@@ -140,7 +140,7 @@ Authorization: Bearer {JWT token}
 |stake|int|此串关组合之投注金额|
 |betCount|int|此串关组合总注单数|
 |maxBet|decimal|最大投注限额|
-|abnormalMarketList|ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
+|abnormalMarketList|ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds(B039)，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
 
 #### **PriceInfo**
 ```
@@ -178,5 +178,5 @@ Authorization: Bearer {JWT token}
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|MarketId|int|盘口ID|
-|MinOdds|decimal|赔率最小限制|
+|marketId|int|盘口ID|
+|minOdds|decimal|赔率最小限制|
