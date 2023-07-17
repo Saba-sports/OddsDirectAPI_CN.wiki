@@ -119,7 +119,7 @@ Authorization: Bearer {JWT token}
 | betCount      |int|注单数|
 | maxBet        |decimal|最大下注限额|
 | minBet        |decimal|最小下注限额|
-| abnormalMarketList        |ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
+| abnormalMarketList        |ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds(B039)，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
 
 #### **PriceInfo**
 | Parameter | Format | Description |
@@ -139,6 +139,6 @@ Authorization: Bearer {JWT token}
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|MarketId|int|盘口ID|
-|MinOdds|decimal|赔率最小限制|
+|marketId|int|盘口ID|
+|minOdds|decimal|赔率最小限制|
 
