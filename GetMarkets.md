@@ -53,8 +53,8 @@ Authorization: Bearer {JWT token}
 |maxBet|decimal|最大投注限额|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |marketStatus|string|盘口状态<br>running / suspend / closePrice / closed|Yes|$filter=marketStatus eq 'running'|
-|gameMap|short?|[电子竞技专用]游戏地图<br>当体育项目sport type = 43 且投注类型bettype于9001-9100之间 |No|—|
-|gameRound|short?|[电子竞技专用] 游戏回合<br>当体育项目sport type = 43 且投注类型bettype = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
+|gameMap|short?|[电子竞技专用]游戏地图<br>当体育项目sport type = 43 且投注类型bettype于9001-9142之间 |No|—|
+|gameRound|short?|[电子竞技专用] 游戏回合<br>当体育项目sport type = 43 且投注类型bettype = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077, 9089|No|—|
 |resourceId|string|投注类型中的 X 和 Y 值<br>格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|No|—|
 |category|int|投注类型分类<br>0: None (主要) <br>1: FullTime (全场) <br>2: Half (半场) <br>3: Corners (角球)/Bookings (罚牌) <br>4: Intervals (区间) <br>5: Specials (特别产品) <br>6: Players (选手) <br>7: FastMarket (快速盘口) <br>8: Quarter (节) <br>9: ExtraTime (加时) <br>10: Penalty (点球) <br>11-19: E-Sports Map 1-9 (电子竞技适用 – 地图 1~9)|Yes|$filter=category eq 0|
 |sort|int|排序球头<br>当投注类型betType= 1,3,7,8,219,220,401,402,475,476,477,478,486,487,701,704,705,3907,3908,3913 且有多球头时, 其中只有SportType= 43(电子竞技)sort为0。|Yes|$filter=sort eq 1|
