@@ -11,13 +11,16 @@
 
 <details open><summary>v1 版本</summary>
 
-### v2.2
+### v1.13
+* 开放電競新玩法 BetType `9089` ~ `9142`
+
+### v1.12
 * 新增支援印尼文
 
-### v2.1
+### v1.11
 * 开放排球新玩法 BetType `3900` ~ `3918`
 
-### v2.0
+### v1.10
 * `GetEvents` 添加 `basketBallInfo`, `baseBallInfo`, `volleyBallInfo`
 
 ### v1.9
