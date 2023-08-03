@@ -10,7 +10,7 @@ Accept-Encoding: br, gzip, deflate(如果可以使用Header)
 
 | Parameter | Description |
 | ------ | ------ |
-| query | 使用Odata指定特定格式的查询 |
+| query | 使用Odata指定特定格式的查询<br>預設回傳前250筆，每次回傳50直至250筆為止，若需要超過250筆請使用$skip指令，請參閱[Odata-Query](/Saba-sports/OddsDirectAPI_CN/wiki/Odata-Query) |
 | from | 指定赛事开始日期，可以单独输入<br>日期字串格式應符合: "2021-01-01T00:00:00"(可 encode) |
 | until | 指定赛事结束日期，可以单独输入<br>日期字串格式應符合: "2021-01-01T00:00:00"(可 encode) |
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
