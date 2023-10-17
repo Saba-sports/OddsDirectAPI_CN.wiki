@@ -118,7 +118,7 @@
 
 
 ### UserInfo
-<details open><summary>v1</summary>
+<details open><summary>v2</summary>
 
 - [GetBalance](/Saba-sports/OddsDirectAPI_CN/wiki/GetBalance)
 </details>
