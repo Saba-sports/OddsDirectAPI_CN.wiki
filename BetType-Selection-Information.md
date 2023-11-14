@@ -305,10 +305,10 @@
 | 3902 | Highest Scoring Set Total<br>最高得分大小盘|h : for Over (大)<br>a : for Under (小)|
 | 3903 | Set X Winner (Race to 15 Points)<br>第 x 局胜负盘(先得15分)|h : for home team (主队)<br>a : for away team (客队)|
 | 3904 | Set X Points Handicap (Race to 15 Points) <br>第 X 局让分盘（先得 15 分）|h : for home team (主队)<br>a : for away team (客队)|
-| 3905 | Set X Total Points Over/Under (Race to 15 Points)<br>第 X 局大小盘（先得 15 分）|h : for Over (大)<br>a : for Under (小)|
+| 3905 | Set X Total Points Over/Under (Race to 15 Points)<br>第 X 局大小盘（先得 15 分）|o : for Over (大)<br>u : for Under (小)|
 | 3906 | Set X Total Points Odd/Even<br>第 X 局单双盘|h : bet Odd (单)<br>a : bet Even (双)|
-| 3907 | Set X Home Over/Under<br>第 X 局主队大小盘|h : for Over (大)<br>a : for Under (小)|
-| 3908 | Set X Away Over/Under<br>第 X 局客队大小盘|h : for Over (大)<br>a : for Under (小)|
+| 3907 | Set X Home Over/Under<br>第 X 局主队大小盘|o : for Over (大)<br>u : for Under (小)|
+| 3908 | Set X Away Over/Under<br>第 X 局客队大小盘|o : for Over (大)<br>u : for Under (小)|
 | 3909 | Set X Point Y Winner<br>第 X 局第 Y 分胜负盘|h : for home team (主队)<br>a : for away team (客队)|
 | 3910 | Set X Points Correct Score<br>第 X 局波胆|25:0 – for 25-0<br>25:1 – for 25-1<br>:<br>:<br>25:23 – for 25-23<br>0:25 – for 0-25<br>1:25 – for 1-25<br>:<br>:<br>23:25 – for 23-25<br>aos – for 其他比分|
 | 3911 | Set X Winning Margin<br>第 X 局净胜分数盘|h1 – for 主队净胜 2 分<br>h3-4 – for 主队净胜 3 - 4 分<br>h5-7 – for 主队净胜 5 - 7 分<br>h8-11 – for 主队净胜 8 - 11 分<br>h12+ – for 主队净胜 12+分<br>a2 – for 客队净胜 2 分<br>a3-4 – for 客队净胜 3 - 4 分<br>a5-7 – for 客队净胜 5 - 7 分<br>a8-11 – for 客队净胜 8 - 11 分<br>a12+ – for 客队净胜 12+分<br>|
@@ -317,7 +317,7 @@
 | 3914 | Will there be a 5th Set? <br>是否有第五局？|y : for 是<br>n : for 否|
 | 3915 | Leading Team After Set X First Y Points Played (3 Way) <br>第 X 局首 Y 分领先球队（3 项）|h : for home team (主队)<br>a : for away team (客队)<br>d : for draw (和局)|
 | 3916 | Leading Team After Set X First Y Points Played <br>第 X 局首 Y 分领先球队|h : for home team (主队)<br>a : for away team (客队)|
-| 3917 | Set X Points Correct Score (15 Points) <br>第 X 局首 Y 分领先球队|15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for 其他比分|
+| 3917 | Set X Points Correct Score (15 Points) <br>第 X 局波胆|15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for 其他比分|
 | 3918 | Set X Moneyline <br>第 X 局胜负盘|h : for home team (主队)<br>a : for away team (客队)|
 | 9001 | Map X Moneyline <br>地图 X 胜负盘| h : home (主队) <br>a : away (客队)|
 | 9002 | Map X Total Kills Handicap <br>地图 X 击杀总数  – 让分盘|h : home (主队) <br>a : away (客队)|
