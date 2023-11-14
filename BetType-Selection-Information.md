@@ -306,7 +306,7 @@
 | 3903 | Set X Winner (Race to 15 Points)<br>第 x 局胜负盘(先得15分)|h : for home team (主队)<br>a : for away team (客队)|
 | 3904 | Set X Points Handicap (Race to 15 Points) <br>第 X 局让分盘（先得 15 分）|h : for home team (主队)<br>a : for away team (客队)|
 | 3905 | Set X Total Points Over/Under (Race to 15 Points)<br>第 X 局大小盘（先得 15 分）|o : for Over (大)<br>u : for Under (小)|
-| 3906 | Set X Total Points Odd/Even<br>第 X 局单双盘|h : bet Odd (单)<br>a : bet Even (双)|
+| 3906 | Set X Total Points Odd/Even<br>第 X 局单双盘|o : bet Odd (单)<br>e : bet Even (双)|
 | 3907 | Set X Home Over/Under<br>第 X 局主队大小盘|o : for Over (大)<br>u : for Under (小)|
 | 3908 | Set X Away Over/Under<br>第 X 局客队大小盘|o : for Over (大)<br>u : for Under (小)|
 | 3909 | Set X Point Y Winner<br>第 X 局第 Y 分胜负盘|h : for home team (主队)<br>a : for away team (客队)|
