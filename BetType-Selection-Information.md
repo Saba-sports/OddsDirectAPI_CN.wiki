@@ -302,7 +302,7 @@
 | 1324 | Set x Game y Winner <br>第 x 盘 – 第 y 局获胜者|h : for home team (主队)<br>a : for away team (客队)|
 | 3900 | Correct Score (Volleyball)<br>波胆|5局<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3局<br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
 | 3901 | First Serve<br>先發球方|h : for home team (主队)<br>a : for away team (客队)|
-| 3902 | Highest Scoring Set Total<br>最高得分大小盘|h : for Over (大)<br>a : for Under (小)|
+| 3902 | Highest Scoring Set Total<br>最高得分大小盘|o : for Over (大)<br>u : for Under (小)|
 | 3903 | Set X Winner (Race to 15 Points)<br>第 x 局胜负盘(先得15分)|h : for home team (主队)<br>a : for away team (客队)|
 | 3904 | Set X Points Handicap (Race to 15 Points) <br>第 X 局让分盘（先得 15 分）|h : for home team (主队)<br>a : for away team (客队)|
 | 3905 | Set X Total Points Over/Under (Race to 15 Points)<br>第 X 局大小盘（先得 15 分）|o : for Over (大)<br>u : for Under (小)|
