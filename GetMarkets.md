@@ -50,7 +50,7 @@ Authorization: Bearer {JWT token}
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274 <br>备註：使用eventid eq 语法可以将该eventid的所有market全部回传|
 |betType|int|投注类型|Yes|$filter=bettype eq 128|
 |betTypeName|string|投注类型名称|No|—|
-|marketId|int|盘口ID|Yes|$filter=marketed eq 274175476|
+|marketId|int|盘口ID|Yes|$filter=marketId eq 274175476|
 |maxBet|decimal|最大投注限额|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |marketStatus|string|盘口状态<br>running / suspend / closePrice / closed|Yes|$filter=marketStatus eq 'running'|
