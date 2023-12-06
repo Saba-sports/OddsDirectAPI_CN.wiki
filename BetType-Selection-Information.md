@@ -274,10 +274,10 @@
 | 644 | Quarter Correct Score <br>赛节正确比分|2:1 : 2-1<br>3:0 : 3-0<br>3:1 : 3-1<br>4:0 : 4-0<br>2:2 : 2-2 <br>1:2 : 1-2<br>0:3 : 0-3<br>1:3 : 1-3<br>0:4 : 0-4<br>aos : AOS (其他比分)|
 | 645 | 1st Half/2nd Half Result <br>上/下半场结果| hh : Home/Home (主队/主队)<br>hd : Home/Draw (主队/和局)<br>ha : Home/Away (主队/客队)<br>dh : Draw/Home (和局/主队) <br>da : Draw/Away (和局/客队)<br>ah : Away/Home (客队/主队)<br>ad : Away/Draw (客队/和局) <br>aa : Away/Away (客队/客队)|
 | 646 | Match Handicap & Total <br>比赛让分和总分| ho : Home team handicap & Over (主队/大) <br>hu : Home team handicap & under (主队/小) <br>ao : Away team handicap & Over (客队/大) <br>au : Away team handicap & Under (客队/小)|
-| 647 | Ending Game | 0:0 : 主队与客队得分末位数皆為0 <br> 0:1 : 主队得分末位数是0，客队是1 <br> 0:2 : 主队得分末位数是0，客队是2 <br> : <br> : <br> 9:8 : 主队得分末位数是9，客队是8 <br> 9:9 : 主队得分末位数是9，客队是9|
-| 648 | 1H Ending Game | 0:0 : 主队与客队得分末位数皆為0 <br> 0:1 : 主队得分末位数是0，客队是1 <br> 0:2 : 主队得分末位数是0，客队是2 <br> : <br> : <br> 9:8 : 主队得分末位数是9，客队是8 <br> 9:9 : 主队得分末位数是9，客队是9|
-| 649 | 2H Ending Game | 0:0 : 主队与客队得分末位数皆為0 <br> 0:1 : 主队得分末位数是0，客队是1 <br> 0:2 : 主队得分末位数是0，客队是2 <br> : <br> : <br> 9:8 : 主队得分末位数是9，客队是8 <br> 9:9 : 主队得分末位数是9，客队是9|
-| 650 | Quarter X Ending Game | 0:0 : 主队与客队得分末位数皆為0 <br> 0:1 : 主队得分末位数是0，客队是1 <br> 0:2 : 主队得分末位数是0，客队是2 <br> : <br> : <br> 9:8 : 主队得分末位数是9，客队是8 <br> 9:9 : 主队得分末位数是9，客队是9|
+| 647 | Ending Game | 0:0 : 胜队与败队得分末位数皆為0 <br> 0:1 : 胜队得分末位数是0，败队是1 <br> 0:2 : 胜队得分末位数是0，败队是2 <br> : <br> : <br> 9:8 : 胜队得分末位数是9，败队是8 <br> 9:9 : 胜队得分末位数是9，败队是9|
+| 648 | 1H Ending Game | 0:0 : 胜队与败队得分末位数皆為0 <br> 0:1 : 胜队得分末位数是0，败队是1 <br> 0:2 : 胜队得分末位数是0，败队是2 <br> : <br> : <br> 9:8 : 胜队得分末位数是9，败队是8 <br> 9:9 : 胜队得分末位数是9，败队是9|
+| 649 | 2H Ending Game | 0:0 : 胜队与败队得分末位数皆為0 <br> 0:1 : 胜队得分末位数是0，败队是1 <br> 0:2 : 胜队得分末位数是0，败队是2 <br> : <br> : <br> 9:8 : 胜队得分末位数是9，败队是8 <br> 9:9 : 胜队得分末位数是9，败队是9|
+| 650 | Quarter X Ending Game | 0:0 : 胜队与败队得分末位数皆為0 <br> 0:1 : 胜队得分末位数是0，败队是1 <br> 0:2 : 胜队得分末位数是0，败队是2 <br> : <br> : <br> 9:8 : 胜队得分末位数是9，败队是8 <br> 9:9 : 胜队得分末位数是9，败队是9|
 | 701 | Match Handicap<br> 比赛让局|h : Home Team (主队) <br>a : Away Team (客队)|
 | 702 | Match Number of Games <br>比赛局数盘|o : Over ( 大 ) <br>u : Under (小)|
 | 703 | Match Correct Score <br>比赛正确比分| 0-2 : 0 – 2 <br>1-2 : 1 – 2 <br>2-0 : 2 – 0 <br>2-1 : 2 – 1|
