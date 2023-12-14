@@ -62,7 +62,8 @@ Authorization: Bearer {JWT token}
             "betCount": int,
             "minBet": decimal,
             "maxBet": decimal,
-            "abnormalMarketList": ParlayAbnormalMarket[]
+            "abnormalMarketList": ParlayAbnormalMarket[],
+            "payoutRate": decimal
         },
         {
             "comboType": string,
@@ -70,7 +71,8 @@ Authorization: Bearer {JWT token}
             "betCount": int,
             "minBet": decimal,
             "maxBet": decimal,
-            "abnormalMarketList": ParlayAbnormalMarket[]
+            "abnormalMarketList": ParlayAbnormalMarket[],
+            "payoutRate": decimal
         }
     ],
     "priceInfo": [
@@ -120,6 +122,8 @@ Authorization: Bearer {JWT token}
 | maxBet        |decimal|最大下注限额|
 | minBet        |decimal|最小下注限额|
 | abnormalMarketList        |ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds(B039)，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
+|PayoutRate|decimal|可賠付比率 |
+
 
 #### **PriceInfo**
 | Parameter | Format | Description |
