@@ -23,7 +23,8 @@ Authorization: Bearer {JWT token}
     "teamName": string,
     "price": decimal,
     "maxBet": decimal,
-    "minBet": decimal
+    "minBet": decimal,
+    "payoutRate": decimal
 }
 ```
 | Parameter | Format | Description |
@@ -36,3 +37,4 @@ Authorization: Bearer {JWT token}
 |price|decimal|赔率 (欧洲盘)|
 |maxBet|decimal|最大投注额.|
 |minBet|decimal|最小投注额.|
+|PayoutRate|decimal|可賠付比率 |
