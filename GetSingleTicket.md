@@ -31,7 +31,8 @@ Authorization: Bearer {JWT token}
     "maxBet": decimal,
     "minBet": decimal,
     "liveHomeScore": int,
-    "liveAwayScore": int
+    "liveAwayScore": int,
+    "payoutRate": decimal
 }
 ```
 | Parameter | Format | Description |
@@ -49,3 +50,4 @@ Authorization: Bearer {JWT token}
 |MinBet|decimal|最小投注限额|
 |LiveHomeScore|int|主队得分|
 |LiveAwayScore|int|客队得分|
+|PayoutRate|decimal|可賠付比率 |
