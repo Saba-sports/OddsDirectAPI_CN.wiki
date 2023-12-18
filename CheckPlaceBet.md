@@ -29,4 +29,4 @@ Authorization: Bearer {JWT token}
 |currentPrice|decimal|当下赔率|
 |stake|decimal|下注额度|
 |betStatus|short|注單狀態<br>0 ：下注成功 ；1 ：下注失敗 ；2 ：未知狀態(如果遇到此情況請呼叫[/CheckPlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)再次確認狀況)|
-|ticketStatus|string|注单状态<br>won/lose/void/running/draw/reject/refund/waiting|
+|ticketStatus|string|注单状态<br>won/lose/void/running/draw/reject/refund/waiting/null (null代表打[/PlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet)的时候拿到OddsChange)|
