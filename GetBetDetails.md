@@ -26,6 +26,7 @@ Authorization: Bearer {JWT token}
         "leagueId": int?,
         "leagueName": string,
         "eventId": int,
+        "parentId": int,
         "homeTeamId": int,
         "homeTeamName": string,
         "awayTeamId": int,
@@ -76,6 +77,7 @@ Authorization: Bearer {JWT token}
 | leagueId        |int?|联赛ID|
 | leagueName      |string|联赛名称|
 | eventId         |int|赛事ID |
+| parentId        |int|主賽事ID|
 | homeTeamId      |int|主队ID|
 | homeTeamName    |string|主队名称|
 | awayTeamId      |int|客队ID|
