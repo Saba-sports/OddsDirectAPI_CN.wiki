@@ -410,18 +410,18 @@
 | 9086 | Map X Total Overlords Odd/Even <br>地图 X 暴君 – 单双盘|o : for odd (单) <br>e : for even (双)|
 | 9087 | Map X Overtime <br>地图 X  加时赛|y : for Yes (是) <br>n : for No (否)|
 | 9088 | Correct Map Score <br>正确地图比分| Key for E-Sports BO2 Event <br>0:2 – for 0-2<br>1:1 – for 1-1<br>2:0 – for 2-0<br><br>Key for E-Sports BO3 Event<br>0:2 – for 0-2<br>1:2 – for 1-2<br>2:0 – for 2-0<br>2:1 – for 2-1<br><br>Key for E-Sports BO5 Event<br>0:3 – for 0-3<br>1:3 – for 1-3<br>2:3 – for 2-3<br>3:0 – for 3-0 <br>3:1 – for 3-1 <br>3:2 – for 3-2 <br><br>Key for E-Sports BO7 Event <br>0:4 – For 0-4 <br>1:4 – For 1-4 <br>2:4 – For 2-4 <br>3:4 – For 3-4 <br>4:0 – For 4-0 <br>4:1 – For 4-1 <br>4:2 – For 4-2 <br>4:3 – For 4-3|
-| 9089 |Map X First to Y Kills Time Over/Under|o : for over(大)<br>a : for under(小)|
-| 9090 |Map X First Blood Time Over/Under|o : for over(大)<br>a : for under(小)|
+| 9089 |Map X First to Y Kills Time Over/Under|o : for over(大)<br>u : for under(小)|
+| 9090 |Map X First Blood Time Over/Under|o : for over(大)<br>u : for under(小)|
 | 9091 |Map X Total Kills at 10 Mins Handicap|h : for home team(主队)<br>a : for away team(客队)|
-| 9092 |Map X Total Kills at 10 Mins Over/Under|o : for over(大)<br>a : for under(小)|
+| 9092 |Map X Total Kills at 10 Mins Over/Under|o : for over(大)<br>u : for under(小)|
 | 9093 |Map X Total Kills at 20 Mins Handicap|h : for home team(主队)<br>a : for away team(客队)|
-| 9094 |Map X Total Kills at 20 Mins Over/Under|o : for over(大)<br>a : for under(小)|
-| 9095 |Map X Home Team Total Kills at 10 Mins Over/Under|o : for over(大)<br>a : for under(小)|
-| 9096 |Map X Away Team Total Kills at 10 Mins Over/Under|o : for over(大)<br>a : for under(小)|
-| 9097 |Map X Home Team Total Kills at 20 Mins Over/Under|o : for over(大)<br>a : for under(小)|
-| 9098 |Map X Away Team Total Kills at 20 Mins Over/Under|o : for over(大)<br>a : for under(小)|
-| 9099 |Map X Home Team Total Kills Over/Under|o : for over(大)<br>a : for under(小)|
-| 9100 |Map X Away Team Total Kills Over/Under|o : for over(大)<br>a : for under(小)|
+| 9094 |Map X Total Kills at 20 Mins Over/Under|o : for over(大)<br>u : for under(小)|
+| 9095 |Map X Home Team Total Kills at 10 Mins Over/Under|o : for over(大)<br>u : for under(小)|
+| 9096 |Map X Away Team Total Kills at 10 Mins Over/Under|o : for over(大)<br>u : for under(小)|
+| 9097 |Map X Home Team Total Kills at 20 Mins Over/Under|o : for over(大)<br>u : for under(小)|
+| 9098 |Map X Away Team Total Kills at 20 Mins Over/Under|o : for over(大)<br>u : for under(小)|
+| 9099 |Map X Home Team Total Kills Over/Under|o : for over(大)<br>u : for under(小)|
+| 9100 |Map X Away Team Total Kills Over/Under|o : for over(大)<br>u : for under(小)|
 | 9101 |Map X 1st Kill|h : for home team(主队)<br>a : for away team(客队)|
 | 9102 |Map X 2nd Kill|h : for home team(主队)<br>a : for away team(客队)|
 | 9103 |Map X 3rd Kill|h : for home team(主队)<br>a : for away team(客队)|
