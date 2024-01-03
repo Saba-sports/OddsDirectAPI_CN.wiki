@@ -315,7 +315,7 @@
 | 3908 | Set X Away Over/Under<br>第 X 局客队大小盘|o : for Over (大)<br>u : for Under (小)|
 | 3909 | Set X Point Y Winner<br>第 X 局第 Y 分胜负盘|h : for home team (主队)<br>a : for away team (客队)|
 | 3910 | Set X Points Correct Score<br>第 X 局波胆|25:0 – for 25-0<br>25:1 – for 25-1<br>:<br>:<br>25:23 – for 25-23<br>0:25 – for 0-25<br>1:25 – for 1-25<br>:<br>:<br>23:25 – for 23-25<br>aos – for 其他比分|
-| 3911 | Set X Winning Margin<br>第 X 局净胜分数盘|h1 – for 主队净胜 2 分<br>h3-4 – for 主队净胜 3 - 4 分<br>h5-7 – for 主队净胜 5 - 7 分<br>h8-11 – for 主队净胜 8 - 11 分<br>h12+ – for 主队净胜 12+分<br>a2 – for 客队净胜 2 分<br>a3-4 – for 客队净胜 3 - 4 分<br>a5-7 – for 客队净胜 5 - 7 分<br>a8-11 – for 客队净胜 8 - 11 分<br>a12+ – for 客队净胜 12+分<br>|
+| 3911 | Set X Winning Margin<br>第 X 局净胜分数盘|h2 – for 主队净胜 2 分<br>h3-4 – for 主队净胜 3 - 4 分<br>h5-7 – for 主队净胜 5 - 7 分<br>h8-11 – for 主队净胜 8 - 11 分<br>h12+ – for 主队净胜 12+分<br>a2 – for 客队净胜 2 分<br>a3-4 – for 客队净胜 3 - 4 分<br>a5-7 – for 客队净胜 5 - 7 分<br>a8-11 – for 客队净胜 8 - 11 分<br>a12+ – for 客队净胜 12+分<br>|
 | 3912 | Set X Race To Y Points <br>第 X 局先得 Y 分盘|h : for home team (主队)<br>a : for away team (客队)|
 | 3913 | Set X Winner & Total Points <br>第 X 局胜负和该局总比分盘|ho : for 主队/大<br>hu : for 主队/小<br>ao : for 客队/大<br>au : for 客队/小|
 | 3914 | Will there be a 5th Set? <br>是否有第五局？|y : for 是<br>n : for 否|
