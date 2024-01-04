@@ -25,12 +25,15 @@ Authorization: Bearer {JWT token}
         "operatorId": string,
         "leagueId": int?,
         "leagueName": string,
+        "leagueIconUrl": string,
         "eventId": int,
         "parentId": int,
         "homeTeamId": int,
         "homeTeamName": string,
+        "homeIconUrl": string,
         "awayTeamId": int,
         "awayTeamName": string,
+        "awayIconUrl": string,
         "kickOffTime": DateTime,
         "globalShowTime": DateTime,
         "sportType": int,
@@ -76,12 +79,15 @@ Authorization: Bearer {JWT token}
 | operatorId      |string|厂商账号|
 | leagueId        |int?|联赛ID|
 | leagueName      |string|联赛名称|
+| leagueIconUrl   |string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/LeagueImg/league_flag.png<br/>domain请用leagueIconUrl返回的domain取代|
 | eventId         |int|赛事ID |
 | parentId        |int|主赛事ID|
 | homeTeamId      |int|主队ID|
 | homeTeamName    |string|主队名称|
+| homeIconUrl   |string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/TeamImg/team_flag_home.png<br/>domain请用homeIconUrl返回的domain取代|
 | awayTeamId      |int|客队ID|
 | awayTeamName    |string|客队名称|
+| awayIconUrl   |string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/TeamImg/team_flag_away.png<br/>domain请用awayIconUrl返回的domain取代|
 | kickOffTime     |datetime|系统开赛时间 (时区**GMT+0**)|
 | globalShowTime  |datetime|赛事开赛时间(时区**GMT+0**)|
 | sportType       |int?|体育项目ID|
@@ -124,11 +130,14 @@ Authorization: Bearer {JWT token}
 		"parlayId": long,
 		"leagueId": int,
 		"leagueName": string,
+                "leagueIconUrl" string,
 		"eventId": int,
 		"homeTeamId": int,
 		"homeTeamName": string,
+                "homeIconUrl" string,
 		"awayTeamId": int,
 		"awayTeamName": string,
+                "awayIconUrl" string,
 		"kickOffTime": DateTime,
 		"globalShowTime": DateTime,
 		"price": decimal,
@@ -153,14 +162,17 @@ Authorization: Bearer {JWT token}
 |----------------| ------ |-----------------------------------------------------------------------------------------------|
 |parlayId|long| Parlay注单号码                                                                                    |
 |leagueId|int| 联赛ID                                                                                          |
-|leagueName|string| 联赛名称                                                                                          |
+|leagueName|string| 联赛名称
+|leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/LeagueImg/league_flag.png<br/>domain请用leagueIconUrl返回的domain取代|                                                                                          |
 |eventId|int| 赛事ID                                                                                          |
 |homeTeamId|int| 主队ID                                                                                          |
 |homeTeamName|string| 主队名称                                                                                          |
+|homeIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/TeamImg/team_flag_home.png<br/>domain请用homeIconUrl返回的domain取代|
 |awayTeamId|int| 客队ID                                                                                          |
 |awayTeamName|string| 客队名称                                                                                          |
+|awayIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br/>{domain}/TeamImg/team_flag_away.png<br/>domain请用awayIconUrl返回的domain取代|
 |kickOffTime|datetime| 赛事开赛时间 (时区**GMT+0**)                                                                          |
-| globalShowTime  |datetime| 赛事开赛时间 (时区**GMT+0**)                                                                          |
+|globalShowTime|datetime| 赛事开赛时间 (时区**GMT+0**)                                                                          |
 |price|decimal| 赔率                                                                                            |
 |betType|int| 投注类型                                                                                          |
 |betTypeName|string| 投注类型名称                                                                                        |
