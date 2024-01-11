@@ -62,7 +62,8 @@ data: {
 |sportType|int|体育项目ID| 
 |liveGameCount|int|该体育项目的滚球赛事数量|
 |gameCount|int|该体育项目的非滚球赛事数量|
-|parlayGame|int|该体育项目的串关赛事数量|
+| liveParlayGame | int | 该体育项目的滚球串关赛事数量 |
+| parlayGame | int | 该体育项目的非滚球串关赛事数量 |
 |outrightGame|int|该体育项目的优胜冠军赛事数量|
 
 ## Status Enumeration
