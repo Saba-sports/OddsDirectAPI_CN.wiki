@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.15
+* `GetSports` & `GetSports Push` 新增 `liveParlayGame`，修改 `ParlayGame` 計算規則
+
 ### v1.14
 * `GetMarkets` & `GetMarkets Push` 新增 `showCategory` 支援 `3-1 Corners` & `3-2 Bookings`
 
