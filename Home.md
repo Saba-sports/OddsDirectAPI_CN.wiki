@@ -11,11 +11,14 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.16
+* `CheckUserBalance` 添加 **B041** 错误作为不支持单一钱包之提示
+
 ### v1.15
-* `GetSports` & `GetSports Push` 新增 `liveParlayGame`，修改 `ParlayGame` 計算規則
+* `GetSports` & `GetSports Push` 添加 `liveParlayGame`，修改 `ParlayGame` 計算規則
 
 ### v1.14
-* `GetMarkets` & `GetMarkets Push` 新增 `showCategory` 支援 `3-1 Corners` & `3-2 Bookings`
+* `GetMarkets` & `GetMarkets Push` 添加 `showCategory` 支援 `3-1 Corners` & `3-2 Bookings`
 
 ### v1.13
 * 开放電競新玩法 BetType `9089` ~ `9142`
