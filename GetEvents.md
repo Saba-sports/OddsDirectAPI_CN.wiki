@@ -36,7 +36,7 @@ Authorization: Bearer {JWT token}
 	"sportName": string,
 	"leagueId": int,
 	"leagueName": string,
-    "leagueIconUrl": string,
+        "leagueIconUrl": string,
 	"eventId": int,
 	"eventCode": string,
 	"eventStatus": string,
@@ -64,7 +64,10 @@ Authorization: Bearer {JWT token}
 	"eSportInfo": ESportInfo | null,
         "basketballInfo": BasketballInfo | null,
         "baseballInfo": BaseballInfo | null,
-        "volleyBallInfo": VolleyballInfo | null
+        "volleyBallInfo": VolleyballInfo | null,
+        "footballInfo": FootballInfo | null,
+        "tableTennisInfo": TableTennisInfo | null,
+        "badmintonInfo": BadmintonInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -102,6 +105,9 @@ Authorization: Bearer {JWT token}
 |basketballInfo|BasketballInfo|篮球相关信息|No|—|
 |baseballInfo|BaseballInfo|棒球相关信息|No|—|
 |volleyballInfo|VolleyballInfo|排球相关信息|No|—|
+|footballInfo|FootballInfo|美式足球相关信息|No|—|
+|tableTennisInfo|TableTennisInfo|桌球相关信息|No|—|
+|badmintonInfo|BadmintonInfo|羽球相关信息|No|—|
 #### **TeamInfo**
 ```
 {
@@ -296,7 +302,25 @@ Authorization: Bearer {JWT token}
 |awayCurrentPoint|int|客队目前比分|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
 |latestLivePeriod|int|目前进行的节数|No|—|
-
+#### **FootballInfo**
+```
+{
+    "homeGameScore": int[],
+    "awayGameScore": int[],
+    "homeCurrentPoint":int,
+    "awayCurrentPoint":int,
+    "homeOverTimeScore":int, 
+    "awayOverTimeScore":int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|主队每盘获得局数|No|—|
+|awayGameScore|int[]|客队每盘获得局数|No|—|
+|homeCurrentPoint|int|主队目前比分|No|—|
+|awayCurrentPoint|int|客队目前比分|No|—|
+|homeOverTimeScore|int|主隊延長賽比分|No|—|
+|awayOverTimeScore|int|客隊延長賽比分|No|—|
 #### **TableTennisInfo**
 ```
 {
