@@ -109,7 +109,7 @@ Authorization: Bearer {JWT token}
 | excluding       |string|特殊规则<br>当**key = aos**且 **betType = 413/414/405/644/2707** |
 | isLucky         |bool|是否为Lucky串关|
 | parlayType      |string|串关类别<br>**MixParlay:** 混合过关 <br>**System Parlay:** 串关|
-| comboType       |string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold <br>Fold and Folds : 如果只产生一张注单就是 Fold 否则为 Folds. 举例 4-Fold(1 bet) / 4-Folds (5 Bets)|
+| comboType       |string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold <br>Double and Doubles : 如果只产生一张注单就是 Double 否则为 Doubles . 举例 Double(1 bet) / Doubles (3 Bets) <br>Treble and Trebles : 如果只产生一张注单就是 Treble 否则为 Trebles. 举例 Treble(1 bet) / Trebles (4 Bets) <br>Fold and Folds : 如果只产生一张注单就是 Fold 否则为 Folds. 举例 4-Fold(1 bet) / 4-Folds (5 Bets)|
 | homePoint       |decimal|主队让球|
 | awayPoint       |decimal|客对让球|
 | point           |decmial?|球头|
