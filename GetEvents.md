@@ -236,7 +236,7 @@ Authorization: Bearer {JWT token}
 |moveBO3Down|bool| 控制是否显示网页的旗帜                                                                      |No|—|
 |overTimeSession|int| 游戏名称<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 5 → LOL:Wild Rift ;99 → Others |Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string| 电子竞技联赛名称                                                                         |No|—|
-|leagueGroupId|int| 电子竞技联赛ID                                                                         |No|—|
+|leagueGroupId|int| 电子竞技联赛ID                                                                         |Yes|$filter=leagueGroupId eq 208 <br>[參考 E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)|
 #### **BasketballInfo**
 ```
 {
