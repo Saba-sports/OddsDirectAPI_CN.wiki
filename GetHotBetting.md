@@ -58,13 +58,13 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|体育项目ID|Yes|$filter=sporttype eq 1|
 |eventId|int|赛事ID|Yes|$filter=eventid eq 38255274 <br>备註：使用eventid eq 语法可以将该eventid的所有market全部回传|
-|leagueId|int|联赛ID|Yes|$filter=leagueid eq 56038|
-|leagueName|string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
+|leagueId|int|联赛ID|No|-|
+|leagueName|string|联赛名称|No|-|
 |leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br>{domain}/LeagueImg/league_flag.png<br>domain请用leagueIconUrl返回的domain取代|No|-|
-|homeId|int|主队ID|Yes|$filter=homeId eq 17892|
-|awayId|int|客队ID|Yes|$filter=awayid eq 714227|
-|homeName|string|主队名称|Yes|$filter=contains(homename,'Field')|
-|awayName|string|客队名称 |Yes|$filter=contains(awayname,'Lakers')|
+|homeId|int|主队ID|No|-|
+|awayId|int|客队ID|No|-|
+|homeName|string|主队名称|No|-|
+|awayName|string|客队名称 |No|-|
 |homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 |awayIconUrl|string|客队队徽URL, 如果图片不存在请使用预设客队队徽URL<br>{domain}/TeamImg/team_flag_away.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
