@@ -34,6 +34,8 @@
 - [GetPromotions](/Saba-sports/OddsDirectAPI_CN/wiki/GetPromotions)
 - [GetStreaming](/Saba-sports/OddsDirectAPI_CN/wiki/GetStreaming)
 - [GetAnnouncement](/Saba-sports/OddsDirectAPI_CN/wiki/GetAnnouncement) 
+- [GetHotEvents](/Saba-sports/OddsDirectAPI/wiki/GetHotEvents)
+- [GetHotBetting](/Saba-sports/OddsDirectAPI/wiki/GetHotBetting)
 </details>
 
 <details><summary>beta</summary>
