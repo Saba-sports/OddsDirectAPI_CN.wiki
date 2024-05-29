@@ -25,7 +25,6 @@ Authorization: Bearer {JWT token}
     "currentPrice": decimal,
     "stake": decimal,
     "betStatus": short,
-    "betAcceptSecond": int,
     "ticketStatus": string,
     "maxBet": decimal,
     "minBet": decimal
