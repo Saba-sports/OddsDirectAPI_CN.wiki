@@ -492,6 +492,36 @@
 | 9431 | Away 1st Inns Fall of Wicket X <br>客队首局第 X 三柱门击倒盘| o : 大 <br>u : 小|
 | 9432 | Home 2nd Inns Fall of Wicket X <br>主队次局第 X 三柱门击倒盘| o : 大 <br>u : 小|
 | 9433 | Away 2nd Inns Fall of Wicket X <br>客队次局第 X 三柱门击倒盘| o : 大 <br>u : 小|
+| 9434 | Home Wicket X Method of Dismissal <br>主队第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9435 | Away Wicket X Method of Dismissal <br>客队第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9436 | Home 1st Inns Wicket X Method of Dismissal <br>主队首局第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9437 | Away 1st Inns Wicket X Method of Dismissal <br>客队首局第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9438 | Home 2nd Inns Wicket X Method of Dismissal <br>主队次局第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9439 | Away 2nd Inns Wicket X Method of Dismissal <br>客队次局第 X 三柱门出局方式盘| c : for caught <br>nc : for not caught|
+| 9440 | Most Fours <br>最多一击四分盘| h : for home team <br>a : for away team <br>d : draw|
+| 9441 | Most Sixs <br>最多一击六分盘| h : for home team <br>a : for away team <br>d : draw|
+| 9442 | Highest Opening Partnership <br>搭档开场最高得分盘| h : for home team <br>a : for away team|
+| 9443 | Highest Score in Over 1 <br>第一轮最高得分盘| h : for home team <br>a : for away team|
+| 9446 | Match Fours <br>比赛一击四分盘| o : for over <br>u : for under|
+| 9447 | Match Sixes <br>比赛一击六分盘| o : for over <br>u : for under|
+| 9449 | Match Wickets <br>比赛三柱门得分盘| o : for over <br>u : for under|
+| 9448 | Match Run Outs <br>比赛追杀出局数盘| o : for over <br>u : for under|
+| 9450 | Match Extras <br>比赛附加分盘| o : for over <br>u : for under|
+| 9451 | Match Dot Balls <br>比赛未得分投球数盘| o : for over <br>u : for under|
+| 9452 | Highest Individual Score <br>个人最高得分盘| o : for over <br>u : for under|
+| 9453 | Highest Over Score <br>赛轮最高得分盘| o : for over <br>u : for under|
+| 9454 | Home Inns Fours <br>主队赛局一击四分盘| o : for over <br>u : for under|
+| 9455 | Away Inns Fours <br>客队赛局一击四分盘| o : for over <br>u : for under|
+| 9456 | Home 1st Inns Fours <br>主队首局一击四分盘| o : for over <br>u : for under|
+| 9457 | Away 1st Inns Fours <br>客队首局一击四分盘| o : for over <br>u : for under|
+| 9458 | Home 2st Inns Fours <br>主队次局一击四分盘| o : for over <br>u : for under|
+| 9459 | Away 1st Inns Fours <br>客队次局一击四分盘| o : for over <br>u : for under|
+| 9460 | Home Inns Sixes <br>主队赛局一击六分盘| o : for over <br>u : for under|
+| 9461 | Away Inns Sixes <br>客队赛局一击六分盘| o : for over <br>u : for under|
+| 9462 | Home 1st Inns Sixes <br>主队首局一击六分盘| o : for over <br>u : for under|
+| 9463 | Away 1st Inns Sixes <br>客队首局一击六分盘| o : for over <br>u : for under|
+| 9464 | Home 2st Inns Sixes <br>主队次局一击六分盘| o : for over <br>u : for under|
+| 9465 | Away 2st Inns Sixes <br>客队次局一击六分盘| o : for odd <br>e : for even|
 | 9490 | Home Over X Ball Y Exact Runs <br>主队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分<br>1 : 1 分<br>2 : 2 分<br>3 : 3 分 <br>4 : 4 分 <br>ao: 除了 1/2/3/4 以外的分数|
 | 9491 | Away Over X Ball Y Exact Runs <br>客队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
 | 9496 | Home Inns Runs OE <br>主队赛局跑位单双盘| o : 单 <br>e : 双|
