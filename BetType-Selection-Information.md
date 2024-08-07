@@ -524,10 +524,10 @@
 | 9465 | Away 2st Inns Sixes <br>客队次局一击六分盘| o : 单 <br>e : 双|
 | 9490 | Home Over X Ball Y Exact Runs <br>主队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分<br>1 : 1 分<br>2 : 2 分<br>3 : 3 分 <br>4 : 4 分 <br>ao: 除了 1/2/3/4 以外的分数|
 | 9491 | Away Over X Ball Y Exact Runs <br>客队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
-| 9492 | Home 1st Over X Ball Y Exact Runs <br>客队第1局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
-| 9493 | Away 1st Over X Ball Y Exact Runs <br>客队第1局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
-| 9494 | Home 2nd Over X Ball Y Exact Runs <br>客队第2局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
-| 9495 | Away 2nd Over X Ball Y Exact Runs <br>客队第2局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
+| 9492 | Home 1st Inns Over X Ball Y Exact Runs <br>客队第1局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
+| 9493 | Away 1st Inns Over X Ball Y Exact Runs <br>客队第1局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
+| 9494 | Home 2nd Inns Over X Ball Y Exact Runs <br>客队第2局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
+| 9495 | Away 2nd Inns Over X Ball Y Exact Runs <br>客队第2局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
 | 9496 | Home Inns Runs OE <br>主队赛局跑位单双盘| o : 单 <br>e : 双|
 | 9497 | Away Inns Runs OE <br>客队赛局跑位单双盘| o : 单 <br>e : 双|
 | 9498 | Home 1st Inns Runs OE <br>主队首局跑位单双盘| o : 单 <br>e : 双|
