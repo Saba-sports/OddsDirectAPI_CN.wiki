@@ -1,6 +1,8 @@
 ﻿```
 [
     {
+        eventId,
+        betType,
         marketId,
         isLive,
         marketStatus,
@@ -25,6 +27,8 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
+|eventId|int|赛事ID|
+|betType|int|投注类型|
 |marketId|int|盘口ID|
 |isLive|bool|是否为滚球赛事|
 |marketStatus|string|盘口状态<br>running / suspend / closePrice / closed|
