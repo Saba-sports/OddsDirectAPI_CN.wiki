@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.19
+* 添加 `/betting/v1/DoBatchPlaceBet`
+
 ### v1.18
 * 添加 `eventId` 及 `betType` 至 `GetMarkets Push Change Data`
 
