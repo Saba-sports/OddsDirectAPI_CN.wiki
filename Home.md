@@ -12,6 +12,9 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.17
+* 添加 `eventId` 及 `betType` 至 `GetMarkets Push Change Data`
+
+### v1.17
 * 添加 `/sports/v1/GetHotEvents` 及 `/sports/v1/GetHotBetting`
 
 ### v1.16
