@@ -11,7 +11,7 @@
 
 <details open><summary>v1 版本</summary>
 
-### v1.17
+### v1.18
 * 添加 `eventId` 及 `betType` 至 `GetMarkets Push Change Data`
 
 ### v1.17
