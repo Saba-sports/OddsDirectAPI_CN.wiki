@@ -93,6 +93,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |betPrice|decimal|下注赔率|
 |transId|long|沙巴注单号码|
+|vendorTransId|string|厂商注单号码|
 |currentPrice|decimal|盘口当下的赔率|
 |stake|decimal|下注额度|
 |betStatus|short|注单状态<br>0 ：下注成功 ；1 ：下注失败 |
@@ -100,4 +101,3 @@ Authorization: Bearer {JWT token}
 |ticketStatus|string|注单状态<br>running/reject/waiting|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额|
-|vendorTransId|string|厂商注单号码|
