@@ -521,7 +521,7 @@
 | 9462 | Home 1st Inns Sixes <br>主队首局一击六分盘| o : 大<br>u : 小|
 | 9463 | Away 1st Inns Sixes <br>客队首局一击六分盘| o : 大<br>u : 小|
 | 9464 | Home 2st Inns Sixes <br>主队次局一击六分盘| o : 大<br>u : 小|
-| 9465 | Away 2st Inns Sixes <br>客队次局一击六分盘| o : 单 <br>e : 双|
+| 9465 | Away 2st Inns Sixes <br>客队次局一击六分盘| o : 大<br>u : 小|
 | 9490 | Home Over X Ball Y Exact Runs <br>主队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分<br>1 : 1 分<br>2 : 2 分<br>3 : 3 分 <br>4 : 4 分 <br>ao: 除了 1/2/3/4 以外的分数|
 | 9491 | Away Over X Ball Y Exact Runs <br>客队第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
 | 9492 | Home 1st Inns Over X Ball Y Exact Runs <br>客队第1局第 X 轮第 Y 球准确跑位得分盘|0 : 0 分 <br>1 : 1 分 <br>2 : 2 分 <br>3 : 3 分 <br>4 : 4 分<br>ao: 除了1/2/3/4以外的分数|
