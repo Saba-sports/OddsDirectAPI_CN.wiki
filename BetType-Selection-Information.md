@@ -690,15 +690,15 @@
 | 9727 | Away 2nd Inns Over X Runs Fancy <br>花式投注 - 客队次局第 X 轮跑位盘| y : for yes (是) <br>n : for no (否)|
 | 9728 | 1st Inns Highest Over Score Fancy <br>花式投注 - 首局赛轮最高得分盘| y : for yes (是) <br>n : for no (否)|
 | 9729 | 1st Inns Highest Individual Score Fancy <br>花式投注 - 首局个人最高得分盘| y : for yes (是) <br>n : for no (否)|
-| 9730 | Home Batsman Sixes <br>主队击球手一击六分盘| o : 大 <br>e : 小|
-| 9731 | Away Batsman Sixes <br>客队击球手一击六分盘| o : 大 <br>e : 小|
-| 9732 | Home 1st Inns Batsman Sixes <br>主队首局击球手一击六分盘| o : 大 <br>e : 小|
-| 9733 | Away 1st Inns Batsman Sixes <br>客队首局击球手一击六分盘| o : 大 <br>e : 小|
-| 9734 | Home 2nd Inns Batsman Sixes <br>主队次局击球手一击六分盘| o : 大 <br>e : 小|
-| 9735 | Away 2nd Inns Batsman Sixes <br>客队次局击球手一击六分盘| o : 大 <br>e : 小|
-| 9736 | Home Batsman Fours <br>主队击球手一击四分盘| o : 大 <br>e : 小|
-| 9737 | Away Batsman Fours <br>客队击球手一击四分盘| o : 大 <br>e : 小|
-| 9738 | Home 1st Inns Batsman Fours <br>主队首局击球手一击四分盘| o : 大 <br>e : 小|
-| 9739 | Away 1st Inns Batsman Fours <br>客队首局击球手一击四分盘| o : 大 <br>e : 小|
+| 9730 | Home Batsman Sixes <br>主队击球手一击六分盘| o : 大 <br>u : 小|
+| 9731 | Away Batsman Sixes <br>客队击球手一击六分盘| o : 大 <br>u : 小|
+| 9732 | Home 1st Inns Batsman Sixes <br>主队首局击球手一击六分盘| o : 大 <br>u : 小|
+| 9733 | Away 1st Inns Batsman Sixes <br>客队首局击球手一击六分盘| o : 大 <br>u : 小|
+| 9734 | Home 2nd Inns Batsman Sixes <br>主队次局击球手一击六分盘| o : 大 <br>u : 小|
+| 9735 | Away 2nd Inns Batsman Sixes <br>客队次局击球手一击六分盘| o : 大 <br>u : 小|
+| 9736 | Home Batsman Fours <br>主队击球手一击四分盘| o : 大 <br>u : 小|
+| 9737 | Away Batsman Fours <br>客队击球手一击四分盘| o : 大 <br>u : 小|
+| 9738 | Home 1st Inns Batsman Fours <br>主队首局击球手一击四分盘| o : 大 <br>u : 小|
+| 9739 | Away 1st Inns Batsman Fours <br>客队首局击球手一击四分盘| o : 大 <br>u : 小|
 
 
