@@ -638,38 +638,38 @@
 | 9639 | Away 1st Inns Wicket X Method of Dismissal (6 Way) <br>客队首局第 X 三柱门出局方式盘(6式)| c : 接杀 <br> b : 投杀<br> lbw : 触身 <br> ro : 追杀<br> s : 击杀 <br> ot : 其他|
 | 9640 | Home 2nd Inns Wicket X Method of Dismissal (6 Way) <br>主队次局第 X 三柱门出局方式盘(6式)| c : 接杀 <br> b : 投杀<br> lbw : 触身 <br> ro : 追杀<br> s : 击杀 <br> ot : 其他|
 | 9641 | Away 2nd Inns Wicket X Method of Dismissal (6 Way) <br>客队次局第 X 三柱门出局方式盘(6式)| c : 接杀 <br> b : 投杀<br> lbw : 触身 <br> ro : 追杀<br> s : 击杀 <br> ot : 其他|
-| 9676 | Home Player Runs <br>主队球员得分盘| o : 大 <br>a : 小|
+| 9676 | Home Player Runs <br>主队球员得分盘| o : 大 <br>u : 小|
 | 9677 | Home Player Runs OE <br>主队球员得分单双盘| o : 单 <br>e : 双|
-| 9678 | Home 1st Inns Player Runs <br>主队首局球员跑位得分盘| o : 大 <br>a : 小|
-| 9679 | Home 1st Inns Player Runs OE <br>主队首局球员跑位得分单双盘| o : 大 <br>a : 小|
-| 9680 | Home Batsman Runs <br>主队击球手跑位得分盘| o : 大 <br>a : 小|
+| 9678 | Home 1st Inns Player Runs <br>主队首局球员跑位得分盘| o : 大 <br>u : 小|
+| 9679 | Home 1st Inns Player Runs OE <br>主队首局球员跑位得分单双盘| o : 单 <br>e : 双|
+| 9680 | Home Batsman Runs <br>主队击球手跑位得分盘| o : 大 <br>u : 小|
 | 9681 | Home Batsman Runs OE <br>主队击球手跑位得分单双盘| o : 单 <br>e : 双|
-| 9682 | Home 1st Inns Batsman Runs <br>主队首局击球手跑位得分盘| o : 大 <br>a : 小|
-| 9683 | Home 1st Inns Batsman Runs OE <br>主队首局击球手跑位得分单双盘| o : 大 <br>a : 小|
-| 9684 | Home 2nd Inns Batsman Runs <br>主队次局击球手跑位得分盘| o : 大 <br>a : 小|
-| 9685 | Home 2nd Inns Batsman Runs OE <br>主队次局击球手跑位得分单双盘| o : 大 <br>a : 小|
-| 9686 | Away Player Runs <br>客队球员得分盘| o : 大 <br>a : 小|
+| 9682 | Home 1st Inns Batsman Runs <br>主队首局击球手跑位得分盘| o : 大 <br>u : 小|
+| 9683 | Home 1st Inns Batsman Runs OE <br>主队首局击球手跑位得分单双盘| o : 单 <br>e : 双|
+| 9684 | Home 2nd Inns Batsman Runs <br>主队次局击球手跑位得分盘| o : 大 <br>u : 小|
+| 9685 | Home 2nd Inns Batsman Runs OE <br>主队次局击球手跑位得分单双盘| o : 单 <br>e : 双|
+| 9686 | Away Player Runs <br>客队球员得分盘| o : 大 <br>u : 小|
 | 9687 | Away Player Runs OE <br>客队球员得分单双盘| o : 单 <br>e : 双|
-| 9688 | Away 1st Inns Player Runs <br>客队首局球员跑位得分盘| o : 大 <br>a : 小|
-| 9689 | Away 1st Inns Player Runs OE <br>客队首局球员跑位得分单双盘| o : 大 <br>a : 小|
-| 9690 | Away Batsman Runs <br>客队击球手跑位得分盘| o : 大 <br>a : 小|
+| 9688 | Away 1st Inns Player Runs <br>客队首局球员跑位得分盘| o : 大 <br>u : 小|
+| 9689 | Away 1st Inns Player Runs OE <br>客队首局球员跑位得分单双盘| o : 单 <br>e : 双|
+| 9690 | Away Batsman Runs <br>客队击球手跑位得分盘| o : 大 <br>u : 小|
 | 9691 | Away Batsman Runs OE <br>客队击球手跑位得分单双盘| o : 单 <br>e : 双|
-| 9692 | Away 1st Inns Batsman Runs <br>客队首局击球手跑位得分盘| o : 大 <br>a : 小|
-| 9693 | Away 1st Inns Batsman Runs OE <br>客队首局击球手跑位得分单双盘| o : 大 <br>a : 小|
-| 9694 | Away 2nd Inns Batsman Runs <br>客队次局击球手跑位得分盘| o : 大 <br>a : 小|
-| 9695 | Away 2nd Inns Batsman Runs OE <br>客队次局击球手跑位得分单双盘| o : 大 <br>a : 小|
-| 9696 | Home 2nd Inns Batsman Fours <br>主队次局击球手一击四分盘| o : 大 <br>a : 小|
-| 9697 | Away 2nd Inns Batsman Fours <br>客队次局击球手一击四分盘| o : 大 <br>a : 小|
-| 9698 | Home Batsman Milestones <br>主队击球手里程碑盘| o : 大 <br>a : 小|
-| 9699 | Away Batsman Milestones <br>客队击球手里程碑盘| o : 大 <br>a : 小|
-| 9702 | Home 1st Inns Batsman Milestones <br>主队首局击球手里程碑盘| o : 大 <br>a : 小|
-| 9703 | Away 1st Inns Batsman Milestones <br>客队首局击球手里程碑盘| o : 大 <br>a : 小|
-| 9704 | Home 2nd Inns Batsman Milestones <br>主队次局击球手里程碑盘| o : 大 <br>a : 小|
-| 9705 | Away 2nd Inns Batsman Milestones <br>客队次局击球手里程碑盘| o : 大 <br>a : 小|
+| 9692 | Away 1st Inns Batsman Runs <br>客队首局击球手跑位得分盘| o : 大 <br>u : 小|
+| 9693 | Away 1st Inns Batsman Runs OE <br>客队首局击球手跑位得分单双盘| o : 单 <br>e : 双|
+| 9694 | Away 2nd Inns Batsman Runs <br>客队次局击球手跑位得分盘| o : 大 <br>u : 小|
+| 9695 | Away 2nd Inns Batsman Runs OE <br>客队次局击球手跑位得分单双盘| o : 单 <br>e : 双|
+| 9696 | Home 2nd Inns Batsman Fours <br>主队次局击球手一击四分盘| o : 大 <br>u : 小|
+| 9697 | Away 2nd Inns Batsman Fours <br>客队次局击球手一击四分盘| o : 大 <br>u : 小|
+| 9698 | Home Batsman Milestones <br>主队击球手里程碑盘| o : 大 <br>u : 小|
+| 9699 | Away Batsman Milestones <br>客队击球手里程碑盘| o : 大 <br>u : 小|
+| 9702 | Home 1st Inns Batsman Milestones <br>主队首局击球手里程碑盘| o : 大 <br>u : 小|
+| 9703 | Away 1st Inns Batsman Milestones <br>客队首局击球手里程碑盘| o : 大 <br>u : 小|
+| 9704 | Home 2nd Inns Batsman Milestones <br>主队次局击球手里程碑盘| o : 大 <br>u : 小|
+| 9705 | Away 2nd Inns Batsman Milestones <br>客队次局击球手里程碑盘| o : 大 <br>u : 小|
 | 9706 | Home Over X Delivery Y Exact Runs <br>主队第 X 轮第 Y 投球盘精确得分| 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : 其它分数|
 | 9707 | Away Over X Delivery Y Exact Runs <br>客队第 X 轮第 Y 投球盘精确得分| 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : 其它分数|
-| 9708 | 1st Inns Highest Individual Score <br>首局个人最高得分盘| o : 大 <br>e : 小|
-| 9709 | 1st Inns Highest Over Score <br>首局赛轮最高得分盘| o : 大 <br>e : 小|
+| 9708 | 1st Inns Highest Individual Score <br>首局个人最高得分盘| o : 大 <br>u : 小|
+| 9709 | 1st Inns Highest Over Score <br>首局赛轮最高得分盘| o : 大 <br>u : 小|
 | 9710 | 1st Inns Highest Opening Partnership <br>首局搭档开场最高得分盘| h : 主队<br>a : for 客队|
 | 9711 | 1st Inns Highest Score in Over 1 <br>首局第一轮最高得分盘| h : for 主队<br>a : for 客队|
 | 9712 | Home Player Runs Fancy <br>花式投注 - 主队球员得分盘| y : for yes (是) <br>n : for no (否)|
