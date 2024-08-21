@@ -58,28 +58,30 @@ Authorization: Bearer {JWT token}
 {
     "placeBetResult": [
         {
-            "betPrice": decimal,
-            "transId": long,
-            "vendorTransId": string,
-            "currentPrice": decimal,
-            "stake": decimal,
-            "betStatus": short,
-            "betAcceptSecond": int,
-            "ticketStatus": "string",
-            "maxBet": decimal,
-            "minBet": decimal
+            "betResult": object,
+            "error": {
+                "statusCode": int,
+                "errorCode": string,
+                "message": string,
+                "vendorTransId": string,
+                "details": object,
+                "traceId": string
+            }
         },
         {
-            "betPrice": decimal,
-            "transId": long,
-            "vendorTransId": string,
-            "currentPrice": decimal,
-            "stake": decimal,
-            "betStatus": short,
-            "betAcceptSecond": int,
-            "ticketStatus": "string",
-            "maxBet": decimal,
-            "minBet": decimal
+            "betResult": {
+                "betPrice": decimal,
+                "transId": long,
+                "vendorTransId": string,
+                "currentPrice": decimal,
+                "stake": decimal,
+                "betStatus": short,
+                "betAcceptSecond": int,
+                "ticketStatus": string,
+                "maxBet": decimal,
+                "minBet": decimal
+            },
+            "error": object
         }
     ]
 }
@@ -88,7 +90,7 @@ Authorization: Bearer {JWT token}
 | ------ | --------------- | ------ | ----------------- |
 |placeBetResult|placeBetResult Array|Yes|  批次下注的結果   | 
 
-#### **placeBetResult**
+#### **betResult**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |betPrice|decimal|下注赔率|
@@ -101,3 +103,13 @@ Authorization: Bearer {JWT token}
 |ticketStatus|string|注单状态<br>running/reject/waiting|
 |maxBet|decimal|最大投注限额|
 |minBet|decimal|最小投注限额|
+
+#### **error**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|statusCode|int|[參考: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|errorCode|long|[參考: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|message|string|[參考: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|vendorTransId|string|与每一單張注單请求的vendorTransId相同|
+|details|object|[參考: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|traceId|decimal|跟踪错误的 uuid。|
