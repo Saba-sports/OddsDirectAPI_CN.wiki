@@ -67,7 +67,7 @@
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet)
 - [CheckWaitingTicketStatus](/Saba-sports/OddsDirectAPI_CN/wiki/CheckWaitingTicketStatus)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/CheckPlaceBet)
-- [DoBatchPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/DoBatchPlaceBet)
+- [DoBatchPlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/DoBatchPlaceBets)
 </details>
 
 <details><summary>beta</summary>
