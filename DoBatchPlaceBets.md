@@ -2,7 +2,7 @@
 
 ## **Request**
 ```http request
-POST /betting/{version}/DoBatchPlaceBet
+POST /betting/{version}/DoBatchPlaceBets
 Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
@@ -56,7 +56,7 @@ Authorization: Bearer {JWT token}
 ## **Response**
 ```
 {
-    "placeBetResult": [
+    "placeBetResults": [
         {
             "betResult": object,
             "error": {
@@ -88,7 +88,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter |    Format    | Mandatory | Description |
 | ------ | --------------- | ------ | ----------------- |
-|placeBetResult|placeBetResult Array|Yes|  批次下注的結果   | 
+|placeBetResults|placeBetResults Array|Yes|  批次下注的結果   | 
 
 #### **betResult**
 | Parameter | Format | Description |
