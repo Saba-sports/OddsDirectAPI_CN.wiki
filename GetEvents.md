@@ -234,7 +234,7 @@ Authorization: Bearer {JWT token}
 |bestOfMap|int| Best Of Map标识会打几个地图                                                              |No|—|
 |isStartingSoon|bool| 是否即将开赛                                                                           |No|—|
 |moveBO3Down|bool| 控制是否显示网页的旗帜                                                                      |No|—|
-|overTimeSession|int| 游戏名称<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 5 → LOL:Wild Rift ;99 → Others |Yes|$filter=overTimeSession eq 1|
+|overTimeSession|int| 游戏名称<br>1 → Dota2；2 → 英雄联盟；3 → 反恐精英2；4 → 王者荣耀；5 → 英雄联盟手游；6 → 无畏契约；7 → 传说对决；8 → 绝地求生；9 → 无尽对决；10 → 守望先锋；11 → 彩虹六号；12 → 星际争霸2；13 → 魔兽争霸3；14 → 穿越火线；15 → 穿越火线手游；16 → 使命召唤；17 → 绝地求生手游；18 → Apex英雄；19 → 火箭联盟；20 → 帝国时代；21 → 使命召唤手游；22 → 荒野乱斗；23 → Freefire；24 → 电子竞技虚拟；25 → 其他 |Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string| 电子竞技联赛名称                                                                         |No|—|
 |leagueGroupId|int| 电子竞技联赛ID                                                                         |Yes|$filter=leagueGroupId eq 208 <br>[參考 E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)|
 #### **BasketballInfo**
