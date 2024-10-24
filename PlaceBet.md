@@ -15,6 +15,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes| 盘口ID                                                                                                                                      |
 |price|decimal|8.2|Yes| 赔率                                                                                                                                        |
 |point|decimal|8.2|Yes| 球头                                                                                                                                        |
+|point2|decimal|50.2|No| 球头2，有需要再带                                                                                                                                        |
 |key|string|10|Yes| 投注类型选项                                                                                                                                    |
 |stake|int| |Yes| 下注金额                                                                                                                                      |
 |oddsOption|int| |--| 下注选项<p>0：不接受盘口变更(预设) ; 1：只接受更好的赔率; 2：接受任何赔率变更</p>                                                                                         |
