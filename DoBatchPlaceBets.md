@@ -18,7 +18,8 @@ Authorization: Bearer {JWT token}
       "vendorTransId": string,
       "sportType": int,
       "marketId": int,
-      "point": decimal?,
+      "point": decimal,
+      "point2": decimal?,
       "price": decimal,
       "key": string,
       "stake": int
@@ -27,7 +28,8 @@ Authorization: Bearer {JWT token}
       "vendorTransId": string,
       "sportType": int,
       "marketId": int,
-      "point": decimal?,
+      "point": decimal,
+      "point2": decimal?,
       "price": decimal,
       "key": string,
       "stake": int
@@ -49,7 +51,8 @@ Authorization: Bearer {JWT token}
 |sportType|int| |Yes|体育项目 ID  |
 |marketId|int| |Yes|盘口ID|
 |price|decimal|8.2|Yes| 赔率                                                                                                                                                                                                                        
-|point|decimal?|8.2| |球头 |
+|point|decimal|8.2|Yes| 球头 |
+|point2|decimal?|50.2|No| 球头2 |
 |key|string|10|Yes|投注类型选项   |
 |stake|int| |Yes| 下注金额
 
