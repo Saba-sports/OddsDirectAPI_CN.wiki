@@ -403,7 +403,7 @@ Authorization: Bearer {JWT token}
 |homeFirstHalfPoint|int|主队上半场得分|No|—|
 |homeSecondHalfPoint|int|主队下半场得分|No|—|
 |homeFirstHalfOverTimePoint|int|主队加时赛第1节得分|No|—|
-|homeSecondHalfOverTimePoint|int|主队加时赛第2节得分No|—|
+|homeSecondHalfOverTimePoint|int|主队加时赛第2节得分|No|—|
 |homeGoldenRaidPoint|int|主队黄金突袭得分|No|—|
 |awayFirstHalfPoint|int|客队上半场得分|No|—|
 |awaySecondHalfPoint|int|客队下半场得分|No|—|
