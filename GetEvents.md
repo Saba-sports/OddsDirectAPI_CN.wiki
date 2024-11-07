@@ -67,7 +67,8 @@ Authorization: Bearer {JWT token}
         "volleyBallInfo": VolleyballInfo | null,
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
-        "badmintonInfo": BadmintonInfo | null
+        "badmintonInfo": BadmintonInfo | null,
+        "kabaddiInfo": KabaddiInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -108,6 +109,7 @@ Authorization: Bearer {JWT token}
 |footballInfo|FootballInfo|美式足球相关信息|No|—|
 |tableTennisInfo|TableTennisInfo|桌球相关信息|No|—|
 |badmintonInfo|BadmintonInfo|羽球相关信息|No|—|
+|kabaddiInfo|KabaddiInfo|卡巴迪相关信息|No|—|
 #### **TeamInfo**
 ```
 {
@@ -358,7 +360,7 @@ Authorization: Bearer {JWT token}
 	"homeSetScore":int,
 	"awaySetScore":int,
         "playerInjury":int,
-        "CurrentSet":int,
+        "currentSet":int,
 	"currentServe":int 
 }
 ```
@@ -371,7 +373,46 @@ Authorization: Bearer {JWT token}
 |homeSetScore|int|主队获得盘数|No|—|
 |awaySetScore|int|客队获得盘数|No|—|
 |playerInjury|int|哪支队伍有人受伤<br>0=no one(无), 1=home(主队), 2=away(客队), 3=both(两队) |No|—|
-|CurrentSet|int|目前盘数|No|—|
+|currentSet|int|目前盘数|No|—|
 |currentServe|int|目前发球方<br/>0=无发球方 1=主队 2=客队|No|—|
+#### **KabaddiInfo**
+```
+{
+	"homePoint": int,
+	"awayPoint": int,
+	"homeFirstHalfPoint": int,
+	"homeSecondHalfPoint": int,
+	"homeFirstHalfOverTimePoint": int,
+	"homeSecondHalfOverTimePoint": int,
+	"homeGoldenRaidPoint": int,
+	"awayFirstHalfPoint": int,
+	"awaySecondHalfPoint": int,
+	"awayFirstHalfOverTimePoint": int,
+	"awaySecondHalfOverTimePoint": int,
+	"awayGoldenRaidPoint": int,
+	"turn": int,
+	"interrupted": int,
+	"latestLivePeriod": int,
+	"hideLiveScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homePoint|int|主队当前比赛得分|No|—|
+|awayPoint|int|客队当前比赛得分|No|—|
+|homeFirstHalfPoint|int|主队上半场得分|No|—|
+|homeSecondHalfPoint|int|主队下半场得分|No|—|
+|homeFirstHalfOverTimePoint|int|主队加时赛第1节得分|No|—|
+|homeSecondHalfOverTimePoint|int|主队加时赛第2节得分No|—|
+|homeGoldenRaidPoint|int|主队黄金突袭得分|No|—|
+|awayFirstHalfPoint|int|客队上半场得分|No|—|
+|awaySecondHalfPoint|int|客队下半场得分|No|—|
+|awayFirstHalfOverTimePoint|int|客队加时赛第1节得分|No|—|
+|awaySecondHalfOverTimePoint|int|客队加时赛第2节得分|No|—|
+|awayGoldenRaidPoint|int|客队黄金突袭得分|No|—|
+|turn|int|回合<br/>0=无发球方 1=主队 2=客队|No|—|
+|interrupted|int|比赛中断|No|—|
+|latestLivePeriod|int|目前进行的节数|No|—|
+|hideLiveScore|int|隐藏实时比分<br/>0=显示 1=隐藏|No|—|
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
