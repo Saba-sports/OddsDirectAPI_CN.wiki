@@ -1,4 +1,4 @@
-﻿此API用于获取赛事相关信息包含部分盘口信息
+﻿此API用于获取赛事相关信息包含部分盘口信息 (僅回傳Main Bet Type) 請參閱[Main Bet Type](/Saba-sports/OddsDirectAPI_CN/wiki/MainBetType)
 
 ## Request
 ```http request
