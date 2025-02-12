@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.21
+* Reference 添加 `Main Bet Type`
+
 ### v1.20
 * 添加 `kabaddiInfo` & `leagueGrouping` 资料至 `/sports/v1/GetEvents`
 
