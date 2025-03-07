@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.22
+* 添加 Betby betTypes `13000` ~ `13011`
+
 ### v1.21
 * Reference 添加 `Main Bet Type`
 
