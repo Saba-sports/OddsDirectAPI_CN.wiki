@@ -700,5 +700,17 @@
 | 9737 | Away Batsman Fours <br>客队击球手一击四分盘| o : 大 <br>u : 小|
 | 9738 | Home 1st Inns Batsman Fours <br>主队首局击球手一击四分盘| o : 大 <br>u : 小|
 | 9739 | Away 1st Inns Batsman Fours <br>客队首局击球手一击四分盘| o : 大 <br>u : 小|
+| 13000 | Handicap<br>让球| h : for home team (主队) <br> a : for away team (客队) |
+| 13001 | Double Chance<br>节双重机会| hd : (主队或和局) <br>da : (和局或客队) <br>ha : (主队或客队)|
+| 13002 | Winner (incl. overtime) |  h : for home team (主队) <br> a : for away team (客队) |
+| 13003 | Handicap (incl. overtime) | h : for home team (主队) <br> a : for away team (客队) |
+| 13004 | Total (incl. overtime) | o : 大 <br>u : 小|
+| 13005 | Home Team Over/Under | o : 大 <br>u : 小|
+| 13006 | Away Team Over/Under | o : 大 <br>u : 小|
+| 13007 | Quarter X 1X2 | 1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
+| 13008 | Quarter X Over/Under |o : 大 <br>u : 小|
+| 13009 | Quarter X Handicap | h : 主队名称 <br> a : 客队名称|
+| 13010 | Quarter X Home Team Over/Under | o : 大 <br>u : 小|
+| 13011 | Quarter X Away Team Over/Under | o : 大 <br>u : 小|
 
 
