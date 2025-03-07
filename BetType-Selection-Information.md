@@ -702,15 +702,15 @@
 | 9739 | Away 1st Inns Batsman Fours <br>客队首局击球手一击四分盘| o : 大 <br>u : 小|
 | 13000 | Handicap<br>让球| h : for home team (主队) <br> a : for away team (客队) |
 | 13001 | Double Chance<br>节双重机会| hd : (主队或和局) <br>da : (和局或客队) <br>ha : (主队或客队)|
-| 13002 | Winner (incl. overtime) |  h : for home team (主队) <br> a : for away team (客队) |
-| 13003 | Handicap (incl. overtime) | h : for home team (主队) <br> a : for away team (客队) |
-| 13004 | Total (incl. overtime) | o : 大 <br>u : 小|
-| 13005 | Home Team Over/Under | o : 大 <br>u : 小|
-| 13006 | Away Team Over/Under | o : 大 <br>u : 小|
-| 13007 | Quarter X 1X2 | 1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
-| 13008 | Quarter X Over/Under |o : 大 <br>u : 小|
-| 13009 | Quarter X Handicap | h : 主队名称 <br> a : 客队名称|
-| 13010 | Quarter X Home Team Over/Under | o : 大 <br>u : 小|
-| 13011 | Quarter X Away Team Over/Under | o : 大 <br>u : 小|
+| 13002 | Winner (incl. overtime)<br>比赛获胜者(包含延长赛) |  h : for home team (主队) <br> a : for away team (客队) |
+| 13003 | Handicap (incl. overtime)全场让球(包含延长赛) | h : for home team (主队) <br> a : for away team (客队) |
+| 13004 | Total (incl. overtime)全场总比分(包含延长赛) | o : 大 <br>u : 小|
+| 13005 | Home Team Total (incl. overtime) Over/Under<br>主队总比分 | o : 大 <br>u : 小|
+| 13006 | Away Team Total (incl. overtime) Over/Under<br>客队总比分 | o : 大 <br>u : 小|
+| 13007 | Quarter X 1X2<br> 第 X 轮独赢盘 | 1 : for Home (主队)<br>x : for Draw (和局)<br>2 : for Away (客队)|
+| 13008 | Quarter X Over/Under<br> 第 X 轮总比分 |o : 大 <br>u : 小|
+| 13009 | Quarter X Handicap<br> 第 X 轮让球 | h : 主队名称 <br> a : 客队名称|
+| 13010 | Quarter X Home Team Total Over/Under<br> 第 X 轮主队总比分 | o : 大 <br>u : 小|
+| 13011 | Quarter X Away Team Total Over/Under<br> 第 X 轮客队总比分 | o : 大 <br>u : 小|
 
 
