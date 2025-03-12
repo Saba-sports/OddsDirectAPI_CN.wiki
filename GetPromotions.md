@@ -14,6 +14,11 @@ Authorization: Bearer {JWT token}
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 | includeMarkets | 指定是否有必要回传market讯息。<br>**如果includeMarkets未指定，则默认回传。** <br /> **includeMarkets = $filter=bettype eq 128;** 仅筛选指定条件Market信息。<br> **includeMarkets = none;** 将不回传Market信息。|
 
+## **Additional Odata Query Parameter**
+| Parameter | Description | Query Example |
+| ------ | ------ | ------ |
+| currency | Specific the currency in $filter query | $filter=currency eq 51 |
+
 ## **Odata 额外可选参数**
 | Parameter | Description | Query Example |
 | ------ | ------ | ------ |
