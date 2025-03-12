@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.23
+* GetPromotion 添加 Odata 额外可选参数 `currency`
+
 ### v1.22
 * 添加 Betby betTypes `13000` ~ `13011`
 
