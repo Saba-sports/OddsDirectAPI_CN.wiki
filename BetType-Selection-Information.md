@@ -325,6 +325,43 @@
 | 3916 | Leading Team After Set X First Y Points Played <br>第 X 局首 Y 分领先球队|h : for home team (主队)<br>a : for away team (客队)|
 | 3917 | Set X Points Correct Score (15 Points) <br>第 X 局波胆|15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for 其他比分|
 | 3918 | Set X Moneyline <br>第 X 局胜负盘|h : for home team (主队)<br>a : for away team (客队)|
+| 8800 | Run Line 让分盘 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8801 | Total Runs 总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8802 | Home Team Total Runs 主队总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8803 | Away Team Total Runs 客队总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8804 | First X Innings Moneyline (X = {03,05}) 前X局胜负盘 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8805 | First X Innings Result (X = {05}) 前X局赛果 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8806 | First X Innings Run Line (X = {03,05,07}) 前X局让分盘 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8807 | First X Innings Total Runs (X = {03,05,07}) 前X局总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8808 | First X Innings Home Team Total Runs (X = {03,05}) 前X局主队总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8809 | First X Innings Away Team Total Runs (X = {03,05}) 前X局客队总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8810 | X Inning Result (X = {01,02,03,04,05,06,07,08}) X局赛果 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8811 | X Inning Run Line (X = {01,02,03,04,05,06,07,08}) X局让分盘 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8812 | X Inning Total Runs (X = {01,02,03,04,05,06,07,08}) X局总得分 | o : 大 (Over) <br> u : 小 (Under) |
+| 8813 | X Inning Exact Total Runs (X = {01,02,03,04,05,06,07,08}) X局准确的得分 | 0 : 0分 <br> 1 : 1分 <br> 2 : 2分 <br> 3+ : 3分以上 |
+| 8814 | Both Team To Score X Runs (X = {01,02,03,04,05,06,07,08,09,10}) 双方得分至少X分 | y : 是 (Yes) <br> n : 否 (No) |
+| 8815 | Extra Inning Yes/No 是否加局 | y : 是 (Yes) <br> n : 否 (No) |
+| 8816 | Total Hits 总安打数 | o : 大 (Over) <br> u : 小 (Under) |
+| 8817 | Hits Result 安打数赛果 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8818 | Team with Highest Inning Score 单局最高得分球队 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8819 | Lead After X Innings (X = {02,03,04,06,07}) X局领先球队 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8820 | Race To X Runs (X = {02,03,04,05,06,07}) 先得X分球队 | h : 主队 (Home) <br> a : 客队 (Away) <br> n : 无 (Neither) |
+| 8821 | First Team To Score 先得分球队 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8822 | Winning Margin (Baseball) 淨胜比分 (棒球) | h1 : 主队胜1分 <br> h2 : 主队胜2分 <br> h3 : 主队胜3分 <br> h4+ : 主队赢4分以上 <br> a1 : 客队胜1分 <br> a2 : 客队胜2分 <br> a3 : 客队胜3分 <br> a4+ : 客队胜4+分 |
+| 8823 | X Inning Hits Handicap (X = {01,02,03,04,05,06,07,08,09}) X局安打让分盘 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8824 | X Inning Total Hits (X = {01,02,03,04,05,06,07,08,09}) X局总安打数 | o : 大 (Over) <br> u : 小 (Under) |
+| 8825 | Moneyline and Total Runs 胜负盘和总得分 | ho : 主胜/大 <br> hu : 主胜/小 <br> ao : 客胜/大 <br> au : 客胜/小 |
+| 8826 | Total Runs (Bands) 总得分区间 | 1-2 : 1-2分 <br> 3-4 : 3-4分 <br> 5-6 : 5-6分 <br> 7-8 : 7-8分 <br> 9-10 : 9-10分 <br> 11-12 : 11-12分 <br> 13-14 : 13-14分 <br> 15+ : 15+分 |
+| 8827 | Last Team To Score (Baseball) 最后得分球队 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8828 | To Win Series 系列赛胜者 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8829 | Series Games Handicap 系列赛让分 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8830 | Series Total Games 系列赛总场数 | o : 大 (Over) <br> u : 小 (Under) |
+| 8831 | Series Correct Score (Best of 7) 七战四胜系列赛比分 | 4-0 : for 4-0 <br> 4-1 : for 4-1 <br> 4-2 : for 4-2 <br> 4-3 : for 4-3 <br> 3-4 : for 3-4 <br> 2-4 : for 2-4 <br> 1-4 : for 1-4 <br> 0-4 : for 0-4 |
+| 8831 | Series Correct Score (Best of 5) 五战三胜系列赛比分 | 3-0 : for 3-0 <br> 3-1 : for 3-1 <br> 3-2 : for 3-2 <br> 2-3 : for 2-3 <br> 1-3 : for 1-3 <br> 0-3 : for 0-3 |
+| 8832 | Series Leader After Game 3 第三场后领先球队 | h : 主队 (Home) <br> a : 客队 (Away) |
+| 8833 | Series Leader After Game 4 第四场后领先球队 | h : 主队 (Home) <br> a : 客队 (Away) <br> d : 平局 (Draw) |
+| 8834 | Series Correct Score After Game 3 第三场后系列赛比分 | 2-1 : for 2-1 <br> 3-0 : for 3-0 <br> 0-3 : for 0-3 <br> 1-2 : for 1-2 |
+| 8835 | Series Correct Score After Game 4 第四场后系列赛比分 | 3-1 : for 3-1 <br> 4-0 : for 4-0 <br> 2-2 : for 2-2 <br> 0-4 : for 0-4 <br> 1-3 : for 1-3 |
 | 9001 | Map X Moneyline <br>地图 X 胜负盘| h : home (主队) <br>a : away (客队)|
 | 9002 | Map X Total Kills Handicap <br>地图 X 击杀总数  – 让分盘|h : home (主队) <br>a : away (客队)|
 | 9003 | Map X Total Kills Over/Under <br>地图 X 击杀总数 – 大小 盘|o : over ( 大 ) <br>u : under (小)|
