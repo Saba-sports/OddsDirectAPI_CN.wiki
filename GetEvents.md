@@ -114,7 +114,7 @@ Authorization: Bearer {JWT token}
 |tableTennisInfo|TableTennisInfo|桌球相关信息|No|—|
 |badmintonInfo|BadmintonInfo|羽球相关信息|No|—|
 |kabaddiInfo|KabaddiInfo|卡巴迪相关信息|No|—|
-|cricketInfo|CricketInfo|卡巴迪相关信息|No|—|
+|cricketInfo|CricketInfo|板球相关信息|No|—|
 |leagueGroupingSort|string|联赛群组排序|No|-|
 |leagueGroupingName|string|联赛群组名称|No|-|
 |leagueGroupingId|string|联赛群组编号|No|-|
