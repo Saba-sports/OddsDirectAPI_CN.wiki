@@ -490,7 +490,7 @@ Authorization: Bearer {JWT token}
 | Name | Format | Description | Queryable | Query Example |
 |------|--------|-------------|-----------|----------------|
 | latestliveperiod | int | 当前进行的节数 | No | — |
-| hidelivescore | int | 隐藏实时比分<br/>0=显示 1=隐藏 | No | — |
+| hidelivescore | int | 隐藏实时比分<br/>0=显示 1=隐藏 <br/>2=隐藏over/ball，只显示runs/wicket<br/>3=隐藏ball，只显示runs/wicket/over| No | — |
 | battinggroupnumber | int | 谁先攻<br/>1=主队 2=客队 | No | — |
 | turn | int | 回合<br/>0=无发球方 1=主队 2=客队 | No | — |
 | firstinnshomeruns | int | 第一局主队得分 | No | — |
