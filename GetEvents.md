@@ -487,66 +487,66 @@ Authorization: Bearer {JWT token}
   "hidePhase2Info": int
 }
 ```
-| Name | Format | Description | Queryable | Query Example |
-|------|--------|-------------|-----------|----------------|
-| latestliveperiod | int | 当前进行的节数 | No | — |
-| hidelivescore | int | 隐藏实时比分<br/>0=显示 1=隐藏 <br/>2=隐藏over/ball，只显示runs/wicket<br/>3=隐藏ball，只显示runs/wicket/over| No | — |
-| battinggroupnumber | int | 谁先攻<br/>1=主队 2=客队 | No | — |
-| turn | int | 回合<br/>0=无发球方 1=主队 2=客队 | No | — |
-| firstinnshomeruns | int | 第一局主队得分 | No | — |
-| secondinnshomeruns | int | 第二局主队得分 | No | — |
-| firstinnshomewicket | int | 第一局主队出局数 | No | — |
-| secondinnshomewicket | int | 第二局主队出局数 | No | — |
-| superoverhomeruns | int | 超级轮（加赛）主队得分 | No | — |
-| superoverhomewicket | int | 超级轮（加赛）主队出局数 | No | — |
-| firstinnsawayruns | int | 第一局客队得分 | No | — |
-| secondinnsawayruns | int | 第二局客队得分 | No | — |
-| firstinnsawaywicket | int | 第一局客队出局数 | No | — |
-| secondinnsawaywicket | int | 第二局客队出局数 | No | — |
-| superoverawayruns | int | 超级轮（加赛）客队得分 | No | — |
-| superoverawaywicket | int | 超级轮（加赛）客队出局数 | No | — |
-| currentover | int? | 当前局数 | No | — |
-| currentball | int? | 当前球数 | No | — |
-| lastball1 | string? | 最近第 1 球的得分或状态 | No | — |
-| lastball2 | string? | 最近第 2 球的得分或状态 | No | — |
-| lastball3 | string? | 最近第 3 球的得分或状态 | No | — |
-| lastball4 | string? | 最近第 4 球的得分或状态 | No | — |
-| lastball5 | string? | 最近第 5 球的得分或状态 | No | — |
-| lastball6 | string? | 最近第 6 球的得分或状态 | No | — |
-| lastwicketruns | int | 最近一次出局得分 | No | — |
-| firstinnshome4s | int | 第一局主队四分打数 | No | — |
-| firstinnsaway4s | int | 第一局客队四分打数 | No | — |
-| firstinnshome6s | int | 第一局主队六分打数 | No | — |
-| firstinnsaway6s | int | 第一局客队六分打数 | No | — |
-| secondinnshome4s | int | 第二局主队四分打数 | No | — |
-| secondinnsaway4s | int | 第二局客队四分打数 | No | — |
-| secondinnshome6s | int | 第二局主队六分打数 | No | — |
-| secondinnsaway6s | int | 第二局客队六分打数 | No | — |
-| match4s | int | 全场四分打总数 | No | — |
-| match6s | int | 全场六分打总数 | No | — |
-| batsman1runs | int? | 第一击球手得分 | No | — |
-| batsman2runs | int? | 第二击球手得分 | No | — |
-| batsmanturn | int? | 当前击球手<br/>0=隐藏 1=第一击球手 2=第二击球手 | No | — |
-| batsman1balls | int? | 第一击球手击球数 | No | — |
-| batsman1strikerate | int? | 第一击球手击球成功率 | No | — |
-| batsman1fours | int? | 第一击球手四分打数 | No | — |
-| batsman1sixes | int? | 第一击球手六分打数 | No | — |
-| batsman2balls | int? | 第二击球手击球数 | No | — |
-| batsman2strikerate | int? | 第二击球手击球成功率 | No | — |
-| batsman2fours | int? | 第二击球手四分打数 | No | — |
-| batsman2sixes | int? | 第二击球手六分打数 | No | — |
-| firstinnshomeextra | int | 第一局主队额外得分 | No | — |
-| firstinnsawayextra | int | 第一局客队额外得分 | No | — |
-| secondinnshomeextra | int | 第二局主队额外得分 | No | — |
-| secondinnsawayextra | int | 第二局客队额外得分 | No | — |
-| bowlerteamid | int? | 当前投球队 ID | No | — |
-| bowlerover | int? | 投球手已投局数 | No | — |
-| bowlermaidens | int? | 无失分局数 | No | — |
-| bowlerruns | int? | 投球手失分 | No | — |
-| bowlerwickets | int? | 投球手取得的出局数 | No | — |
-| bowlereconomyrate | int? | 投球手节分率 | No | — |
-| hidebowlerinfo | int | 是否隐藏投球手信息<br/>1=隐藏 0=显示 | No | — |
-| hidephase2info | int | 是否隐藏第二阶段信息<br/>1=隐藏 0=显示<br/>目前未使用 | No | — |
+| Name                   | Format | Description | Queryable | Query Example | Notes |
+|------------------------|--------|-------------|-----------|----------------|-------|
+| latestliveperiod       | int    | 当前进行的节数 | No | — | — |
+| hidelivescore          | int    | 隐藏实时比分<br/>0=显示 1=隐藏 <br/>2=隐藏over/ball，只显示runs/wicket<br/>3=隐藏ball，只显示runs/wicket/over | No | — | 0=显示<br>1=隐藏（cricketInfo = null，不会返回任何字段）<br>2=隐藏over/ball，仅显示得分/出局数（隐藏currentOver、currentBall、lastBall1~6、batsman1Balls、batsman2Balls、bowlerOver）<br>3=隐藏ball，仅显示得分/出局数/局数（隐藏currentBall、lastBall1~6、batsman1Balls、batsman2Balls） |
+| battinggroupnumber     | int    | 谁先攻<br/>1=主队 2=客队 | No | — | 1=主队；2=客队 |
+| turn                   | int    | 回合<br/>0=无发球方 1=主队 2=客队 | No | — | 0=无发球方；1=主队；2=客队 |
+| firstinnshomeruns      | int    | 第一局主队得分 | No | — | — |
+| secondinnshomeruns     | int    | 第二局主队得分 | No | — | — |
+| firstinnshomewicket    | int    | 第一局主队出局数 | No | — | — |
+| secondinnshomewicket   | int    | 第二局主队出局数 | No | — | — |
+| superoverhomeruns      | int    | 超级轮（加赛）主队得分 | No | — | — |
+| superoverhomewicket    | int    | 超级轮（加赛）主队出局数 | No | — | — |
+| firstinnsawayruns      | int    | 第一局客队得分 | No | — | — |
+| secondinnsawayruns     | int    | 第二局客队得分 | No | — | — |
+| firstinnsawaywicket    | int    | 第一局客队出局数 | No | — | — |
+| secondinnsawaywicket   | int    | 第二局客队出局数 | No | — | — |
+| superoverawayruns      | int    | 超级轮（加赛）客队得分 | No | — | — |
+| superoverawaywicket    | int    | 超级轮（加赛）客队出局数 | No | — | — |
+| currentover            | int?   | 当前局数 | No | — | — |
+| currentball            | int?   | 当前球数 | No | — | — |
+| lastball1              | string?| 最近第 1 球的得分或状态 | No | — | — |
+| lastball2              | string?| 最近第 2 球的得分或状态 | No | — | — |
+| lastball3              | string?| 最近第 3 球的得分或状态 | No | — | — |
+| lastball4              | string?| 最近第 4 球的得分或状态 | No | — | — |
+| lastball5              | string?| 最近第 5 球的得分或状态 | No | — | — |
+| lastball6              | string?| 最近第 6 球的得分或状态 | No | — | — |
+| lastwicketruns         | int    | 最近一次出局得分 | No | — | — |
+| firstinnshome4s        | int    | 第一局主队四分打数 | No | — | — |
+| firstinnsaway4s        | int    | 第一局客队四分打数 | No | — | — |
+| firstinnshome6s        | int    | 第一局主队六分打数 | No | — | — |
+| firstinnsaway6s        | int    | 第一局客队六分打数 | No | — | — |
+| secondinnshome4s       | int    | 第二局主队四分打数 | No | — | — |
+| secondinnsaway4s       | int    | 第二局客队四分打数 | No | — | — |
+| secondinnshome6s       | int    | 第二局主队六分打数 | No | — | — |
+| secondinnsaway6s       | int    | 第二局客队六分打数 | No | — | — |
+| match4s                | int    | 全场四分打总数 | No | — | — |
+| match6s                | int    | 全场六分打总数 | No | — | — |
+| batsman1runs           | int?   | 第一击球手得分 | No | — | — |
+| batsman2runs           | int?   | 第二击球手得分 | No | — | — |
+| batsmanturn            | int?   | 当前击球手<br/>0=隐藏 1=第一击球手 2=第二击球手 | No | — | 0=隐藏（如果为0，不显示字段：batsman1Runs、batsman2Runs、batsmanturn、batsman1Balls、batsman1StrikeRate、batsman1Fours、batsman1Sixes、batsman2Balls、batsman2StrikeRate、batsman2Fours、batsman2Sixes）<br>1=第一击球手；2=第二击球手 |
+| batsman1balls          | int?   | 第一击球手击球数 | No | — | — |
+| batsman1strikerate     | int?   | 第一击球手击球成功率 | No | — | — |
+| batsman1fours          | int?   | 第一击球手四分打数 | No | — | — |
+| batsman1sixes          | int?   | 第一击球手六分打数 | No | — | — |
+| batsman2balls          | int?   | 第二击球手击球数 | No | — | — |
+| batsman2strikerate     | int?   | 第二击球手击球成功率 | No | — | — |
+| batsman2fours          | int?   | 第二击球手四分打数 | No | — | — |
+| batsman2sixes          | int?   | 第二击球手六分打数 | No | — | — |
+| firstinnshomeextra     | int    | 第一局主队额外得分 | No | — | — |
+| firstinnsawayextra     | int    | 第一局客队额外得分 | No | — | — |
+| secondinnshomeextra    | int    | 第二局主队额外得分 | No | — | — |
+| secondinnsawayextra    | int    | 第二局客队额外得分 | No | — | — |
+| bowlerteamid           | int?   | 当前投球队 ID | No | — | — |
+| bowlerover             | int?   | 投球手已投局数 | No | — | — |
+| bowlermaidens          | int?   | 无失分局数 | No | — | — |
+| bowlerruns             | int?   | 投球手失分 | No | — | — |
+| bowlerwickets          | int?   | 投球手取得的出局数 | No | — | — |
+| bowlereconomyrate      | int?   | 投球手节分率 | No | — | — |
+| hidebowlerinfo         | int    | 是否隐藏投球手信息<br/>1=隐藏 0=显示 | No | — | 0=显示；1=隐藏（隐藏字段：bowlerTeamId、bowlerOver、bowlerMaidens、bowlerRuns、bowlerWickets、bowlerEconomyRate） |
+| hidephase2info         | int    | 是否隐藏第二阶段信息<br/>1=隐藏 0=显示<br/>目前未使用 | No | — | 目前未使用 |
 
 ### **Market**
 盘口相关信息请参阅[GetMarkets]( /Saba-sports/OddsDirectAPI_CN/wiki/GetMarkets)
