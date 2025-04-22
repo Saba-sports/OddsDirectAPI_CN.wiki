@@ -490,7 +490,7 @@ Authorization: Bearer {JWT token}
 | Name                   | Format | Description | Queryable | Query Example | Notes |
 |------------------------|--------|-------------|-----------|----------------|-------|
 | latestliveperiod       | int    | 当前进行的节数 | No | — | — |
-| hidelivescore          | int    | 隐藏实时比分<br/>0=显示 1=隐藏 <br/>2=隐藏over/ball，只显示runs/wicket<br/>3=隐藏ball，只显示runs/wicket/over | No | — | 0=显示<br>1=隐藏（cricketInfo = null，不会返回任何字段）<br>2=隐藏over/ball，仅显示得分/出局数（隐藏currentOver、currentBall、lastBall1~6、batsman1Balls、batsman2Balls、bowlerOver）<br>3=隐藏ball，仅显示得分/出局数/局数（隐藏currentBall、lastBall1~6、batsman1Balls、batsman2Balls） |
+| hidelivescore          | int    | 隐藏实时比分<br/>0=显示 1=隐藏 <br/>2=隐藏over/ball，只显示runs/wicket<br/>3=隐藏ball，只显示runs/wicket/over | No | — | 0=显示<br>1=隐藏（cricketInfo = null，不会返回任何字段）<br>2=隐藏over/ball，仅显示得分/出局数（隐藏currentOver、currentBall、lastBall1、lastBall2、lastBall3、lastBall4、lastBall5、lastBall6、batsman1Balls、batsman2Balls、bowlerOver）<br>3=隐藏ball，仅显示得分/出局数/局数（隐藏currentBall、lastBall1、lastBall2、lastBall3、lastBall4、lastBall5、lastBall6、batsman1Balls、batsman2Balls） |
 | battinggroupnumber     | int    | 谁先攻<br/>1=主队 2=客队 | No | — | 1=主队；2=客队 |
 | turn                   | int    | 回合<br/>0=无发球方 1=主队 2=客队 | No | — | 0=无发球方；1=主队；2=客队 |
 | firstinnshomeruns      | int    | 第一局主队得分 | No | — | — |
