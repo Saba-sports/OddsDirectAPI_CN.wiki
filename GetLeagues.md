@@ -35,7 +35,8 @@ Authorization: Bearer {JWT token}
     "sportName": string,
     "liveGameCount": int,
     "gameCount": int,
-    "isParlay": bool
+    "isParlay": bool,
+    "leagueIconUrl": string
 } 
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -47,3 +48,4 @@ Authorization: Bearer {JWT token}
 | liveGameCount|int|该联赛的滚球赛事数量|No|—|
 | gameCount | int | 该联赛的非滚球赛事数量 | No | —|
 | isParlay | bool | 是否为串关赛事 | Yes | $filter=isparlay eq true|
+| leagueIconUrl| string | 联赛图示的 URL | Yes | $filter=leagueIconUrl eq 'https://cmbi.licimg.com/LeagueImg/league_flag.png'|
