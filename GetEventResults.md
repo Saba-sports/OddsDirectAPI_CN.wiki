@@ -30,13 +30,16 @@ Authorization: Bearer {JWT token}
             "eSportGroup": int?, 
             "gameSession": int, 
             "isTest": bool, 
+            "leagueIconUrl": string,
             "events": [ 
                 { 
                     "eventId": int, 
                     "homeId": int, 
                     "homeName": string, 
+                    "homeIconUrl": string,
                     "awayId": int, 
                     "awayName": string, 
+                    "awayIconUrl": string,
                     "htHomeScore": string, 
                     "htAwayScore": string, 
                     "homeScore": string, 
@@ -126,6 +129,7 @@ Authorization: Bearer {JWT token}
 |eSportGroup|int?|电子竞技群组<br>联赛信息<br/>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others |No| — |
 |gameSession|int|赛事比赛有多少节|No| — |
 |isTest|bool|是否为测试赛事|No| — |
+|leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br>{domain}/LeagueImg/league_flag.png<br>domain请用leagueIconUrl返回的domain取代|No|-|
 |events|Object Array|赛事赛果信息列表|No| — |
 
 #### Events Object
@@ -134,8 +138,10 @@ Authorization: Bearer {JWT token}
 |eventId|int|赛事ID|Yes| $filter=eventid eq 38255274 |
 |homeId|int|主队ID|Yes| $filter=homeId eq 17892 |
 |homeName|string|主队名称|Yes| $filter=contains(homename,'Field') |
+|homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 |awayId|int|客队ID|Yes| $filter=awayid eq 714227 |
 |awayName|string|客队名称|Yes| $filter=contains(awayname,'Lakers') |
+|awayIconUrl|string|客队队徽URL, 如果图片不存在请使用预设客队队徽URL<br>{domain}/TeamImg/team_flag_away.png<br>domain请用homeIconUrl返回的domain取代|No|-|
 |htHomeScore|string|主队半场得分|No| — |
 |htAwayScore|string|客队半场得分|No| — |
 |homeScore|string|主队终场得分|No| — |
