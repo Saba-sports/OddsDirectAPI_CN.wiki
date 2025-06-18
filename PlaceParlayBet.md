@@ -126,6 +126,7 @@ Authorization: Bearer {JWT token}
     {
         "comboPrice": double,
         "comboType": string,
+        "comboTypeName": string,
         "stake": int,
         "betCount": int,
         "maxBet": decimal,
@@ -137,6 +138,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |comboPrice|double|此串关组合之赔率|
 |comboType|string|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
+|comboTypeName|string|串关组合名称含注单张数|
 |stake|int|此串关组合之投注金额|
 |betCount|int|此串关组合总注单数|
 |maxBet|decimal|最大投注限额|
