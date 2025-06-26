@@ -26,13 +26,15 @@ Authorization: Bearer {JWT token}
       "sportType": int,
       "marketId": int,
       "point": decimal,
-      "key": string
+      "key": string,
+      "betType": int
     },
     {
       "sportType": int,
       "marketId": int,
       "point": decimal,
-      "key": string
+      "key": string,
+      "betType": int
     }
   ]
 }
@@ -50,6 +52,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes|盘口ID|
 |point|decimal| 8.2| |球头, 预设为0|
 |key|string|10|Yes|投注类型选项|
+|betType|int| |No|如果有带会先检查key是否正确|
 
 ## **Response**
 ```
