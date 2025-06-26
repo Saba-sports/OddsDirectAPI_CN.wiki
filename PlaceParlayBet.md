@@ -20,14 +20,16 @@ Authorization: Bearer {JWT token}
             "marketid": int,
             "point": decimal,
             "key": string,
-            "price": decimal
+            "price": decimal,
+            "betType": int
         }, 
         {
             "sporttype": int,
             "marketid": int,
             "point": decimal,
             "key": string,
-            "price": decimal
+            "price": decimal,
+            "betType": int
         }],
         "combos": [
         {
@@ -59,6 +61,7 @@ Authorization: Bearer {JWT token}
 |point|decimal|8.2|Yes|球头|
 |key|string|10|Yes|投注类型选项|
 |price|decimal|8.2|Yes|赔率|
+|betType|int| |No|如果有带会先检查key是否正确|
 
 ##### **Combos**
 | Parameter | Format | Length | Mandatory | Description |
