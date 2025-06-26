@@ -14,6 +14,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes|盘口ID |
 |key|string|10|Yes|投注类型选项|
 |oddsType|int| |--|盘口赔率类型<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+|betType|int| |No|如果有带会先检查key是否正确|
 
 
 ## **Response**
