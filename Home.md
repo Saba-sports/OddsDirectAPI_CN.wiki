@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.24
+* 添加 isVirtual 可选参数至 `GetSports`, `GetSports Push`, `GetLeagues`, `GetLeagues Push`
+
 ### v1.23
 * GetPromotion 添加 Odata 额外可选参数 `currency`
 
