@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.25
-* 添加 priceOption = 2 (better odds) 至 `PlaceParlayBet`
+* 修改 priceOption = 1 (better odds) & priceOption = 2 (any odds) 至 `PlaceParlayBet`
 
 ### v1.24
 * 添加 isVirtual 可选参数至 `GetSports`, `GetSports Push`, `GetLeagues`, `GetLeagues Push`
