@@ -751,5 +751,4 @@
 | 13009 | Quarter X Handicap<br> 第 X 轮让球 | h : 主队名称 <br> a : 客队名称|
 | 13010 | Quarter X Home Team Total Over/Under<br> 第 X 轮主队总比分 | o : 大 <br>u : 小|
 | 13011 | Quarter X Away Team Total Over/Under<br> 第 X 轮客队总比分 | o : 大 <br>u : 小|
-
-
+| 13019 | Odd/Even 单双盘 | o : 单 <br>e : 双|
