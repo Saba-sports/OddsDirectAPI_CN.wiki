@@ -68,7 +68,8 @@ Authorization: Bearer {JWT token}
         "parlayInfo": parlayInfo[],
         "resettles": ResettlesInfo[],
         "resourceId": string,
-        "settlementTime": DateTime?
+        "settlementTime": DateTime?,
+        "maxPayOut" : decimal
     }
 ]
 
@@ -124,6 +125,7 @@ Authorization: Bearer {JWT token}
 | resettles       |ResettlesInfo|重新结算信息列表(若有重新结算才会出现信息) |
 | resourceId      |string|投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 | settlementTime  |datetime?|注单结算日期与时间|
+| maxPayOut       |decimal|最高可赢得金额|
 
 #### **parlayInfo**
 ```
