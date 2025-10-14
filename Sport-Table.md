@@ -49,5 +49,5 @@
 | 53 |Chess | 西洋棋 |
 | 55 |Finance | 金融 |
 | 56 |Lotto | 乐透 |
-| 134 |Betby Virtual Basketball | Betby 虚拟篮球
+| 134 |Betby Virtual Basketball | Betby 虚拟篮球 |
 | 99 |Other Sports | 其他 |
