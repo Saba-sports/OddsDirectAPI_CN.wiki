@@ -107,7 +107,22 @@ Authorization: Bearer {JWT token}
                                 "status": string 
                             } 
                         ] 
-                    } 
+                    },
+                    "playerDetails": {
+                        "1302599": {
+                            "points": null,
+                            "assists": null,
+                            "rebounds": null,
+                            "threePtFgMade": "8",
+                            "blocks": null,
+                            "steals": null,
+                            "otherInfo": "1302599,918747",
+                            "playerId": "1302599",
+                            "teamId": "918747",
+                            "playerName": "Player A (Aces)",
+                            "teamName": "Las Vegas Aces (W)"
+                        }
+                    }
                 } 
             ] 
         } 
@@ -159,6 +174,7 @@ Authorization: Bearer {JWT token}
 |eventTime|DateTime|赛事时间 (时区GMT+0)|No| — |
 |soccerDetail| SoccerDetail Array|足球赛果详细信息 |No| — |
 |eSportMapDetail| eSportMapDetail Array|电子竞技赛果详细信息|No| — |
+|playerDetails| playerDetail Dict|球员数据详细信息 |No| - |
 
 ### SessionScores / OverTimeScores
 | Parameter | Format | Description | Queryable |  Query Example |
@@ -213,3 +229,19 @@ Authorization: Bearer {JWT token}
 |homeScore|string|主队得分 |No| — |
 |awayScore|string|客队得分|No| — |
 |status|string|赛事状态 <br>Refund FT(退款(全场)), Refund HT(退款(半场)), Refund(退款), Completed(已完场)|No| — |
+
+### playerDetails
+| 参数 | 格式 | 说明 | 可查询 | 查询示例 |
+| ------ | ------ | ------ | ------ | ------ |
+| playerDetails.{playerId} | 对象 PlayerStats | 单个球员的统计与元数据；键名本身是球员的 ID（如 "1302599"）。 | 否 | — |
+| points | 字符串 \| null（数字字符串） | 用于投注的球员得分数值（例如门槛/目标）。无数据时为 null。 | 否 | — |
+| assists | 字符串 \| null（数字字符串） | 用于投注的球员助攻数值。无数据时为 null。 | 否 | — |
+| rebounds | 字符串 \| null（数字字符串） | 用于投注的球员篮板数值。无数据时为 null。 | 否 | — |
+| threePtFgMade | 字符串 \| null（数字字符串） | 用于投注的球员三分命中数。无数据时为 null。 | 否 | — |
+| blocks | 字符串 \| null（数字字符串） | 用于投注的球员盖帽数值。无数据时为 null。 | 否 | — |
+| steals | 字符串 \| null（数字字符串） | 用于投注的球员抢断数值。无数据时为 null。 | 否 | — |
+| otherInfo | 字符串 "playerId,teamId" | 将 playerId 与 teamId 以逗号拼接的辅助信息（如 "1302599,918747"）。 | 否 | — |
+| playerId | 字符串 | 球员唯一标识符（如 "1302599"）。 | 否 | — |
+| teamId | 字符串 | 球队唯一标识符（如 "918747"）。 | 否 | — |
+| playerName | 字符串 | 球员显示名称，通常括号中包含球队简称（如 "Player A (Aces)"）。 | 否 | — |
+| teamName | 字符串 | 球队显示名称（如 "Las Vegas Aces (W)"；(W) 可能表示女子队）。 | 否 | — |
