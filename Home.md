@@ -11,6 +11,9 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.26
+* 支持篮球球员投注类型 653～688
+
 ### v1.25
 * 修改 priceOption = 1 (better odds) & priceOption = 2 (any odds) 至 `PlaceParlayBet`
 
