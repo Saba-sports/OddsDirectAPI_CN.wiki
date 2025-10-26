@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.26
-* 支持篮球球员投注类型 653～688
+* 支持篮球球员投注类型 653～688 & `GetEventResults` 添加 `playerDetails`
 
 ### v1.25
 * 修改 priceOption = 1 (better odds) & priceOption = 2 (any odds) 至 `PlaceParlayBet`
