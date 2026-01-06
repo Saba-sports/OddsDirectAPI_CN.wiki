@@ -50,6 +50,7 @@ Authorization: Bearer {JWT token}
 	"isLive": bool,
 	"isParlay": bool,
 	"isCashout": bool,
+    "supportBetBuilderPlus": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
 	"marketCount": int,
@@ -95,6 +96,7 @@ Authorization: Bearer {JWT token}
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
 |isCashout|bool|赛事是否支持实时兑现|Yes|$filter=iscashout eq true|
+|supportBetBuilderPlus|bool|该赛事是否支持灵活串关|Yes|$filter=supportBetBuilderPlus eq true|
 |isVirtualEvent|bool|是否为虚拟赛事|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|是否有滚球盘口|No|—|
 |marketCount|int|该赛事的所有盘口数量|No|—|
