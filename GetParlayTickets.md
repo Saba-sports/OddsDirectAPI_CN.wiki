@@ -35,7 +35,8 @@ Authorization: Bearer {JWT token}
       "point": decimal,
       "key": string,
       "betType": int
-    }
+    },
+   "IsBetBuilderPlus": bool
   ]
 }
 ```
@@ -44,6 +45,7 @@ Authorization: Bearer {JWT token}
 |---------------|------------------------|-----------| ------ |
 | language      | string                 | --        |指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 | parlayTickets | ParlayTicketInfo Array | Yes       |串关注单相关信息|
+|IsBetBuilderPlus|bool|Yes| 是否为灵活串关    |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
@@ -107,7 +109,26 @@ Authorization: Bearer {JWT token}
             "liveHomeScore": int,
             "liveAwayScore": int
         }
-    ]
+    ],
+    "betBuilderPlusInfos": [
+        {
+            "marketIds": int[],
+            "price": decimal,
+            "eventId": int
+        }
+    ],
+    "greyOutRules": {
+        "{eventId}": [
+            {
+                "eventId": int,
+                "betType": int,
+                "key": string,
+                "pointRangeType": string,
+                "pointRangeValue": decimal?,
+                "ruleType": string
+            }
+        ]
+    }
 }
 ```
 | Parameter | Format | Description |
@@ -149,3 +170,24 @@ Authorization: Bearer {JWT token}
 |marketId|int|盘口ID|
 |minOdds|decimal|赔率最小限制|
 
+#### **BetBuilderPlusInfo**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|marketIds|int[]|指定此 灵活串关 组中包含的市场（Market）ID|
+|price|decimal|指定 灵活串关 组计算后的价格（赔率）|
+|eventId|int|指定赛事的标识符|
+
+#### **GreyOutRules**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId|GreyOutRule Array|指定该赛事（Event）下的灰显规则数组|
+
+#### **GreyOutRule**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId|int|指定赛事的标识符|
+|betType|int|指定投注类型|
+|key|int|指定选择项（Selection）的键值。|
+|pointRangeType|string|指定该规则的分数范围类型，例如：大于（greater than）、大于或等于（greater than or equal）|
+|pointRangeValue|decimal?|指定该规则的分数范围数值；当 pointRangeType 为 None 时为 null|
+|ruleType|string|指定灰显规则的类型/说明|
