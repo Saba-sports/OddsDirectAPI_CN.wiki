@@ -36,13 +36,23 @@ Authorization: Bearer {JWT token}
             "combotype": string,
             "stake": int
         }],
-        "language": string
+        "language": string,
+        "BetBuilderPlusInfos": [
+        {
+            "marketIds": int[],
+            "price": decimal,
+            "eventId": int
+        }
+        ]
+    },
+    "isBetBuilderPlus": bool
     }
 }
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |betInfo|BetInfo|Yes|下注相关信息|
+|isBetBuilderPlus|bool|Yes|是否为灵活串关|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description |
@@ -52,6 +62,7 @@ Authorization: Bearer {JWT token}
 |tickets|Tickets Array| |Yes|注单相关信息|
 |combos|Combos Array| |Yes|串关赛事相关信息|
 |language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
+|BetBuilderPlusInfos|BetBuilderPlusInfo Array| |--| 指定 灵活串关 信息数组（当 isBetBuilderPlus = true 时）  
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
@@ -68,6 +79,13 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |comboType|string| |Yes|串关组合，请参考[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)|
 |stake|int| |Yes|下注金额|
+
+##### **BetBuilderPlusInfo**
+| Parameter | Format | Length |Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|marketIds|int[]| |Yes|指定该 灵活串关 组合中包含的 market id 列表|
+|price|decimal| |Yes|指定该 B灵活串关 组合的投注金额（stake）|
+|eventId|decimal| |Yes|指定赛事（event）的标识|
 
 ## **Response**
 ```
