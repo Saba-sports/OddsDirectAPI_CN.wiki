@@ -8,8 +8,8 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|VendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
-|transId|long|50|Yes|Specifies the transaction number of saba system.|
+|VendorTransId|string|50|Yes|指定厂商的交易编号。|
+|transId|long|50|Yes|指定 SABA 系统的交易编号。|
 
 ## **Response**
 ```
@@ -39,26 +39,26 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|transId|long|Specifies the transaction number of saba system.|
-|sysTransId|long|Specifies the transaction number of system parlay.|
-|luckyTransId|decimal|Specifies the transaction number of lucky parlay.|
-|totalStake|decimal|Specifies the total amount of stake.|
-|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknown (need to call **/CheckPlaceBet** to confirm the status)|
-|parlayTicketsInfo|ParlayTicketInfo Array|Specifies an array of parlay ticket information.|
-|singleTicketsInfo|SingleTicketInfo Array|Specifies an array of single ticket information.|
+|transId|long|指定 SABA 系统的交易编号。|
+|sysTransId|long|指定系统串关的交易编号。|
+|luckyTransId|decimal|指定 Lucky 串关的交易编号。|
+|totalStake|decimal|指定总投注金额。|
+|betStatus|short|指定投注状态。0：成功；1：失败；2：未知|
+|parlayTicketsInfo|ParlayTicketInfo Array|指定串关票据信息数组。|
+|singleTicketsInfo|SingleTicketInfo Array|指定单注票据信息数组。|
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|parlayId|long|Specifies the parlay ticket id.|
-|ticketStatus|string|Specifies the ticket status won/lose/void/running/draw/reject/refund/waiting/null|
-|betPrice|decimal|Specifies the odds price of betting.|
-|currentPrice|decimal|Specifies the current price of betting.|
+|parlayId|long|指定串关票据 ID。
+|ticketStatus|string|指定票据状态：won/lose/void/running/draw/reject/refund/waiting/null|
+|betPrice|decimal|指定投注时的赔率（下注赔率）。|
+|currentPrice|decimal|指定当前赔率。|
 
 #### **SingleTicketInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|parlayId|long|Specifies the parlay ticket id.|
-|ticketStatus|string|Specifies the ticket status won/lose/void/running/draw/reject/refund/waiting/null|
-|betPrice|decimal|Specifies the odds price of betting.|
-|currentPrice|decimal|Specifies the current price of betting.|
+|parlayId|long|指定串关票据 ID。|
+|ticketStatus|string|指定票据状态：won/lose/void/running/draw/reject/refund/waiting/null|
+|betPrice|decimal|指定投注时的赔率（下注赔率）。|
+|currentPrice|decimal|指定当前赔率。|
