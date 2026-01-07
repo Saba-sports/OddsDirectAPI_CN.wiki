@@ -52,7 +52,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |betInfo|BetInfo|Yes|下注相关信息|
-|isBetBuilderPlus|bool|Yes|是否为灵活串关|
+|isBetBuilderPlus|bool|No|是否为灵活串关|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description |
