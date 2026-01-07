@@ -45,7 +45,7 @@ Authorization: Bearer {JWT token}
 |---------------|------------------------|-----------| ------ |
 | language      | string                 | --        |指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 | parlayTickets | ParlayTicketInfo Array | Yes       |串关注单相关信息|
-|IsBetBuilderPlus|bool|Yes| 是否为灵活串关    |
+|IsBetBuilderPlus|bool|No| 是否为灵活串关    |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
