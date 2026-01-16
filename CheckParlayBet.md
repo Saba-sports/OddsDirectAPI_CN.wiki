@@ -9,7 +9,6 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |VendorTransId|string|50|Yes|指定厂商的交易编号。|
-|transId|long|50|Yes|指定 SABA 系统的交易编号。|
 
 ## **Response**
 ```
