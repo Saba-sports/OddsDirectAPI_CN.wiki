@@ -2,7 +2,7 @@ This API is to get the parlay transaction information by vendor transaction ID a
 
 ## **Request**
 ```http request
-POST /betting/{version}/CheckParlayBet?VendorTransId=yes_0106&transId=476959837670866948
+POST /betting/{version}/CheckParlayBet?VendorTransId=yes_0106
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
