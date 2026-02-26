@@ -20,6 +20,10 @@ Authorization: Bearer {JWT token}
 ```
 [
     {
+        "legWinLose": {
+            "<matchId_1>": string,
+            "<matchId_2>": string
+        },
         "transId": long,
         "memberId": string,
         "operatorId": string,
@@ -76,6 +80,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter       | Format | Description |
 |-----------------| ------ | ------ |
+| legWinLose      | object<string, string> | BetBuilder+ 各别子票的 ticket status ( BetBuilder+ 才会显示该栏位) |
 | transId         |long|注单号码|
 | memberId        |string|厂商会员标识符|
 | operatorId      |string|厂商账号|
