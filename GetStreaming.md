@@ -32,3 +32,9 @@ Authorization: Bearer {JWT token}
 |streamingUrlNonCN|string?|.m3u8 格式视频链结(用于非中国观看者)|No|—|
 |streamingUrlStreamer|string?|主播串流视频链结|No|—|
 
+## streamingUrlH5 嵌入方式
+
+请在加载 Video Player 的同一页面中嵌入以下代码：
+```
+<script src="https://gls.liveplugins.com/embed.js" data-site-id="gls"></script>
+```
