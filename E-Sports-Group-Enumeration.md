@@ -59,7 +59,6 @@
 | 115     | 使命召唤手游                 |
 | 116     | 绝地求生手游                 |
 | 121     | Free Fire – 我要活下去       |
-| 149     | TESTING TRAINNING 12/04/2021 |
 | 150     | Apex 英雄                    |
 | 151     | SABA E-Sports PinGoal        |
 | 152     | 世纪帝国                     |
