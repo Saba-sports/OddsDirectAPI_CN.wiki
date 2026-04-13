@@ -1,6 +1,5 @@
 | GroupID | GroupName                    |
 |---------|------------------------------|
-| 0       | None                         |
 | 1       | Major League                 |
 | 2       | Minor League 1               |
 | 3       | Minor League 2               |
@@ -51,7 +50,6 @@
 | 96      | King of Glory Tier 3         |
 | 97      | King of Glory Tier 4         |
 | 98      | King of Glory Tier 5         |
-| 99      | Testing League Group         |
 | 109     | 穿越火线                     |
 | 111     | 英雄联盟：激斗峡谷           |
 | 112     | 英雄联盟 – 主播              |
