@@ -1,17 +1,17 @@
 | GroupID | GroupName                    |
 |---------|------------------------------|
-| 1       | Major League                 |
-| 2       | Minor League 1               |
-| 3       | Minor League 2               |
-| 4       | Minor League 3               |
-| 5       | Minor League 4               |
+| 1       | 主要联赛                      |
+| 2       | 次级联赛 1                    |
+| 3       | 次级联赛 2                    |
+| 4       | 次级联赛 3                    |
+| 5       | 次级联赛 4                    |
 | 6       | 其他                         |
 | 16      | 传说对决                     |
-| 17      | Artifact                     |
+| 17      | 石器牌                       |
 | 18      | 使命召唤                     |
 | 19      | 反恐精英                     |
 | 20      | 刀塔 2                       |
-| 21      | FIFA                         |
+| 21      | 国际足盟大赛                  |
 | 22      | 炉石传说                     |
 | 23      | 风暴英雄                     |
 | 24      | 王者荣耀                     |
@@ -34,22 +34,22 @@
 | 42      | Virtual                      |
 | 72      | Virtual Gamer                |
 | 76      | 无畏契约                     |
-| 83      | CSGO Tier 2                  |
-| 84      | CSGO Tier 3                  |
-| 85      | CSGO Tier 4                  |
-| 86      | CSGO Tier 5                  |
-| 87      | Dota 2 Tier 2                |
-| 88      | Dota 2 Tier 3                |
-| 89      | Dota 2 Tier 4                |
-| 90      | League Of Legends Tier 2     |
-| 91      | League Of Legends Tier 3     |
-| 92      | League Of Legends Tier 4     |
-| 93      | Dota 2 Tier 5                |
-| 94      | League Of Legends Tier 5     |
-| 95      | King of Glory Tier 2         |
-| 96      | King of Glory Tier 3         |
-| 97      | King of Glory Tier 4         |
-| 98      | King of Glory Tier 5         |
+| 83      | 反恐精英 Tier 2                  |
+| 84      | 反恐精英 Tier 3                  |
+| 85      | 反恐精英 Tier 4                  |
+| 86      | 反恐精英 Tier 5                  |
+| 87      | 刀塔 2 Tier 2                |
+| 88      | 刀塔 2 Tier 3                |
+| 89      | 刀塔 2 Tier 4                |
+| 90      | 英雄联盟 Tier 2     |
+| 91      | 英雄联盟 Tier 3     |
+| 92      | 英雄联盟 Tier 4     |
+| 93      | 刀塔 2 Tier 5                |
+| 94      | 英雄联盟 Tier 5     |
+| 95      | 王者荣耀 Tier 2         |
+| 96      | 王者荣耀 Tier 3         |
+| 97      | 王者荣耀 Tier 4         |
+| 98      | 王者荣耀 Tier 5         |
 | 109     | 穿越火线                     |
 | 111     | 英雄联盟：激斗峡谷           |
 | 112     | 英雄联盟 – 主播              |
