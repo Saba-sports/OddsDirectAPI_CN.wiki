@@ -115,18 +115,6 @@
 | 225 |	Next 1 minute set piece	<br>下一分钟定位球 |1 : no (否)<br> 44 : yes (是)|
 | 226 | Which combination will happen first in next 1 min <br>下一分钟首先会发生哪个组合| 26 : goal / free kick / goal kick (进球/ 任意球/ 龙门球) <br>36 : corner / throw in (角球 / 界外球) <br>1 : none (无)|
 | 227 |	Which combination will happen first in next 5 mins <br>下五分钟首先会发生哪个组合 | 194 : goal / booking / penalty (进球 / 罚牌 / 点球) <br>4 : corner (角球) <br>1 : none (无) |
-| 319 | Goalscorer - Anytime | 01~40 : 球员名称 |
-| 320 | x-th Goalscorer |  x : 01-08 <br> 01~40 : 球员名称 |
-| 321 | Home Team x-th Goalscorer | x : 01-08 <br> 01~30 : 球员名称 |
-| 322 | Away Team x-th Goalscorer | x : 01-08 <br> 01~30 : 球员名称 |
-| 323 | Score And Team Win | 01~40 : 球员名称 |
-| 324 | Score And Team Draw | 01~40 : 球员名称 |
-| 325 | Score And Team Lose | 01~40 : 球员名称 |
-| 329 | Player To Score 2+ | 01~40 : 球员名称 |
-| 334 | Player To Score Exactly x | x : 01-03 <br> 01~40 : 球员名称 |
-| 335 | Anytime Card | 01~60 : 球员名称 |
-| 336 | First Card | 01~60 : 球员名称 |
-| 337 | Red Card | 01~60 : 球员名称 |
 | 376 | Penalty Shootout Combo (First 10) <br>点球决战-结果组合（前十）| hg : 主队进球<br>hm : 主队没进<br>ag : 客队进球 <br>am : 客队没进|
 | 381 | Away Penalty Shootout – Round X <br>客队点球决胜 – 第 X 轮	|s : 进 球 <br>m : 没进 |
 | 382 | Home Penalty Shootout – Round X <br>主队点球决胜 – 第 X 轮| s : 进 球 <br>m : 没进|
