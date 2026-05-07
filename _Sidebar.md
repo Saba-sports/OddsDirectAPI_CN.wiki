@@ -150,3 +150,4 @@
 - [Event Time Parameter Enumeration (赛事时间参数对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Event-Market-Status-Description)
 - [Main Bet Type(赛事投注类型对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/MainBetType)
+- [Child Match Type(子赛事类型)](/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)
