@@ -92,8 +92,8 @@ Authorization: Bearer {JWT token}
 |globalShowTime|DateTime|开赛时间 (时区**GMT+0**)|No|—|
 |countryCode|string|联赛国别代码|No|—|
 |gameSession|int|赛事比赛有多少节|No|—|
-|parentId|int|子賽事類型|No|—|
-|childMatchType|int|该赛事的母赛事ID|No|—|
+|parentId|int|该赛事的母赛事ID|No|—|
+|childMatchType|int|子賽事類型|No|—|
 |isTest|bool|是否为测试赛事|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
