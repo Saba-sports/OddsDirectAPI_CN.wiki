@@ -11,6 +11,12 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.28
+* `GetEventResults` 添加 `baseballHits`
+
+### v1.27
+* `GetEvents` & `GetMarkets` 添加 `supportBetBuilderPlus`
+
 ### v1.26
 * 支持篮球球员投注类型 653～688 & `GetEventResults` 添加 `playerDetails`
 
