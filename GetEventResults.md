@@ -122,6 +122,11 @@ Authorization: Bearer {JWT token}
                             "playerName": "Player A (Aces)",
                             "teamName": "Las Vegas Aces (W)"
                         }
+                    },
+                    "baseballHits": {
+                        "homeScore": string, 
+                        "awayScore": string,
+                        "isRefund": bool
                     }
                 } 
             ] 
@@ -175,8 +180,9 @@ Authorization: Bearer {JWT token}
 |soccerDetail| SoccerDetail Array|足球赛果详细信息 |No| — |
 |eSportMapDetail| eSportMapDetail Array|电子竞技赛果详细信息|No| — |
 |playerDetails| playerDetail Dict|球员数据详细信息 |No| - |
+|baseballHits|Object|棒球安打信息|No| - |
 
-### SessionScores / OverTimeScores
+### SessionScores / OverTimeScores / BaseballHits
 | Parameter | Format | Description | Queryable |  Query Example |
 | ------ | ------ | ------ | ------ | ------ |  
 |homeScore|string| 主队各节的得分|No| — |
