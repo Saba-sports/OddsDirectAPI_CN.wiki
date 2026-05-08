@@ -146,7 +146,7 @@ Authorization: Bearer {JWT token}
 |leagueId |int|联赛ID|Yes|$filter=leagueid eq 56038 |
 |leagueName |string|联赛名称|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE' or $filter=contains(leaguename,'NBA') |
 |countryCode|string|联赛国别代码|No| — |
-|eSportGroup|int?|电子竞技群组<br>联赛信息<br/> |No| — |
+|eSportGroup|int?|电子竞技群组<br>联赛信息<br/> [eSportGroup](#eSportGroup) |No| — |
 |gameSession|int|赛事比赛有多少节|No| — |
 |isTest|bool|是否为测试赛事|No| — |
 |leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br>{domain}/LeagueImg/league_flag.png<br>domain请用leagueIconUrl返回的domain取代|No|-|
