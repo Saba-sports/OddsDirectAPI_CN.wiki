@@ -146,7 +146,7 @@
 - [Currency Table (币别对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Currency-Table)
 - [Parlay Combo Enumeration (串关组合列表)](/Saba-sports/OddsDirectAPI_CN/wiki/Parlay-Combo-Enumeration)
 - [BetType Selection Information (投注类型与选项)](/Saba-sports/OddsDirectAPI_CN/wiki/BetType-Selection-Information)
-- [E-Sports Group Enumeration (电子竞技群组列表)](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)
+- [E-Sports Group Enumeration (电子竞技群组列表)](/Saba-sports/OddsDirectAPI_CN/wiki/E%E2%80%90Sports%E2%80%90Group%E2%80%90Enumeration)
 - [Event Time Parameter Enumeration (赛事时间参数对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information(赛事盘口状态对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/Event-Market-Status-Description)
 - [Main Bet Type(赛事投注类型对照表)](/Saba-sports/OddsDirectAPI_CN/wiki/MainBetType)
