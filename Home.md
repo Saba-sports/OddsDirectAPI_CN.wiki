@@ -11,7 +11,7 @@
 
 <details open><summary>v1 版本</summary>
 
-### v1.28
+### v1.29
 * `GetEvents` 的 'gameStatus' 添加新的 status HPEN (主隊點球) 和 APEN (客隊點球)
 
 ### v1.28
