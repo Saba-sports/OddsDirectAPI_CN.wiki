@@ -172,7 +172,7 @@ Authorization: Bearer {JWT token}
 |isClosed|bool|赛事是否关闭|No|—|
 |inJuryTime|byte|伤停时间|No|—|
 |delayLive|bool|赛事是否延迟|No|—|
-|gameStatus|byte|球赛状态<br>1=PRC(有可能被判红牌) <br>2=PPen(有可能被判点球) <br>3=VAR(视频助理裁判) <br>4=Penalty(点球) <br>5=Injury(球员受伤) <br>6=Sudden Death(骤死赛) |No|—|
+|gameStatus|byte|球赛状态<br>1=PRC(有可能被判红牌) <br>2=PPen(有可能被判点球) <br>3=VAR(视频助理裁判) <br>4=Penalty(点球) <br>5=Injury(球员受伤) <br>6=Sudden Death(骤死赛) <br>7=HPEN(主队点球) <br>8=APEN(客队点球) |No|—|
 |inPlayTime|string|目前赛事时间|No|适用足球(1)/篮球(2)/美式足球(3)/冰上曲棍球(4)/虚拟篮球(134)|
 |liveHomeScore|int|主队滚球分数<br/>(Pingoal賽事不顯示比分，請依照視頻為主)|No|—|
 |liveAwayScore|int|客队滚球分数<br/>(Pingoal賽事不顯示比分，請依照視頻為主)|No|—|
