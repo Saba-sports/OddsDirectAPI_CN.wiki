@@ -187,6 +187,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Description | Queryable |  Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |eventId|int|赛事ID|Yes| $filter=eventid eq 38255274 |
+|childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)]|No|—|
 |homeId|int|主队ID|Yes| $filter=homeId eq 17892 |
 |homeName|string|主队名称|Yes| $filter=contains(homename,'Field') |
 |homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain请用homeIconUrl返回的domain取代|No|-|
@@ -244,6 +245,7 @@ Authorization: Bearer {JWT token}
 |leagueId|int|联赛ID|No| — |
 |leagueName|string|联赛名称|No| — |
 |eventId|int|赛事ID|No| — |
+|childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)]|No|—|
 |homeId|int|主队ID|No| — |
 |homeName|string|主队名称|No| — |
 |awayId|int|客队ID|No| — |
