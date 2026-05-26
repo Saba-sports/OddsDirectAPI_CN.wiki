@@ -153,13 +153,33 @@ Authorization: Bearer {JWT token}
 |events|Object Array|赛事赛果信息列表|No| — |
 
 #### eSportGroup
-| ID | Name | 
-| ------ | ------ | 
-| 1 | Dota2 | 
-| 2 | LOL | 
-| 3 | CS2 | 
-| 4 | KOG | 
-| 99 | Others | 
+| ID | Name |
+| ------ | ------ |
+| 1 | Dota2 |
+| 2 | 英雄联盟 |
+| 3 | 反恐精英2  |
+| 4 | 王者荣耀 |
+| 5 | 英雄联盟手游 |
+| 6 | 无畏契约 |
+| 7 | 传说对决 |
+| 8 | 绝地求生 |
+| 9 | 无尽对决 |
+| 10 | 守望先锋 |
+| 11 |  彩虹六号 |
+| 12 | 星际争霸2 |
+| 13 | 魔兽争霸3 |
+| 14 | 穿越火线 |
+| 15 | 穿越火线手游 |
+| 16 | 使命召唤 |
+| 17 | 绝地求生手游 |
+| 18 | Apex英雄 |
+| 19 | 火箭联盟 |
+| 20 | 帝国时代 |
+| 21 | 使命召唤手游 |
+| 22 | 荒野乱斗 |
+| 23 | Freefire |
+| 24 | 虚拟电子竞技 |
+| 25 | 其他 |
 
 #### Events Object
 | Parameter | Format | Description | Queryable |  Query Example |
