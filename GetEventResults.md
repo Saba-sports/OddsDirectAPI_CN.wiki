@@ -34,6 +34,7 @@ Authorization: Bearer {JWT token}
             "events": [ 
                 { 
                     "eventId": int, 
+                    "childMatchType": int,
                     "homeId": int, 
                     "homeName": string, 
                     "homeIconUrl": string,
@@ -82,6 +83,7 @@ Authorization: Bearer {JWT token}
                                 "leagueId": int, 
                                 "leagueName": string, 
                                 "eventId": int,
+                                "childMatchType": int,
                                 "homeId": int, 
                                 "homeName": string, 
                                 "awayId": int, 
