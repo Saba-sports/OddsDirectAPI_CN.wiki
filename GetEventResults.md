@@ -245,7 +245,7 @@ Authorization: Bearer {JWT token}
 |leagueId|int|联赛ID|No| — |
 |leagueName|string|联赛名称|No| — |
 |eventId|int|赛事ID|No| — |
-|childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)]|No|—|
+|childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)(可用: 点球让分盘（HDP）202/点球大小盘（OU）203)]|No|—|
 |homeId|int|主队ID|No| — |
 |homeName|string|主队名称|No| — |
 |awayId|int|客队ID|No| — |
