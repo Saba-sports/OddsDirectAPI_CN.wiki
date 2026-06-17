@@ -101,7 +101,7 @@ Authorization: Bearer {JWT token}
     "parlayTicketStatus": string,
     "singleTickets": SingleTicketInfo[],
     "currentCombos": CurrentComboInfo[],
-    "priceInfos": PriceInfo[],
+    "priceInfo": PriceInfo[],
 }
 ```
 | Parameter | Format | Description |
@@ -117,7 +117,7 @@ Authorization: Bearer {JWT token}
 |parlayTicketStatus|string|串关下注状态<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|[**Lucky Parlay专用**] 单注注单信息列表|
 |currentCombos|CurrentComboInfo Array|串关信息列表|
-|priceInfos|PriceInfo Array|串关盘口与赔率信息列表|
+|priceInfo|PriceInfo Array|串关盘口与赔率信息列表|
 
 #### **SingleTicketInfo**
 ```
