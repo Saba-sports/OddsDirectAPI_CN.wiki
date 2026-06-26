@@ -250,10 +250,10 @@ Authorization: Bearer {JWT token}
 |homeName|string|主队名称|No| — |
 |awayId|int|客队ID|No| — |
 |awayName|string|客队名称|No| — |
-|htHomeScore|string|主队半场得分|No| — |
-|htAwayScore|string|客队半场得分 |No| — |
-|homeScore|string|主队得分|No| — |
-|awayScore|string|客队得分|No| — |
+|htHomeScore|string|主队半场得分，无数据时为 null |No| — |
+|htAwayScore|string|客队半场得分，无数据时为 null |No| — |
+|homeScore|string|主队得分，无数据时为 null |No| — |
+|awayScore|string|客队得分，无数据时为 null |No| — |
 |sort|int|排序|No| — |
 |status|string|赛事状态<br>Running(进行中),Completed(已完场),Refund FT(退款(全场)),Refund HT(退款(半场)),Refund(退款),Pending(延期),Abandoned 1H(在上半场中止),Abandoned 2H(在下半场中止),Under Settlement(结算中),Result Pending(赛果待定)|No| — |
 
