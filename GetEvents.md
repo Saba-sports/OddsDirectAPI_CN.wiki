@@ -74,7 +74,8 @@ Authorization: Bearer {JWT token}
         "cricketInfo": CricketInfo | null,
         "leagueGroupingSort": string | null,
         "leagueGroupingName": string | null,
-        "leagueGroupingId": string | null
+        "leagueGroupingId": string | null,
+        "hasPlayerProps": bool
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -121,8 +122,8 @@ Authorization: Bearer {JWT token}
 |cricketInfo|CricketInfo|板球相关信息|No|—|
 |leagueGroupingSort|string|联赛群组排序|No|-|
 |leagueGroupingName|string|联赛群组名称|No|-|
-|leagueGroupingId|string|联赛群组编号|No|-|
-
+|leagueGroupingId|string|联赛群组编号|No|-
+|hasPlayerProps|bool|是否支持球员玩法|No|-|
 #### **TeamInfo**
 ```
 {
