@@ -191,7 +191,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |eventId| CompatibleMarket Array|指定该赛事下可继续追加的相容选项数组。当 SubType > 0 时，此 key 为 Parent EventId|
 
-#### **GreyOutRule**
+#### **CompatibleMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |eventId|int|指定赛事的标识符|
