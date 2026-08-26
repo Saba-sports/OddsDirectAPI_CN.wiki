@@ -117,18 +117,22 @@ Authorization: Bearer {JWT token}
             "eventId": int
         }
     ],
-    "greyOutRules": {
-        "{eventId}": [
-            {
-                "eventId": int,
-                "betType": int,
-                "key": string,
-                "pointRangeType": string,
-                "pointRangeValue": decimal?,
-                "ruleType": string
-            }
-        ]
-    }
+    "greyOutRules": {},
+    "compatibleSelections": {
+    "{eventId}": [
+        {
+            "eventId": int,
+            "sportType": int,
+            "betType": int,
+            "key": string,
+            "point": decimal,
+            "resourceId": string,
+            "subType": int,
+            "homeScore": int,
+            "awayScore": int
+        }
+    ]
+  }
 }
 ```
 | Parameter | Format | Description |
@@ -180,14 +184,22 @@ Authorization: Bearer {JWT token}
 #### **GreyOutRules**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|GreyOutRule Array|指定该赛事（Event）下的灰显规则数组|
+|eventId|GreyOutRule Array|指定该赛事（Event）下的灰显规则数组(已棄用)|
+
+#### **CompatibleSelections**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId| CompatibleMarket Array|指定该赛事下可继续追加的相容选项数组。当 SubType > 0 时，此 key 为 Parent EventId|
 
 #### **GreyOutRule**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |eventId|int|指定赛事的标识符|
 |betType|int|指定投注类型|
-|key|int|指定选择项（Selection）的键值。|
-|pointRangeType|string|指定该规则的分数范围类型，例如：大于（greater than）、大于或等于（greater than or equal）|
-|pointRangeValue|decimal?|指定该规则的分数范围数值；当 pointRangeType 为 None 时为 null|
-|ruleType|string|指定灰显规则的类型/说明|
+|sportType|int|指定运动类型|
+|key|string|指定选择项（Selection）的键值。|
+|point|string|指定盘口点数|
+|resourceId|string|指定节次市场标识。"" 或 "0" 为全场；"01"|
+|subType|int|指定市场子类型。0 为一般市场；其余用于 Corners / Bookings / Packaged Match 等|
+|homeScore|int|指定建立该相容市场时的主队即时比分|
+|awayScore|int|指定建立该相容市场时的主队即时比分|
