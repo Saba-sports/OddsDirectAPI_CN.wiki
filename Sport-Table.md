@@ -47,8 +47,12 @@
 | 48 |Sepak Rakraw | 藤球 |
 | 50 |Cricket | 板球 |
 | 51 |BeachSoccer | 沙滩足球 |
+| 52 |Poker | 扑克 |
 | 53 |Chess | 西洋棋 |
+| 54 |Olympics | 奥林匹克运动会 |
 | 55 |Finance | 金融 |
 | 56 |Lotto | 乐透 |
 | 134 |Betby Virtual Basketball | Betby 虚拟篮球 |
+| 161 |Number Game | 百乐彩 |
+| 164 | Happy 5 | 快乐五分彩 |
 | 99 |Other Sports | 其他 |
