@@ -52,7 +52,5 @@
 | 54 |Olympics | 奥林匹克运动会 |
 | 55 |Finance | 金融 |
 | 56 |Lotto | 乐透 |
-| 134 |Betby Virtual Basketball | Betby 虚拟篮球 |
-| 161 |Number Game | 百乐彩 |
-| 164 | Happy 5 | 快乐五分彩 |
+| 134 | Basketball 2K | 篮球 2K |
 | 99 |Other Sports | 其他 |
