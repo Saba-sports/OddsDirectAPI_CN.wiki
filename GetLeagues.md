@@ -16,7 +16,7 @@ Authorization: Bearer {JWT token}
 | until | 指定赛事结束日期，可以单独输入<br>日期字串格式應符合: "2021-01-01T00:00:00"(可 encode) |
 | language | 指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 | isVirtual | 是否查询虚拟赛事，true = 只查询虚拟赛，false = 排除虚拟赛，未带入则全部查询 |
-| parentId | 指定用于过滤赛事的 parent id。例如：parentId=0 仅返回父赛事，因此场次数不包含子赛事。若未传入该参数，则不按 parent id 过滤 |
+| parentId | 指定用于过滤赛事的 parent id。例如：parentId=0 仅返回母赛事，因此场次数不包含子赛事。若未传入该参数，则不按 parent id 过滤 |
 
 ## Response
 ```
