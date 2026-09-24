@@ -127,7 +127,6 @@ Authorization: Bearer {JWT token}
             "key": string,
             "point": decimal,
             "resourceId": string,
-            "subType": int,
             "homeScore": int,
             "awayScore": int
         }
@@ -200,6 +199,5 @@ Authorization: Bearer {JWT token}
 |key|string|指定选择项（Selection）的键值。|
 |point|string|指定盘口点数|
 |resourceId|string|指定节次市场标识。"" 或 "0" 为全场；"01"|
-|subType|int|指定市场子类型。0 为一般市场；其余用于 Corners / Bookings / Packaged Match 等|
 |homeScore|int|指定建立该相容市场时的主队即时比分|
 |awayScore|int|指定建立该相容市场时的主队即时比分|
