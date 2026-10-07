@@ -188,16 +188,16 @@ Authorization: Bearer {JWT token}
 #### **CompatibleSelections**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId| CompatibleMarket Array|指定该赛事下可继续追加的相容选项数组。当 SubType > 0 时，此 key 为 Parent EventId|
+|eventId| CompatibleMarket Array|指定该赛事下可继续追加的相容选项数组。|
 
 #### **CompatibleMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|int|指定赛事的标识符|
-|betType|int|指定投注类型|
-|sportType|int|指定运动类型|
-|key|string|指定选择项（Selection）的键值。|
-|point|string|指定盘口点数|
-|resourceId|string|指定节次市场标识。"" 或 "0" 为全场；"01"|
-|homeScore|int|指定建立该相容市场时的主队即时比分|
-|awayScore|int|指定建立该相容市场时的主队即时比分|
+|eventId|int|允许用户下注的赛事 ID|
+|betType|int|允许用户下注的投注类型|
+|sportType|int|允许用户下注的体育项目 ID|
+|key|string|允许用户下注的投注选项|
+|point|decimal|球头|
+|resourceId|string|资源 ID，识别是哪个 quarter（节次）的盘口。<br>• 空字串 "" 或 "0"：全场市场（无 quarter）<br>• "01" "02" "03" "04"：第一节、第二节、第三节、第四节|
+|homeScore|int|主队各节比分|
+|awayScore|int|客队各节比分|
