@@ -54,7 +54,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes|盘口ID|
 |point|decimal| 8.2| |球头, 预设为0|
 |key|string|10|Yes|投注类型选项|
-|betType|int| |Yes|如果有带会先检查key是否正确|
+|betType|int| |Yes|玩法类型|
 
 ## **Response**
 ```
