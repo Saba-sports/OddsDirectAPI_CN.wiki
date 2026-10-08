@@ -54,7 +54,8 @@ Authorization: Bearer {JWT token}
 |point|decimal|8.2|Yes| 球头 |
 |point2|decimal?|50.2|No| 球头2 |
 |key|string|10|Yes|投注类型选项   |
-|stake|int| |Yes| 下注金额
+|stake|int| |Yes| 下注金额|
+|betType|int| |Yes|玩法类型|
 
 ## **Response**
 ```
