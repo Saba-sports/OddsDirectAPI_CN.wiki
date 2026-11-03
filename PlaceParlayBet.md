@@ -84,7 +84,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |marketIds|int[]| |Yes|指定该 灵活串关 组合中包含的 market id 列表|
-|price|decimal| |Yes|指定该 灵活串关 组合的投注金额（stake）|
+|price|decimal| |Yes|指定 灵活串关 组计算后的价格（赔率）|
 |eventId|decimal| |Yes|指定赛事（event）的标识|
 
 ## **Response**
