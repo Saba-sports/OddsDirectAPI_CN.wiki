@@ -33,7 +33,8 @@ Authorization: Bearer {JWT token}
     "minBet": decimal,
     "liveHomeScore": int,
     "liveAwayScore": int,
-    "payoutRate": decimal
+    "payoutRate": decimal,
+    "aosExcluding": string
 }
 ```
 | Parameter | Format | Description |
@@ -52,3 +53,4 @@ Authorization: Bearer {JWT token}
 |LiveHomeScore|int|主队得分|
 |LiveAwayScore|int|客队得分|
 |PayoutRate|decimal|可賠付比率 |
+|aosExcluding|string|bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644且使用key aos相关的玩法时显示aos不包含的比分玩法|
