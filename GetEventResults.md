@@ -35,6 +35,7 @@ Authorization: Bearer {JWT token}
                 { 
                     "eventId": int, 
                     "childMatchType": int,
+                    "isPackagedMatches": bool,
                     "homeId": int, 
                     "homeName": string, 
                     "homeIconUrl": string,
@@ -84,6 +85,7 @@ Authorization: Bearer {JWT token}
                                 "leagueName": string, 
                                 "eventId": int,
                                 "childMatchType": int,
+                                "isPackagedMatches": bool,
                                 "homeId": int, 
                                 "homeName": string, 
                                 "awayId": int, 
@@ -188,6 +190,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |eventId|int|赛事ID|Yes| $filter=eventid eq 38255274 |
 |childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)]|No|—|
+|isPackagedMatches|bool|用於查看組合賽事清單|No|—|
 |homeId|int|主队ID|Yes| $filter=homeId eq 17892 |
 |homeName|string|主队名称|Yes| $filter=contains(homename,'Field') |
 |homeIconUrl|string|主队队徽URL, 如果图片不存在请使用预设主队队徽URL<br>{domain}/TeamImg/team_flag_home.png<br>domain请用homeIconUrl返回的domain取代|No|-|
@@ -246,6 +249,7 @@ Authorization: Bearer {JWT token}
 |leagueName|string|联赛名称|No| — |
 |eventId|int|赛事ID|No| — |
 |childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)(可用: 点球让分盘（HDP）202/点球大小盘（OU）203)]|No|—|
+|isPackagedMatches|bool|用於查看組合賽事清單|No|—|
 |homeId|int|主队ID|No| — |
 |homeName|string|主队名称|No| — |
 |awayId|int|客队ID|No| — |
