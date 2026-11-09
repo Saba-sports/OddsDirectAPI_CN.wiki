@@ -93,7 +93,8 @@ Authorization: Bearer {JWT token}
             "oddsType": int,
             "status": string,
             "liveHomeScore": int,
-            "liveAwayScore": int
+            "liveAwayScore": int,
+            "aosExcluding": string
         },
         {
             "stateCode": int,
@@ -107,7 +108,8 @@ Authorization: Bearer {JWT token}
             "oddsType": int,
             "status": string,
             "liveHomeScore": int,
-            "liveAwayScore": int
+            "liveAwayScore": int,
+            "aosExcluding" string
         }
     ],
     "betBuilderPlusInfos": [
@@ -167,6 +169,7 @@ Authorization: Bearer {JWT token}
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客对得分|
+|aosExcluding|string| bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644<br/>且使用key aos相关的玩法时显示aos不包含的比分玩法 |
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
