@@ -94,7 +94,9 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
-            "aosExcluding": string
+            "aosExcluding": string,
+            "isPackagedMatches": bool,
+            "eventId": int?
         },
         {
             "stateCode": int,
@@ -109,7 +111,9 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
-            "aosExcluding" string
+            "aosExcluding" string,
+            "isPackagedMatches": bool,
+            "eventId": int?
         }
     ],
     "betBuilderPlusInfos": [
