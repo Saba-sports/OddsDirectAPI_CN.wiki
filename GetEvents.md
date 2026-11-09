@@ -47,6 +47,7 @@ Authorization: Bearer {JWT token}
 	"gameSession": int,
 	"parentId": int,
     "childMatchType": int,
+    "isPackagedMatches": bool,
 	"isTest": bool,
 	"isLive": bool,
 	"isParlay": bool,
@@ -97,6 +98,7 @@ Authorization: Bearer {JWT token}
 |gameSession|int|赛事比赛有多少节|No|—|
 |parentId|int|该赛事的母赛事ID|No|—|
 |childMatchType|int|子賽事類型[[child match type](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/Child-Match-Type)]|No|—|
+|isPackagedMatches|bool|Used to view the list of combined events.|No|—|
 |isTest|bool|是否为测试赛事|No|—|
 |isLive|bool|是否为滚球赛事|Yes|$filter=islive eq true|
 |isParlay|bool|是否为串关赛事|Yes|$filter=isparlay eq true|
