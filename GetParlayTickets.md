@@ -170,6 +170,9 @@ Authorization: Bearer {JWT token}
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客对得分|
 |aosExcluding|string| bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644<br/>且使用key aos相关的玩法时显示aos不包含的比分玩法 |
+|isPackagedMatches| bool | 是否為組合賽事 |
+|eventId|int?| 賽事ID |
+
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
