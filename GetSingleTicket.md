@@ -34,12 +34,14 @@ Authorization: Bearer {JWT token}
     "liveHomeScore": int,
     "liveAwayScore": int,
     "payoutRate": decimal,
-    "aosExcluding": string
+    "aosExcluding": string,
+    "isPackagedMatches": bool,
+    "eventId": int?
 }
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|SportType|int|赛事ID |
+|SportType|int|赛事类型ID |
 |MarketId|int|盘口ID |
 |IsDecimalType|bool|是否仅支持欧洲盘|
 |Point|decimal?|球头|
@@ -54,3 +56,5 @@ Authorization: Bearer {JWT token}
 |LiveAwayScore|int|客队得分|
 |PayoutRate|decimal|可賠付比率 |
 |aosExcluding|string|bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644且使用key aos相关的玩法时显示aos不包含的比分玩法|
+|isPackagedMatches|bool| 是否為組合賽事 |
+|eventId|int?| 若為組合賽事回傳此赛事ID |
