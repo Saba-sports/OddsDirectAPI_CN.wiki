@@ -141,6 +141,7 @@ Authorization: Bearer {JWT token}
 | resourceId      |string|投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 | settlementTime  |datetime?|注单结算日期与时间|
 | maxPayOut       |decimal|最高可赢得金额|
+| packagedMatches | array | 組合賽事清單 |
 
 #### **parlayInfo**
 ```
@@ -239,3 +240,13 @@ Authorization: Bearer {JWT token}
 |draw(和局)| 此注單已結算且此注單為和局。|
 |half won(半赢)|此注單已結算且玩家贏了下注額一半。|
 |half lose(半输)|此注單已結算且玩家輸了下注額一半。|
+
+## PackagedMatches
+| Packaged Matches | 说明描述 | 
+| ------ | ------ |
+| matchId | 赛事ID|
+| homeId | 主队ID |
+| awayId | 客队ID |
+| gameDate | 赛事时间|
+| homeTeamName | 主队名称|
+| awayTeamName | 客队名称|
