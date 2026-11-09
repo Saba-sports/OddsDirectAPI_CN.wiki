@@ -24,6 +24,16 @@ Authorization: Bearer {JWT token}
             "<matchId_1>": string,
             "<matchId_2>": string
         },
+        "packagedMatches": [
+          {
+            "matchId": int,
+            "homeId": int,
+            "awayId": int,
+            "homeTeamName": string,
+            "awayTeamName": string,
+            "gameDate": datetime
+          }
+        ]
         "transId": long,
         "memberId": string,
         "operatorId": string,
