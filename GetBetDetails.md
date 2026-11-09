@@ -33,7 +33,7 @@ Authorization: Bearer {JWT token}
             "awayTeamName": string,
             "gameDate": datetime
           }
-        ]
+        ],
         "transId": long,
         "memberId": string,
         "operatorId": string,
