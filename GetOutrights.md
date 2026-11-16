@@ -55,6 +55,7 @@ Authorization: Bearer {JWT token}
 |isTest|bool|是否为测试赛事|No|—|
 |leagueGroup|string|优胜冠军联赛群组(EN)|No|—|
 |teams|Teams|队伍相关信息|No|—|
+|leagueSort|int|联赛排序|No|—|
 
 #### **Teams**
 ```
