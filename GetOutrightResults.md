@@ -27,6 +27,7 @@ Authorization: Bearer {JWT token}
             "leagueId": int,  
             "leagueName": string, 
             "isTest": string,
+            "leagueSort": int,
             "outrights": [
                 {
                    "eventTime": DateTime,
