@@ -127,6 +127,7 @@ Authorization: Bearer {JWT token}
 |leagueGroupingSort|string|联赛群组排序|No|-|
 |leagueGroupingName|string|联赛群组名称|No|-|
 |leagueGroupingId|string|联赛群组编号|No|-
+|leagueSort|int|联赛排序|No|-|
 |hasPlayerProps|bool|是否支持球员玩法|No|-|
 |hideLiveScore|bool|是否隐藏实时比分<br>true：以下比分字段全部固定回传 0：<br>- basketballInfo（sportType 2）：homeGameScore 与 awayGameScore 中的每个值、homeOverTimeScore、awayOverTimeScore<br>- footballInfo（sportType 3）：homeGameScore 与 awayGameScore 中的每个值、homeCurrentPoint、awayCurrentPoint、homeOverTimeScore、awayOverTimeScore<br>false：以上字段回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|No|-|
 |hideTimer|bool|是否隐藏比赛计时<br>true：gameInfo.inPlayTime 回传 ""（空字符串，不是 null）<br>false：gameInfo.inPlayTime 回传实际比赛时间|No|-|
