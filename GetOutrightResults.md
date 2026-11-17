@@ -27,7 +27,7 @@ Authorization: Bearer {JWT token}
             "leagueId": int,  
             "leagueName": string, 
             "isTest": string,
-            "leagueSort": int,
+            "leagueSort": int | null,
             "outrights": [
                 {
                    "eventTime": DateTime,
@@ -59,4 +59,4 @@ Authorization: Bearer {JWT token}
 |teamId|int|队伍ID|No| — |
 |teamName|string|队伍名称|No| — |
 |status|string|赛事状态<br>Won(赢), Lost(输), Refund(退款)|No| — |
-|leagueSort|int|联赛排序|No| — |
+|leagueSort|int?|联赛排序|No| — |
