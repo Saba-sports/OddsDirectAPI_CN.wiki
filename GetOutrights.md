@@ -39,7 +39,7 @@ Authorization: Bearer {JWT token}
 	"outrightStatus": string,
 	"isTest": bool,
 	"leagueGroup": string,
-        "leagueSort": int | null,
+	"leagueSort": int | null,
 	"teams": Team[]
 }
 ```
