@@ -31,6 +31,7 @@ Authorization: Bearer {JWT token}
             "gameSession": int, 
             "isTest": bool, 
             "leagueIconUrl": string,
+            "leagueSort": int | null,
             "events": [ 
                 { 
                     "eventId": int, 
@@ -154,7 +155,7 @@ Authorization: Bearer {JWT token}
 |gameSession|int|赛事比赛有多少节|No| — |
 |isTest|bool|是否为测试赛事|No| — |
 |leagueIconUrl|string|联赛图片URL, 如果图片不存在请使用预设联赛图片URL<br>{domain}/LeagueImg/league_flag.png<br>domain请用leagueIconUrl返回的domain取代|No|-|
-|leagueSort|int|联赛排序|No|-|
+|leagueSort|int?|联赛排序|No|-|
 |events|Object Array|赛事赛果信息列表|No| — |
 
 #### eSportGroup
