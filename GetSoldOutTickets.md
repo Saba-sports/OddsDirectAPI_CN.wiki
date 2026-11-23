@@ -23,4 +23,4 @@ Authorization: Bearer {JWT token}
 
 | Name | Format | Description |
 | ------ | ------ | ------ |
-|soldOutTickets|string[]|返回已售罄的注单卡片 ID 列表。<br>如果没有已售罄的注单，则返回空数组。|
+|soldOutTickets|string[]|返回已售罄的注单卡片 ID 列表。<br>如果没有已售罄的注单，则返回空。|
