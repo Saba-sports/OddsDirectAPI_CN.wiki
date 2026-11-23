@@ -14,6 +14,10 @@
 ### v1.32
 * `GetSingleTicket`、`GetParlayTickets`、`PlaceParlayBet`、`GetSystemParlayDetails`、`GetGameDetails`、`GetBetDetails` 添加 `hideLiveScore`；隐藏实时比分时，比分字段回传 0
 
+### v1.31
+* 新增 API：GetHotComboRecommendTickets 和 GetSoldOutTickets。
+* PlaceParlayBet 新增支持 HotCombo 功能。
+
 ### v1.30
 * `GetEvents` 移除 `cricketInfo` 及 `kabaddiInfo`，添加 `hideLiveScore` 及 `hideTimer`
 
