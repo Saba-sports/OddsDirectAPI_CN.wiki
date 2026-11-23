@@ -76,6 +76,7 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
+        "hideLiveScore": bool,
         "cashoutEnabled": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
@@ -133,6 +134,7 @@ Authorization: Bearer {JWT token}
 | eSportGameId    |int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
 | homeScore       |int?|下注时主队得分|
 | awayScore       |int?|下注时客队得分|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值<br>依查询当下赛事的设定判断，不是下注当时的设定<br>赛事日之后超过 4 天，一律为 false，回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 | cashoutEnabled  |bool|是否可以实时兑现|
 | alreadyCashout  |bool|是否已经实时兑现|
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
@@ -173,6 +175,7 @@ Authorization: Bearer {JWT token}
 		"status": string,
 		"homeScore": int?,
 		"awayScore": int?,
+		"hideLiveScore": bool,
                 "resourceId": string
 	}
 ]
@@ -206,6 +209,7 @@ Authorization: Bearer {JWT token}
 |status|string| 注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?| 下注时主队得分                                                                                       |
 |awayScore|int?| 下注时客队得分                                                                                       |
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值<br>依查询当下赛事的设定判断，不是下注当时的设定<br>赛事日之后超过 4 天，一律为 false，回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 |resourceId|string| 投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 
 
