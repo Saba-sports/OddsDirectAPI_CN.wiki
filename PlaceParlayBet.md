@@ -12,8 +12,11 @@ Authorization: Bearer {JWT token}
 {
     "betInfo": 
     {
+        "isHotCombo": bool,
         "vendorTransId": string,
         "priceOption": int,
+        "cardId": string,
+        "templateId": string,
         "tickets": [
         {
             "sporttype": int,
