@@ -55,7 +55,7 @@ Authorization: Bearer {JWT token}
 |MinBet|decimal|最小投注限额|
 |LiveHomeScore|int|主队得分|
 |LiveAwayScore|int|客队得分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true：liveHomeScore、liveAwayScore 固定回传 0<br>false：liveHomeScore、liveAwayScore 回传实际比分<br>盘口、赔率、下注流程不受影响<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：liveHomeScore、liveAwayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：liveHomeScore、liveAwayScore 回传实际的值，依赛事当下主/客队的得分<br>盘口、赔率、下注流程不受影响<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 |PayoutRate|decimal|可賠付比率 |
 |aosExcluding|string|bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644且使用key aos相关的玩法时显示aos不包含的比分玩法|
 |isPackagedMatches|bool| 是否為組合賽事 |
