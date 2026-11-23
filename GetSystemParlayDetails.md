@@ -1,4 +1,4 @@
-﻿获取System Parlay 中的下注详细资料。
+获取System Parlay 中的下注详细资料。
 * 仅支持查询**结算**的Parlay注单
 ## **Request**
 
@@ -41,6 +41,7 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
+            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         },
         {
@@ -59,6 +60,7 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
+            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         }]
     }]
@@ -95,4 +97,5 @@ Authorization: Bearer {JWT token}
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?|下注时主队得分|
 |awayScore|int?|下注时客队得分|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值<br>依查询当下赛事的设定判断，不是下注当时的设定<br>赛事日之后超过 4 天，一律为 false，回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 |parlaySettlementTime|dateTime|串关结算时间(时区GMT+0)|
