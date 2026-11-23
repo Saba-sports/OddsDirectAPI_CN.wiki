@@ -11,6 +11,12 @@
 
 <details open><summary>v1 版本</summary>
 
+### v1.32
+* `GetSingleTicket`、`GetParlayTickets`、`PlaceParlayBet`、`GetSystemParlayDetails`、`GetGameDetails`、`GetBetDetails` 添加 `hideLiveScore`；隐藏实时比分时，比分字段回传 0
+
+### v1.30
+* `GetEvents` 移除 `cricketInfo` 及 `kabaddiInfo`，添加 `hideLiveScore` 及 `hideTimer`
+
 ### v1.29
 * `GetEvents` 的 'gameStatus' 添加新的 status HPEN (主隊點球) 和 APEN (客隊點球)
 
