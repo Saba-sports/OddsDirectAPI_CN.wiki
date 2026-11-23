@@ -70,7 +70,7 @@ Authorization: Bearer {JWT token}
 |awayScore|int|客队终场得分<br>在高尔夫球赛事中, 'homeScore' 和 'awayScore' 这两个字段为杆数; 若为独赢&获胜者的高尔夫球赛事，数字大者为输。|
 |htHomeScore|int|主队半场得分|
 |htAwayScore|int|客队半场得分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore、htHomeScore、htAwayScore 固定回传 0<br>false：以上字段回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore、htHomeScore、htAwayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore、htHomeScore、htAwayScore 回传实际的值，依赛事当下主/客队的得分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 |gameStatus|string|赛事状态: <br>**running(進行中)**: 赛事尚未开始或正在进行中<br>**closed(赛事关闭)**: 赛事在未开赛前即关闭<br>**postponed(延期)**: 赛事延赛<br>**completed(已完场)**: 赛事已结算<br>**refund(退款)**: 赛事取消|
 |winItem|string?|主客队终场得分<br>适用 冰上曲棍球(4) /网球(5) /排球(6) /棒球(8) /羽毛球(9) /泰拳(44)|
 |cornerSequence|string?|角球进球顺序|
