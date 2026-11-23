@@ -1,4 +1,4 @@
-﻿取得串关注单的相关信息
+取得串关注单的相关信息
 * 同场赛事不支援串关，亦即从同个赛事取得market_id不支持。
 * 最低串关数量可由GetMarkets的combo取得
 
@@ -94,6 +94,7 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
+            "hideLiveScore": bool,
             "aosExcluding": string,
             "isPackagedMatches": bool,
             "eventId": int?
@@ -111,6 +112,7 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
+            "hideLiveScore": bool,
             "aosExcluding" string,
             "isPackagedMatches": bool,
             "eventId": int?
@@ -134,7 +136,8 @@ Authorization: Bearer {JWT token}
             "point": decimal,
             "resourceId": string,
             "homeScore": int,
-            "awayScore": int
+            "awayScore": int,
+            "hideLiveScore": bool
         }
     ]
   }
@@ -173,6 +176,7 @@ Authorization: Bearer {JWT token}
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客对得分|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：liveHomeScore、liveAwayScore 固定回传 0<br>false：liveHomeScore、liveAwayScore 回传实际比分<br>盘口、赔率、下注流程不受影响<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 |aosExcluding|string| bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644<br/>且使用key aos相关的玩法时显示aos不包含的比分玩法 |
 |isPackagedMatches| bool | 是否為組合賽事 |
 |eventId|int?| 賽事ID |
@@ -211,3 +215,4 @@ Authorization: Bearer {JWT token}
 |resourceId|string|资源 ID，识别是哪个 quarter（节次）的盘口。<br>• 空字串 "" 或 "0"：全场市场（无 quarter）<br>• "01" "02" "03" "04"：第一节、第二节、第三节、第四节|
 |homeScore|int|主队各节比分|
 |awayScore|int|客队各节比分|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 固定回传 0<br>false：homeScore、awayScore 回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
