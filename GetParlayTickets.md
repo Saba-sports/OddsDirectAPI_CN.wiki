@@ -215,4 +215,4 @@ Authorization: Bearer {JWT token}
 |resourceId|string|资源 ID，识别是哪个 quarter（节次）的盘口。<br>• 空字串 "" 或 "0"：全场市场（无 quarter）<br>• "01" "02" "03" "04"：第一节、第二节、第三节、第四节|
 |homeScore|int|主队各节比分|
 |awayScore|int|客队各节比分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 固定回传 0<br>false：homeScore、awayScore 回传实际比分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值，依赛事当下主/客队的得分<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
