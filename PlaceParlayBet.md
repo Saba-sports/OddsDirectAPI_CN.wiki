@@ -180,7 +180,8 @@ Authorization: Bearer {JWT token}
         "oddsType": int,
         "status": string,
         "liveHomeScore": int,
-        "liveAwayScore": int
+        "liveAwayScore": int,
+        "hideLiveScore": bool
     }
 ]
 ```
@@ -198,6 +199,7 @@ Authorization: Bearer {JWT token}
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|主队得分|
 |liveAwayScore|int|客队得分|
+|hideLiveScore|bool|是否隐藏实时比分<br>true：liveHomeScore、liveAwayScore 固定回传 0<br>false：liveHomeScore、liveAwayScore 回传实际比分<br>盘口、赔率、下注流程不受影响<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
