@@ -66,6 +66,9 @@ Authorization: Bearer {JWT token}
 |combos|Combos Array| |Yes|串关赛事相关信息|
 |language|string| |--|指定欲回应的数据语系，请参阅[Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table)|
 |BetBuilderPlusInfos|BetBuilderPlusInfo Array| |--| 指定 灵活串关 信息数组（当 isBetBuilderPlus = true 时）  
+|cardId|string||Yes(hotCombo)|指定 HotCombo 卡片 ID。|
+|templateId|string||Yes(hotCombo)|指定 HotCombo 模板 ID。|
+|isHotCombo|bool||--|指定是否为 HotCombo。|
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
