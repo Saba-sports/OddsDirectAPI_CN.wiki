@@ -116,6 +116,8 @@ Authorization: Bearer {JWT token}
 | betTypeName     |string|投注类型名称|
 | parlayTicketNo  |long|串关票券编号|
 | price           |decimal|赔率|
+| originalOdds    |decimal?| 赔率加成前的原始赔率。（仅适用于 HotCombo） |
+| oddsBoostPercentage |decimal?| 赔率加成的百分比。（仅适用于 HotCombo） |
 | stake           |decimal|下注金额|
 | transTime       |datetime|交易时间 |
 | status          |string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
