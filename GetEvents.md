@@ -130,7 +130,7 @@ Authorization: Bearer {JWT token}
 |leagueGroupingId|string|联赛群组编号|No|-
 |leagueSort|int?|联赛排序|No|-|
 |hasPlayerProps|bool|是否支持球员玩法|No|-|
-|hideLiveScore|bool|是否隐藏实时比分<br>true：以下原本有值的回传 0，原本是 null 的维持 null<br>false：回传实际的值，依赛事当下主/客队的得分<br>- gameInfo.liveHomeScore、gameInfo.liveAwayScore<br>- basketballInfo（sportType 2）与 footballInfo（sportType 3）：homeGameScore、awayGameScore、homeOverTimeScore、awayOverTimeScore；footballInfo 另含 homeCurrentPoint、awayCurrentPoint<br>仅适用于 sportType 2、3、4、24、26、28、32、47，其他体育项目一律为 false|No|-|
+|hideLiveScore|bool|true：以下原本有值的回传 0, 原本是 null 的维持 null<br>false：回传实际的值依赛事当下主/客队的得分<br><br>LiveHomeScore<br>LiveAwayScore<br>HomeGameScore<br>AwayGameScore<br>HomeOverTimeScore<br>AwayOverTimeScore<br>HomeCurrentPoint<br>AwayCurrentPoint|No|-|
 |hideTimer|bool|是否隐藏比赛计时<br>true：gameInfo.inPlayTime 回传 ""（空字符串，不是 null）<br>false：gameInfo.inPlayTime 回传实际比赛时间|No|-|
 #### **TeamInfo**
 ```
