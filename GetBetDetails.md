@@ -128,7 +128,7 @@ Authorization: Bearer {JWT token}
 | oddsInfo        |string|特殊投注类型时才显示信息<br>当**betType = 468 或 469**|
 | key             |string|投注类型选项|
 | keyName         |string|投注类型选项名称|
-| excluding       |string|当 bet_type in ( 392, 399, 405, 413, 414, 416, 493, 494, 495, 644, 3910, 3917 ), 且 bet_team = aos, bet_team=haos, aaos (bet_type=392), bet_team=<半場比分>/aos (bet_type=416) 时,才返回此字段,返回的值代表 会员投注的正确比分不为列出的这些|
+| excluding       |string|当 bet_type in ( 392, 399, 405, 413, 414, 416, 493, 494, 495, 644, 3910, 3917 ), 且 key = aos, key=haos, aaos (bet_type=392),key=<半場比分>/aos (bet_type=416) 时,才返回此字段,返回的值代表 会员投注的正确比分不为列出的这些|
 | isLucky         |bool|是否为Lucky串关|
 | parlayType      |string|串关类别<br>**MixParlay:** 混合过关 <br>**System Parlay:** 串关|
 | comboType       |string|串关组合<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold <br>Double and Doubles : 如果只产生一张注单就是 Double 否则为 Doubles . 举例 Double (1 bet) / Doubles (3 Bets) <br>Treble and Trebles : 如果只产生一张注单就是 Treble 否则为 Trebles. 举例 Treble (1 bet) / Trebles (4 Bets) <br>Fold and Folds : 如果只产生一张注单就是 Fold 否则为 Folds. 举例 4-Fold (1 bet) / 4-Folds (5 Bets)|
