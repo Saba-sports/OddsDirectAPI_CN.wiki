@@ -12,7 +12,7 @@
 <details open><summary>v1 版本</summary>
 
 ### v1.33
-* `GetSingleTicket`、`GetParlayTickets`、`PlaceParlayBet`、`GetSystemParlayDetails`、`GetBetDetails` 及 `B045` 错误：比分字段仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null；`liveHomeScore`、`liveAwayScore`、`homeScore`、`awayScore` 由 `int` 改为 `int?`
+* `GetSingleTicket`、`GetParlayTickets`、`PlaceParlayBet`、`GetSystemParlayDetails`、`GetBetDetails` 及 `B045` 错误：比分字段仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null（44 的值是回合数，161 的值是球数，不是比分）；`liveHomeScore`、`liveAwayScore`、`homeScore`、`awayScore` 由 `int` 改为 `int?`
 * 以上 API 及 `GetGameDetails` 移除 v1.32 添加的 `hideLiveScore`
 
 ### v1.32
