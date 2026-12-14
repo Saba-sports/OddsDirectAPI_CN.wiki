@@ -135,8 +135,8 @@ Authorization: Bearer {JWT token}
 | awayPoint       |decimal|客对让球|
 | point           |decmial?|球头|
 | eSportGameId    |int|电子竞技游戏类型，请参阅[E-Sport Group Enumeration](/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Table)|
-|homeScore|int?|下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
-|awayScore|int?|下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|homeScore|int?|下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|awayScore|int?|下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
 | cashoutEnabled  |bool|是否可以实时兑现|
 | alreadyCashout  |bool|是否已经实时兑现|
 | cashoutPrice    |decimal|实时兑现的金额, 当 alreadyCashout 是 true.|
@@ -208,8 +208,8 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal| 客队让球                                                                                          |
 |point|decimal?| 球头                                                                                            |
 |status|string| 注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?| 下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
-|awayScore|int?| 下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|homeScore|int?| 下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|awayScore|int?| 下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
 |resourceId|string| 投注类型中的 X 和 Y 值，格式为 XX 或 XXYY。<br> 例如：投注类型 9007 Map 1 Firstto 5 Kills。收到的 resourceId 值为 0105。|
 
 
