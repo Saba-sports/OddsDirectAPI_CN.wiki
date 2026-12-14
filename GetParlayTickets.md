@@ -92,9 +92,8 @@ Authorization: Bearer {JWT token}
             "betType": int,
             "oddsType": int,
             "status": string,
-            "liveHomeScore": int,
-            "liveAwayScore": int,
-            "hideLiveScore": bool,
+            "liveHomeScore": int?,
+            "liveAwayScore": int?,
             "aosExcluding": string,
             "isPackagedMatches": bool,
             "eventId": int?
@@ -110,9 +109,8 @@ Authorization: Bearer {JWT token}
             "betType": int,
             "oddsType": int,
             "status": string,
-            "liveHomeScore": int,
-            "liveAwayScore": int,
-            "hideLiveScore": bool,
+            "liveHomeScore": int?,
+            "liveAwayScore": int?,
             "aosExcluding" string,
             "isPackagedMatches": bool,
             "eventId": int?
@@ -135,9 +133,8 @@ Authorization: Bearer {JWT token}
             "key": string,
             "point": decimal,
             "resourceId": string,
-            "homeScore": int,
-            "awayScore": int,
-            "hideLiveScore": bool
+            "homeScore": int?,
+            "awayScore": int?
         }
     ]
   }
@@ -174,9 +171,8 @@ Authorization: Bearer {JWT token}
 |betType|int|投注类型|
 |oddsType|int|盘口赔率类型<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
-|liveHomeScore|int|主队得分|
-|liveAwayScore|int|客对得分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true : liveHomeScore、liveAwayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：liveHomeScore、liveAwayScore 回传实际的值依赛事当下主/客队的得分|
+|liveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|liveAwayScore|int?|客对得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
 |aosExcluding|string| bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644<br/>且使用key aos相关的玩法时显示aos不包含的比分玩法 |
 |isPackagedMatches| bool | 是否為組合賽事 |
 |eventId|int?| 賽事ID |
@@ -213,6 +209,5 @@ Authorization: Bearer {JWT token}
 |key|string|允许用户下注的投注选项|
 |point|decimal|球头|
 |resourceId|string|资源 ID，识别是哪个 quarter（节次）的盘口。<br>• 空字串 "" 或 "0"：全场市场（无 quarter）<br>• "01" "02" "03" "04"：第一节、第二节、第三节、第四节|
-|homeScore|int|主队各节比分|
-|awayScore|int|客队各节比分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true : homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值依赛事当下主/客队的得分|
+|homeScore|int?|主队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|awayScore|int?|客队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
