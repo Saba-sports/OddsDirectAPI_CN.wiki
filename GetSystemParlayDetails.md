@@ -93,6 +93,6 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|客对让球|
 |isLive|bool|是否为滚球赛事|
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
-|awayScore|int?|下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|homeScore|int?|下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|awayScore|int?|下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
 |parlaySettlementTime|dateTime|串关结算时间(时区GMT+0)|
