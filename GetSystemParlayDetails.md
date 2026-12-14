@@ -41,7 +41,6 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
-            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         },
         {
@@ -60,7 +59,6 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
-            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         }]
     }]
@@ -95,7 +93,6 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|客对让球|
 |isLive|bool|是否为滚球赛事|
 |status|string|注单状态<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|下注时主队得分|
-|awayScore|int?|下注时客队得分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true : homeScore、awayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：homeScore、awayScore 回传实际的值依下注时主/客队的得分|
+|homeScore|int?|下注时主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|awayScore|int?|下注时客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
 |parlaySettlementTime|dateTime|串关结算时间(时区GMT+0)|
