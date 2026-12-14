@@ -31,9 +31,8 @@ Authorization: Bearer {JWT token}
     "status": string,
     "maxBet": decimal,
     "minBet": decimal,
-    "liveHomeScore": int,
-    "liveAwayScore": int,
-    "hideLiveScore": bool,
+    "liveHomeScore": int?,
+    "liveAwayScore": int?,
     "payoutRate": decimal,
     "aosExcluding": string,
     "isPackagedMatches": bool,
@@ -53,9 +52,8 @@ Authorization: Bearer {JWT token}
 |Status|string|盘口状态<br>running / suspend / closePrice / closed |
 |MaxBet|decimal|最大下注限额|
 |MinBet|decimal|最小投注限额|
-|LiveHomeScore|int|主队得分|
-|LiveAwayScore|int|客队得分|
-|hideLiveScore|bool|是否隐藏实时比分<br>true : liveHomeScore、liveAwayScore 原本有值的回传 0，原本是 null 的维持 null<br>false：liveHomeScore、liveAwayScore 回传实际的值依赛事当下主/客队的得分|
+|LiveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
+|LiveAwayScore|int?|客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）回传比分，其他运动回传 null|
 |PayoutRate|decimal|可賠付比率 |
 |aosExcluding|string|bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644且使用key aos相关的玩法时显示aos不包含的比分玩法|
 |isPackagedMatches|bool| 是否為組合賽事 |
