@@ -171,8 +171,8 @@ Authorization: Bearer {JWT token}
 |betType|int|投注类型|
 |oddsType|int|盘口赔率类型<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
-|liveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
-|liveAwayScore|int?|客对得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|liveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
+|liveAwayScore|int?|客对得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
 |aosExcluding|string| bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644<br/>且使用key aos相关的玩法时显示aos不包含的比分玩法 |
 |isPackagedMatches| bool | 是否為組合賽事 |
 |eventId|int?| 賽事ID |
@@ -209,5 +209,5 @@ Authorization: Bearer {JWT token}
 |key|string|允许用户下注的投注选项|
 |point|decimal|球头|
 |resourceId|string|资源 ID，识别是哪个 quarter（节次）的盘口。<br>• 空字串 "" 或 "0"：全场市场（无 quarter）<br>• "01" "02" "03" "04"：第一节、第二节、第三节、第四节|
-|homeScore|int?|主队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
-|awayScore|int?|客队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|homeScore|int?|主队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
+|awayScore|int?|客队各节比分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
