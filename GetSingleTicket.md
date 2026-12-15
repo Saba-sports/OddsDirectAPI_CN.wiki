@@ -52,8 +52,8 @@ Authorization: Bearer {JWT token}
 |Status|string|盘口状态<br>running / suspend / closePrice / closed |
 |MaxBet|decimal|最大下注限额|
 |MinBet|decimal|最小投注限额|
-|LiveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
-|LiveAwayScore|int?|客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|LiveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
+|LiveAwayScore|int?|客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
 |PayoutRate|decimal|可賠付比率 |
 |aosExcluding|string|bettype 392, 399, 405, 413, 414, 416, 493, 494, 495, 644且使用key aos相关的玩法时显示aos不包含的比分玩法|
 |isPackagedMatches|bool| 是否為組合賽事 |
