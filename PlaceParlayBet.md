@@ -202,8 +202,8 @@ Authorization: Bearer {JWT token}
 |betType|int|投注类型|
 |oddsType|int|盘口赔率类型<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|盘口状态<br>running / suspend / closePrice / closed |
-|liveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
-|liveAwayScore|int?|客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）、161（百练赛）回传值，其他运动回传 null。44 的值是回合数，161 的值是球数，不是比分|
+|liveHomeScore|int?|主队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
+|liveAwayScore|int?|客队得分<br>仅 sportType 1（足球）、49（室内足球）、51（沙滩足球）、44（泰拳）回传值，其他运动回传 null。44 的值是回合数，不是比分|
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
